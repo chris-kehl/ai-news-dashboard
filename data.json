@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T11:16:15.465227",
+  "timestamp": "2026-11-28T11:17:51.725858",
   "summary": "Key topics today:\n- - Claude Code sabotage: preliminary benchmarking (r/HackerNews, 201 pts)\n- - GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims (r/HackerNews, 201 pts)\n- - Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run (r/HackerNews, 101 pts)\n- - Google's DeepCrossAttention achieves comparable model quality up to 3x faster (r/HackerNews, 101 pts)\n- - The Comprehensive Guide to Encrypted Inference with Tees (r/HackerNews, 101 pts)",
   "signals": [
     {
@@ -27,6 +27,14 @@
       "text": "SOL -2.1% @ $70.56"
     },
     {
+      "type": "sell",
+      "asset": "WLFI33251-USD",
+      "price": 0.02,
+      "change": -50.96,
+      "category": "stock",
+      "text": "WLFI33251-USD -51.0% drop @ $0.02"
+    },
+    {
       "type": "buy",
       "asset": "LAES",
       "price": 1.37,
@@ -41,14 +49,6 @@
       "change": 8.2,
       "category": "stock",
       "text": "DJT +8.2% momentum @ $3.96"
-    },
-    {
-      "type": "buy",
-      "asset": "BB",
-      "price": 9.05,
-      "change": 7.61,
-      "category": "stock",
-      "text": "BB +7.6% momentum @ $9.05"
     },
     {
       "type": "watch",
@@ -144,7 +144,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-11-28T16:16:06.259680",
+    "timestamp": "2026-11-28T16:17:43.181850",
     "prices": [
       {
         "name": "Bittensor",
@@ -446,8 +446,15 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-11-28T16:15:40.926613",
+    "timestamp": "2026-11-28T16:17:18.399952",
     "trending": [
+      {
+        "symbol": "WLFI33251-USD",
+        "price": 0.02,
+        "change": -0.02,
+        "change_percent": -50.96,
+        "name": "World Liberty Financial USD"
+      },
       {
         "symbol": "LAES",
         "price": 1.37,
@@ -463,11 +470,11 @@
         "name": "Trump Media & Technology Group "
       },
       {
-        "symbol": ".RUT",
-        "price": 2750.3,
-        "change": 65.36,
-        "change_percent": 2.43,
-        "name": "Russell 2000"
+        "symbol": "GC=F",
+        "price": 3639.6,
+        "change": 103.8,
+        "change_percent": 2.94,
+        "name": "Gold Dec 26"
       },
       {
         "symbol": "SCHD",
@@ -477,32 +484,32 @@
         "name": "Schwab US Dividend Equity ETF"
       },
       {
-        "symbol": ".DJI",
-        "price": 50774.94,
-        "change": 756.24,
-        "change_percent": 1.51,
-        "name": "Dow Jones Industrial Average"
+        "symbol": ".RUT",
+        "price": 2750.297,
+        "change": 46.24,
+        "change_percent": 1.71,
+        "name": "RUSS 2K"
       },
       {
-        "symbol": "SOL-USD",
-        "price": 70.55,
-        "change": -1.03,
-        "change_percent": -1.44,
-        "name": "Solana USD"
+        "symbol": "O",
+        "price": 60.51,
+        "change": 0.96,
+        "change_percent": 1.61,
+        "name": "Realty Income Corporation"
       },
       {
         "symbol": ".SPX",
         "price": 7297.49,
-        "change": 96.4,
-        "change_percent": 1.34,
+        "change": 114.71,
+        "change_percent": 1.6,
         "name": "S&P 500"
       },
       {
-        "symbol": "VFIAX",
-        "price": 674.46,
-        "change": 8.94,
-        "change_percent": 1.34,
-        "name": "Vanguard 500 Index Fd Admiral S"
+        "symbol": "SOL-USD",
+        "price": 70.51,
+        "change": -1.07,
+        "change_percent": -1.5,
+        "name": "Solana USD"
       },
       {
         "symbol": "FXAIX",
@@ -512,24 +519,38 @@
         "name": "Fidelity 500 Index Fund"
       },
       {
+        "symbol": "VFIAX",
+        "price": 674.46,
+        "change": 8.94,
+        "change_percent": 1.34,
+        "name": "Vanguard 500 Index Fd Admiral S"
+      },
+      {
+        "symbol": ".DJI",
+        "price": 50774.94,
+        "change": 591.99,
+        "change_percent": 1.18,
+        "name": "DJIA"
+      },
+      {
         "symbol": "XRP-USD",
         "price": 0.94,
         "change": -0.01,
-        "change_percent": -0.85,
+        "change_percent": -0.9,
         "name": "XRP USD"
       },
       {
         "symbol": "ETH-USD",
-        "price": 1648.27,
-        "change": -12.81,
-        "change_percent": -0.77,
+        "price": 1647.47,
+        "change": -13.61,
+        "change_percent": -0.82,
         "name": "Ethereum USD"
       },
       {
         "symbol": "BTC-USD",
-        "price": 59444.71,
-        "change": -421.66,
-        "change_percent": -0.7,
+        "price": 59432.86,
+        "change": -433.51,
+        "change_percent": -0.72,
         "name": "Bitcoin USD"
       }
     ],
@@ -961,7 +982,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-11-28T16:16:01.682032",
+    "timestamp": "2026-11-28T16:17:39.307871",
     "items": [
       {
         "symbol": "SPX",
@@ -1055,44 +1076,44 @@
       },
       {
         "symbol": "TAO",
-        "price": 182.56,
-        "change": -1.16,
+        "price": 182.44,
+        "change": -1.36,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 59460,
-        "change": -0.82,
+        "price": 59444,
+        "change": -0.9,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1648.47,
-        "change": -1.29,
+        "price": 1647.91,
+        "change": -1.4,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 70.56,
-        "change": -2.1,
+        "price": 70.52,
+        "change": -2.23,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
         "price": 9.13,
-        "change": -1.92,
+        "change": -2.07,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
         "price": 6.46,
-        "change": -2.64,
+        "change": -2.72,
         "type": "crypto"
       },
       {
         "symbol": "WLFI33251-USD",
         "price": 0.02,
-        "change": -51.01,
+        "change": -51.26,
         "type": "mover"
       },
       {
@@ -1193,6 +1214,16 @@
       "author": ""
     },
     {
+      "title": "How Warren Buffett has lived to 96 only eating junk food: longevity gurus",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbk9xSmppR3pRVzZreDZhZE96MXNGU25GOWZCbUVONGFYRXlnUExkVUc3bGN3RzI5THFMaUZabzFvRUdMTEpsZ0JVZ0hQNENxZWZxY2JtSXVOaGkxWGtYSVkwY2ZFMWpHVklNRGZZQks5VVpPYVVqaVNiN0RSeEN3cFdpWWhPS3lYVzRIdF9kMllEMkdFVm51OWs4Y0xEVG45N0JpRWJXZw?oc=5",
+      "source": "Business Insider",
+      "category": "business",
+      "published": "Sat, 28 Nov 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
       "title": "5 sedans I'd buy if I planned to keep my next car for 10 years",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORWxLS25pbDRxMjVMSS1ReXNlMGtFaXZvTXc5LUtIalRwWkM3TkYtUEVxcjIxcmNaYmpzVnI5MTNtbU5nckNnYlB5d0pOYUF4eVpvTEVmZ0VYLUc2OG9rNlhITUw0anlsYjV6MFFucHRPX3RBT0phTm9LUFBxMVdtcEpIN3MwdV9zTUlpdkNmMzRGZVVOSXJmV25oVlMzSFZWUW9teUI0VXBjeFJhNGc?oc=5",
       "source": "USA Today",
@@ -1206,16 +1237,6 @@
       "title": "Small Business Saturday puts local American businesses front and center",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnRuWkZEclRqc2FFX1pDNzcyNGRHV0pxeDluWHhBZU9JUE0zSEZEeS1nU1F3SWY1Q3VwQTl1bXlHLVE2ekZOSWxHWXlLT2tEOHlnRUVqcWRQRVZfeGI5WVlyRmp5a1JBQUZpNVNvTTdjblRNU3dFbWdLdVZJV1dvdzREV1JGNEt6Tmw4YTZkMHNSaG5JdXNENG9xOE0zbUozYnRCSNIBqgFBVV95cUxQbDZ4V1lzZ1hwVktLSkFGY2ExVHZoa0NWTDBlUmgxU0ZveTFQb3pCWkhWYnNUWkdjQmZEaXE5YVhHQy0xekhNVUVTTE9rdHhycDJycXgzV0pIeUhMdVVrTGxvS2ZkU3U4NkdzUk9EaW5aMExfNVc0X21MR2pyR3J0X3hSSGhleTBGMlgwUktVZ2ZxYU0xQk9qamFuNnRiTl83SnJpdVVoSXVMZw?oc=5",
       "source": "Fox Business",
-      "category": "business",
-      "published": "Sat, 28 Nov 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "How Warren Buffett has lived to 96 only eating junk food: longevity gurus",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbk9xSmppR3pRVzZreDZhZE96MXNGU25GOWZCbUVONGFYRXlnUExkVUc3bGN3RzI5THFMaUZabzFvRUdMTEpsZ0JVZ0hQNENxZWZxY2JtSXVOaGkxWGtYSVkwY2ZFMWpHVklNRGZZQks5VVpPYVVqaVNiN0RSeEN3cFdpWWhPS3lYVzRIdF9kMllEMkdFVm51OWs4Y0xEVG45N0JpRWJXZw?oc=5",
-      "source": "Business Insider",
       "category": "business",
       "published": "Sat, 28 Nov 2026 ",
       "description": "",
@@ -1501,7 +1522,7 @@
     "changePercent": 2.61,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Sat 28 Nov: 26,726.39, up +2.61% -- BULLISH. strong +2.61% move. Counter: price below SMA20, RSI 48.4 neutral-bearish, MACD bearish. Ride momentum with stops below session low.",
-    "timestamp": "2026-11-28T11:16:13.175133"
+    "timestamp": "2026-11-28T11:17:49.940920"
   },
   "sticky": {
     "cnbc": [

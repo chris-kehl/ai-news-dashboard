@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-29T06:16:13.286987",
-  "summary": "Key topics today:\n- - Silently degrading the model's capabilities is sabotage (r/HackerNews, 101 pts)\n- - FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have (r/HackerNews, 1 pts)\n- - 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail (r/HackerNews, 1 pts)\n- - Attention Kmart shoppers \u2013 music played over the store PA (r/HackerNews, 1 pts)\n- - Get a Cable Modem Go to Jail (1999) (r/HackerNews, 1 pts)",
+  "timestamp": "2026-11-29T06:20:48.141239",
+  "summary": "Key topics today:\n- - Silently degrading the model's capabilities is sabotage (r/HackerNews, 101 pts)\n- - 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail (r/HackerNews, 1 pts)\n- - FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have (r/HackerNews, 1 pts)\n- - Attention Kmart shoppers \u2013 music played over the store PA (r/HackerNews, 1 pts)\n- - Get a Cable Modem Go to Jail (1999) (r/HackerNews, 1 pts)",
   "signals": [
     {
       "type": "watch",
@@ -28,19 +28,19 @@
     },
     {
       "type": "buy",
-      "asset": "NIO",
-      "price": 2.85,
-      "change": 10.47,
-      "category": "stock",
-      "text": "NIO +10.5% momentum @ $2.85"
-    },
-    {
-      "type": "buy",
       "asset": "BB",
       "price": 9.05,
       "change": 7.61,
       "category": "stock",
       "text": "BB +7.6% momentum @ $9.05"
+    },
+    {
+      "type": "buy",
+      "asset": "PLTR",
+      "price": 172.17,
+      "change": 6.82,
+      "category": "stock",
+      "text": "PLTR +6.8% momentum @ $172.17"
     }
   ],
   "reddit": [
@@ -53,19 +53,19 @@
       "created": ""
     },
     {
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "subreddit": "HackerNews",
-      "score": 1,
-      "comments": 0,
-      "url": "https://arxiv.org/abs/2609.37693",
-      "created": ""
-    },
-    {
       "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
       "subreddit": "HackerNews",
       "score": 1,
       "comments": 0,
       "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "created": ""
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "subreddit": "HackerNews",
+      "score": 1,
+      "comments": 0,
+      "url": "https://arxiv.org/abs/2609.37693",
       "created": ""
     },
     {
@@ -128,7 +128,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-11-29T11:16:03.532981",
+    "timestamp": "2026-11-29T11:20:39.214476",
     "prices": [
       {
         "name": "Bittensor",
@@ -430,7 +430,7 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-11-29T11:15:40.092448",
+    "timestamp": "2026-11-29T11:20:16.105697",
     "trending": [
       {
         "symbol": "^VIX",
@@ -440,18 +440,32 @@
         "name": "CBOE Volatility Index"
       },
       {
-        "symbol": "NIO",
-        "price": 2.85,
-        "change": 0.27,
-        "change_percent": 10.47,
-        "name": "NIO Inc."
+        "symbol": "WDC",
+        "price": 292.11,
+        "change": 18.16,
+        "change_percent": 6.63,
+        "name": "Western Digital Corporation"
       },
       {
-        "symbol": "MSTR",
-        "price": 81.62,
-        "change": 4.07,
-        "change_percent": 5.25,
-        "name": "Strategy Inc"
+        "symbol": "^KS11",
+        "price": 4915.68,
+        "change": 218.17,
+        "change_percent": 4.64,
+        "name": "KOSPI Composite Index"
+      },
+      {
+        "symbol": "GC=F",
+        "price": 3668.5,
+        "change": 132.7,
+        "change_percent": 3.75,
+        "name": "Gold Dec 26"
+      },
+      {
+        "symbol": "AVGO",
+        "price": 312.34,
+        "change": 11.26,
+        "change_percent": 3.74,
+        "name": "Broadcom Inc."
       },
       {
         "symbol": "test",
@@ -461,10 +475,17 @@
         "name": "YieldMax TSLA Performance & Dis"
       },
       {
+        "symbol": "GLD",
+        "price": 334.4,
+        "change": 8.95,
+        "change_percent": 2.75,
+        "name": "SPDR Gold Shares"
+      },
+      {
         "symbol": "XRP-USD",
         "price": 0.92,
         "change": -0.02,
-        "change_percent": -2.18,
+        "change_percent": -1.9,
         "name": "XRP USD"
       },
       {
@@ -482,11 +503,25 @@
         "name": "S&P 500"
       },
       {
+        "symbol": "WLFI33251-USD",
+        "price": 0.02,
+        "change": -0.0,
+        "change_percent": -1.42,
+        "name": "World Liberty Financial USD"
+      },
+      {
         "symbol": "ETH-USD",
-        "price": 1621.4,
-        "change": -24.59,
-        "change_percent": -1.49,
+        "price": 1625.62,
+        "change": -20.37,
+        "change_percent": -1.24,
         "name": "Ethereum USD"
+      },
+      {
+        "symbol": "TSM",
+        "price": 353.34,
+        "change": 4.14,
+        "change_percent": 1.19,
+        "name": "Taiwan Semiconductor Manufactur"
       },
       {
         "symbol": ".DJI",
@@ -497,24 +532,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 58627.74,
-        "change": -693.68,
-        "change_percent": -1.17,
+        "price": 58725.03,
+        "change": -596.39,
+        "change_percent": -1.01,
         "name": "Bitcoin USD"
-      },
-      {
-        "symbol": "WLFI33251-USD",
-        "price": 0.02,
-        "change": -0.0,
-        "change_percent": -0.71,
-        "name": "World Liberty Financial USD"
-      },
-      {
-        "symbol": "WMT",
-        "price": 133.13,
-        "change": 0.82,
-        "change_percent": 0.62,
-        "name": "Walmart Inc."
       }
     ],
     "meme_momentum": [
@@ -945,7 +966,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-11-29T11:15:59.893500",
+    "timestamp": "2026-11-29T11:20:35.619503",
     "items": [
       {
         "symbol": "SPX",
@@ -1039,38 +1060,38 @@
       },
       {
         "symbol": "TAO",
-        "price": 177.33,
-        "change": -3.1,
+        "price": 177.86,
+        "change": -2.82,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 58652,
-        "change": -0.96,
+        "price": 58703,
+        "change": -0.85,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1621.99,
-        "change": -1.49,
+        "price": 1624.07,
+        "change": -1.34,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 69.62,
-        "change": -1.54,
+        "price": 69.75,
+        "change": -1.42,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 9.07,
-        "change": -0.8,
+        "price": 9.11,
+        "change": -0.34,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 6.29,
-        "change": -3.08,
+        "price": 6.3,
+        "change": -2.96,
         "type": "crypto"
       },
       {
@@ -1130,22 +1151,12 @@
       {
         "symbol": "XRP-USD",
         "price": 0.92,
-        "change": -2.11,
+        "change": -1.91,
         "type": "mover"
       }
     ]
   },
   "business": [
-    {
-      "title": "Americans pour $13.1B into Black Friday online shopping, beating expectations",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVBpMnlRMTlQYUk2ZkluMXJUeWl4Z3lBbnhLeG92MVdleUcwMmQ4MGxlSTRpdnZWTzRqT3NJVzdoR21jZ1RLUW5KNnBiOXR1a1dac09OMU9jcWhkQm5SM2dJUHUzdFZCS3BSSVEybC13MEdwaHdXbjRtM1MyTWJUaDRXOHhYeDFVX080TXlSSjXSAZYBQVVfeXFMT013VEhWRmlJTkxyaXNDMU56RWVTRk9tTDhUOWJ2c3lOaWtkc2h4SFdqMEs2eVNKaHRma2x2VXoyX00yRWpSY0IxQmxpUllrWDl2TGdlUTdCakZRUE1ieW5vb0M1bllET0d3cWRtZWRWWEswVGpQamc2TzU0MjB4b3Zqek5oTTkzdXV2dmVrcmNaUzNYeXFB?oc=5",
-      "source": "Fox Business",
-      "category": "business",
-      "published": "Sun, 29 Nov 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
     {
       "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3hCbjBXZThOZm1DZlNJa2MwZ0VDMFJFUXkwbDBNc2RlTmUtY1B5N0t0MlVPM0wySDh6TkxuY2daN0hHOWVyREdvTjhaWmcyRVpYcHdFc29adU1LRFRLS3R2aUEtcjVEdXBISUVDUXFsemdXa1ZpQXFjY3ZtSnhVeHdsR1NpMUN5elVtY21hNEZBUQ?oc=5",
@@ -1162,6 +1173,16 @@
       "source": "Fortune",
       "category": "business",
       "published": "Sat, 28 Nov 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Americans pour $13.1B into Black Friday online shopping, beating expectations",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVBpMnlRMTlQYUk2ZkluMXJUeWl4Z3lBbnhLeG92MVdleUcwMmQ4MGxlSTRpdnZWTzRqT3NJVzdoR21jZ1RLUW5KNnBiOXR1a1dac09OMU9jcWhkQm5SM2dJUHUzdFZCS3BSSVEybC13MEdwaHdXbjRtM1MyTWJUaDRXOHhYeDFVX080TXlSSjXSAZYBQVVfeXFMT013VEhWRmlJTkxyaXNDMU56RWVTRk9tTDhUOWJ2c3lOaWtkc2h4SFdqMEs2eVNKaHRma2x2VXoyX00yRWpSY0IxQmxpUllrWDl2TGdlUTdCakZRUE1ieW5vb0M1bllET0d3cWRtZWRWWEswVGpQamc2TzU0MjB4b3Zqek5oTTkzdXV2dmVrcmNaUzNYeXFB?oc=5",
+      "source": "Fox Business",
+      "category": "business",
+      "published": "Sun, 29 Nov 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1187,9 +1208,19 @@
       "author": ""
     },
     {
-      "title": "Norse Atlantic filing for bankruptcy, all flights canceled",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUENNeV9WRmFzRWJ5NlgtZG9NRWktaENBS1ZSOHpWMWt3TW53d0ZEekJHbjNwWUJydGliRmFRY0FiejFhUG5JanlFOU1iY21ta3BlbmJnUjNBSU5VUk50UDBrVk1CNlRIbV92eC1jYzZyOHBDU2pRV1NWRmFsc1pxM2hRU2dlQnloWlBjcWN0YzhFR3Z1Q1YxN0gtNThob1ppSVBKRkRGeGI2TmNKU19XemxGZUtyRjVW?oc=5",
+      "title": "When do Social Security payments go out for December? See schedule",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzJ2aS05MzFjMTRqOC1lS3pCRTJ1UlpWelN6aDBTU2RMWFlVNlI4TmxjTW9SbkliZlZ5T0FMZW0tcjNYOWQyRXFfX2M0eGNJTWJJVlF1bGJqaTNrTm43OFVzcy02anZ5REtTRHNRWEM4VEw1Tm8xZUQzcksxNWxUcnB3Q1hYM0NQMFZIQVJTemdPeC1fWVlzd01tZUI3TjhwbEozRW9xVDhmRVU?oc=5",
       "source": "USA Today",
+      "category": "business",
+      "published": "Sat, 28 Nov 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Norse Atlantic Files For Bankruptcy After Lessors Terminate Leases On Its 12 Boeing 787s",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnRVRwSlRxNUFsakJONWg5UWtnYmFGVUlnbkR5UlYtSS1Tdk1zVWk3R1NObjJpOHpaT2gxSXdBT0dmeXFZQUxEZlFyRUY0TXlwZmxPaUNfeDloVHprdkg3bTZsd1hwTFBROWlzWThZZW4wMjZpYkJn?oc=5",
+      "source": "Simple Flying",
       "category": "business",
       "published": "Fri, 27 Nov 2026 ",
       "description": "",
@@ -1202,16 +1233,6 @@
       "source": "The New York Times",
       "category": "business",
       "published": "Sat, 28 Nov 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "AMD vs. Nvidia Stock: Who Has the Edge Heading Into 2027?",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3c3BNWEthVFEtc1NCenFFRU5MM1Q0cEhnaDA0VDlTNDh5MU5jY0pQdnEzYzRBNXZNY1ZjUXZLQm5uZ2g4bURsZjBpdEZ2cTZ5VW54di1NSmhHZGpa?oc=5",
-      "source": "I/O Fund",
-      "category": "business",
-      "published": "Fri, 27 Nov 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1517,7 +1538,7 @@
     "changePercent": 2.61,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Sun 29 Nov: 26,726.39, up +2.61% -- BULLISH. strong +2.61% move. Counter: price below SMA20, RSI 48.4 neutral-bearish, MACD bearish. Ride momentum with stops below session low.",
-    "timestamp": "2026-11-29T06:16:11.341792"
+    "timestamp": "2026-11-29T06:20:45.984112"
   },
   "sticky": {
     "cnbc": [

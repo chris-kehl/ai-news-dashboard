@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T00:01:11.950525",
+  "timestamp": "2026-11-29T00:07:30.467324",
   "summary": "Key topics today:\n- - GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims (r/HackerNews, 201 pts)\n- - Silently degrading the model's capabilities is sabotage (r/HackerNews, 101 pts)\n- - Does Task Framing Change How Claude Code Works? A Preliminary Study (r/HackerNews, 101 pts)\n- - Language Modeling Is Compression [pdf] (r/HackerNews, 101 pts)\n- - Attention Kmart shoppers \u2013 music played over the store PA (r/HackerNews, 1 pts)",
   "signals": [
     {
@@ -28,6 +28,14 @@
     },
     {
       "type": "buy",
+      "asset": "BBAI",
+      "price": 1.7,
+      "change": 10.39,
+      "category": "stock",
+      "text": "BBAI +10.4% momentum @ $1.70"
+    },
+    {
+      "type": "buy",
       "asset": "DJT",
       "price": 3.96,
       "change": 8.2,
@@ -41,14 +49,6 @@
       "change": 7.61,
       "category": "stock",
       "text": "BB +7.6% momentum @ $9.05"
-    },
-    {
-      "type": "buy",
-      "asset": "PLTR",
-      "price": 172.17,
-      "change": 6.82,
-      "category": "stock",
-      "text": "PLTR +6.8% momentum @ $172.17"
     },
     {
       "type": "watch",
@@ -117,6 +117,14 @@
       "created": ""
     },
     {
+      "title": "Optimizing Rustc's next trait solver",
+      "subreddit": "HackerNews",
+      "score": 1,
+      "comments": 0,
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "created": ""
+    },
+    {
       "title": "Show HN: I made a tiny live replica of SFO",
       "subreddit": "HackerNews",
       "score": 1,
@@ -131,20 +139,12 @@
       "comments": 0,
       "url": "https://blog.jsbarretto.com/post/understanding",
       "created": ""
-    },
-    {
-      "title": "Optimizing Rustc's next trait solver",
-      "subreddit": "HackerNews",
-      "score": 1,
-      "comments": 0,
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-11-29T05:01:02.712849",
+    "timestamp": "2026-11-29T05:07:04.051326",
     "prices": [
       {
         "name": "Bittensor",
@@ -446,8 +446,15 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-11-29T05:00:39.805265",
+    "timestamp": "2026-11-29T05:06:41.221332",
     "trending": [
+      {
+        "symbol": "BBAI",
+        "price": 1.7,
+        "change": 0.16,
+        "change_percent": 10.39,
+        "name": "BigBear.ai, Inc."
+      },
       {
         "symbol": "DJT",
         "price": 3.96,
@@ -456,18 +463,18 @@
         "name": "Trump Media & Technology Group "
       },
       {
-        "symbol": "HPE",
-        "price": 42.76,
-        "change": 2.57,
-        "change_percent": 6.39,
-        "name": "Hewlett Packard Enterprise Comp"
+        "symbol": "MSTR",
+        "price": 81.62,
+        "change": 4.07,
+        "change_percent": 5.25,
+        "name": "Strategy Inc"
       },
       {
-        "symbol": "GC=F",
-        "price": 3668.5,
-        "change": 132.7,
-        "change_percent": 3.75,
-        "name": "Gold Dec 26"
+        "symbol": "WLFI33251-USD",
+        "price": 0.02,
+        "change": 0.0,
+        "change_percent": 3.13,
+        "name": "World Liberty Financial USD"
       },
       {
         "symbol": "SHAZ",
@@ -477,18 +484,11 @@
         "name": "SharonAI Holdings, Inc."
       },
       {
-        "symbol": "WLFI33251-USD",
-        "price": 0.02,
-        "change": 0.0,
-        "change_percent": 2.3,
-        "name": "World Liberty Financial USD"
-      },
-      {
-        "symbol": "SPMO",
-        "price": 124.0,
-        "change": 2.48,
-        "change_percent": 2.04,
-        "name": "Invesco S&P 500 Momentum ETF"
+        "symbol": "^TNX",
+        "price": 4.94,
+        "change": 0.09,
+        "change_percent": 1.82,
+        "name": "CBOE Interest Rate 10 Year T No"
       },
       {
         "symbol": ".RUT",
@@ -498,18 +498,18 @@
         "name": "RUSS 2K"
       },
       {
+        "symbol": "O",
+        "price": 60.51,
+        "change": 0.96,
+        "change_percent": 1.61,
+        "name": "Realty Income Corporation"
+      },
+      {
         "symbol": ".SPX",
         "price": 7297.49,
         "change": 114.71,
         "change_percent": 1.6,
         "name": "S&P 500"
-      },
-      {
-        "symbol": "ES=F",
-        "price": 7308.25,
-        "change": 112.5,
-        "change_percent": 1.56,
-        "name": "E-Mini S&P 500 Dec 26"
       },
       {
         "symbol": "PEP",
@@ -526,32 +526,32 @@
         "name": "DJIA"
       },
       {
-        "symbol": "CL=F",
-        "price": 83.08,
-        "change": -0.6,
-        "change_percent": -0.72,
-        "name": "Crude Oil Jan 27"
-      },
-      {
         "symbol": "XRP-USD",
         "price": 0.93,
         "change": -0.01,
-        "change_percent": -0.69,
+        "change_percent": -0.72,
         "name": "XRP USD"
       },
       {
         "symbol": "ETH-USD",
-        "price": 1641.52,
-        "change": -4.48,
-        "change_percent": -0.27,
+        "price": 1643.47,
+        "change": -2.53,
+        "change_percent": -0.15,
         "name": "Ethereum USD"
       },
       {
         "symbol": "BTC-USD",
-        "price": 59270.08,
-        "change": -52.37,
-        "change_percent": -0.09,
+        "price": 59335.47,
+        "change": 13.02,
+        "change_percent": 0.02,
         "name": "Bitcoin USD"
+      },
+      {
+        "symbol": "WLFI-USD",
+        "price": 0,
+        "change": 0,
+        "change_percent": 0,
+        "name": "World Liberty Financial (wlfi.club) USD"
       }
     ],
     "meme_momentum": [
@@ -982,7 +982,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-11-29T05:00:58.645462",
+    "timestamp": "2026-11-29T05:07:00.819471",
     "items": [
       {
         "symbol": "SPX",
@@ -1076,39 +1076,45 @@
       },
       {
         "symbol": "TAO",
-        "price": 180.41,
-        "change": -3.24,
+        "price": 180.54,
+        "change": -3.02,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 59292,
-        "change": -1.05,
+        "price": 59328,
+        "change": -0.87,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1642.46,
-        "change": -1.1,
+        "price": 1643.63,
+        "change": -0.85,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 70.33,
-        "change": -1.62,
+        "price": 70.4,
+        "change": -1.44,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 9.13,
-        "change": -0.83,
+        "price": 9.14,
+        "change": -0.64,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 6.42,
-        "change": -2.39,
+        "price": 6.43,
+        "change": -2.17,
         "type": "crypto"
+      },
+      {
+        "symbol": "BBAI",
+        "price": 1.7,
+        "change": 10.39,
+        "type": "mover"
       },
       {
         "symbol": "DJT",
@@ -1141,27 +1147,21 @@
         "type": "mover"
       },
       {
-        "symbol": "GC=F",
-        "price": 3668.5,
-        "change": 3.75,
-        "type": "mover"
-      },
-      {
-        "symbol": "WLFI33251-USD",
-        "price": 0.02,
-        "change": 3.42,
-        "type": "mover"
-      },
-      {
         "symbol": "SHAZ",
         "price": 17.28,
         "change": 3.1,
         "type": "mover"
       },
       {
-        "symbol": "SPMO",
-        "price": 124.0,
-        "change": 2.04,
+        "symbol": "WLFI33251-USD",
+        "price": 0.02,
+        "change": 3.01,
+        "type": "mover"
+      },
+      {
+        "symbol": "^TNX",
+        "price": 4.94,
+        "change": 1.82,
         "type": "mover"
       },
       {
@@ -1174,9 +1174,9 @@
   },
   "business": [
     {
-      "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmQ4UmVJampWWTVTbVRZUXdmOWV3NTJjUmtEandlYjJHMmxUNjVHekdQTzNtR3ktdUZ1WHNtQWV6a1I5ZkkyT0didzczVlhhZHcydnc0V0xjdnRBRzVPMk1RQ0E1bzkyYUItSENJVl8wWlRkYXNWajlsbE1LRmJuTlQtRjhSZTNUemxBSHg0M3FuaDlqdV9ENzQ5Yw?oc=5",
-      "source": "AP News",
+      "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qR0RqOU9PMlpXRHlYQXRFSy1GcFFfbE45eFdQOHJFM0JKaDFJN3k3VFJ5X1hNcmxaODB0cmxSRGFYX0hXQU9hQU95RWxrVDBTQTN1SDQzaHY5MFIxVEFOaUtHM2NoT28tVjJKelQ3c0ZfSzNsYThkeEFB?oc=5",
+      "source": "The New York Times",
       "category": "business",
       "published": "Sat, 28 Nov 2026 ",
       "description": "",
@@ -1234,9 +1234,9 @@
       "author": ""
     },
     {
-      "title": "The best Black Friday fashion deals, from Hoka sneakers to Kate Spade bags and Hanes basics",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUm5aRWFfbHJxX18xTTdSNzdoZFpqdnM1UlA5cENWWFZxc2hpZldHMGNrRmg3NllmYjNSYkx1QnllUU1lYXdCdi1NaGxlSjV6M2g5RFJZWnlFRUlyTUV5ZXk4R3hqaTJaOU5ycEdZazBRNXBTMk0xYV81aUwxZVZWX3ljdlZBRVdFTUktMGs1Z0xHdTRCb0xwRjVIenNZU0xYbC1GY2VSbFYxVmpPSlVlYThSSjIweXJwRTRhNFhOQklBUXBXaUNCYkFYMWV0bmE2aHFNZzZZSHdlbWJVMUNkRFpiZmxQMUhlQ1hTNXpWbExfZw?oc=5",
-      "source": "Yahoo",
+      "title": "Looking for affordable finds this Black Friday? These deals are all under $50",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJseGdhY09CbHQ3bW5LZG5OYlo1bDktdUk3X1gxVms3b0J3bGVJSy1lQnJLd3RwV1d4NXNyOW5uOURfYV9WcHhEYVFiQTJFM2EyTUhzUlNXRm9pelhrV211eDZqLUlfaTRGaE1ycndONTZiT2VyRGlILUJNQXo2Uzk4M0NGM2JSMDN3?oc=5",
+      "source": "NBC News",
       "category": "business",
       "published": "Sat, 28 Nov 2026 ",
       "description": "",
@@ -1244,9 +1244,9 @@
       "author": ""
     },
     {
-      "title": "Nvidia's Blackwell chips found at China data center linked to Alice Huang",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1BadkNUbVhaMnJsLUJvaEJvVGtobHVkYzByYWpZYm8wdEc1V085eHZDbEJidTJLT0FIendsU28yX0kzTzctam1OS2JUWjZ2Yl94ZHZGWjhUWDdyX1g5aTVFZTN1ZF9pUkkyUEM5WTc5ZVV6d1hvd21EdmpabDU4cVVfR1dnNG83OGpnb29ORXZldUtHMHh2TUhhLVVwbmN0RVF4alJISHk1NTBtUlR4Q1kyYnU4c1VZaXBTUFgwT3lwNUk?oc=5",
-      "source": "Korea JoongAng Daily",
+      "title": "Small Business Saturday puts local American businesses front and center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnRuWkZEclRqc2FFX1pDNzcyNGRHV0pxeDluWHhBZU9JUE0zSEZEeS1nU1F3SWY1Q3VwQTl1bXlHLVE2ekZOSWxHWXlLT2tEOHlnRUVqcWRQRVZfeGI5WVlyRmp5a1JBQUZpNVNvTTdjblRNU3dFbWdLdVZJV1dvdzREV1JGNEt6Tmw4YTZkMHNSaG5JdXNENG9xOE0zbUozYnRCSNIBqgFBVV95cUxQbDZ4V1lzZ1hwVktLSkFGY2ExVHZoa0NWTDBlUmgxU0ZveTFQb3pCWkhWYnNUWkdjQmZEaXE5YVhHQy0xekhNVUVTTE9rdHhycDJycXgzV0pIeUhMdVVrTGxvS2ZkU3U4NkdzUk9EaW5aMExfNVc0X21MR2pyR3J0X3hSSGhleTBGMlgwUktVZ2ZxYU0xQk9qamFuNnRiTl83SnJpdVVoSXVMZw?oc=5",
+      "source": "Fox Business",
       "category": "business",
       "published": "Sat, 28 Nov 2026 ",
       "description": "",
@@ -1306,9 +1306,9 @@
       "author": ""
     },
     {
-      "title": "Apple's Latest, Greatest Laptop Is The Lowest Price In History For Cyber Week",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnJfeVowSjRIOGJ6b0loYUU2RmdTWDhCYVFYNWxPMFhqMG9zaWJhVlQ0bENleGxpc0dmUEFCQ1Nsb01PYkhaWXREMGFfNFFfTzZXY29KbFByMkxlZUVnMHZqaHJZZDJXXzZIbXlFVEphMFdnSDlldlVMald0c09jdGdGaDlVeDM3cVR4bGF2Q3QtVnpGUE1Ca2tBUWx0ZWJLMGow0gGoAUFVX3lxTE1ralNReS12Zy1WbnZFQTZQWHFXWE9ZQlV0akJFOHJKNHVNenBjNnFocGx1MXo2WERpb21KRGtIVVBvVzQ4dnFKNFZHaDByYk1Ed0pwcEllSHFwanhra2Nqc0stMEhtbDRDTkpWWTItZUp0ekRROGRtdnVwOEZrNloxSzVaMy15LUswSUF1WEpyU3hHSVBCVEJ1WHlSdFpDd05aNUd1djZGbg?oc=5",
-      "source": "HuffPost",
+      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObFpZdk93Vmh3R1JleFQ0eGdvaS1rZTMxNVNfRy1RbG93RGZhY2ozVktGc2ZuakNzZXZ0cDN5Y2ttdXVENlVJVmtoX0hNZGhQb3M5S1RNYkMwd0JrZXdLNXJiLUExNjFHS0lZLXRlYUYxX3VLYlhOZW9nazRhTHFEc000TnFLU0FQR2FJ?oc=5",
+      "source": "The Verge",
       "category": "business",
       "published": "Sat, 28 Nov 2026 ",
       "description": "",
@@ -1316,19 +1316,19 @@
       "author": ""
     },
     {
-      "title": "How To Get an iPhone Duo or iPhone 18 Pro at No Cost Through T-Mobile for Black Friday",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTNXRLX3VyY1pKZDVKR19aSmFuVDN3ck1nQ0RJaEthelNsVDJJQk16VUNDRDVtTFFWSnUxcGlMdWtCZ0lKQ01tUEUzSUpLemI1aEYyVkhWWnRwaU1SQnBRdEFqeHgwZks5ZDlrb1ZR?oc=5",
+      "title": "The 60+ Best Black Friday Accessory Deals on iPhone Chargers, TVs, Headphones, and More",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4NVZ5aXVQWjhvOE9HVFBiS1JPRDhCRTNURDVBRFB1NVBNVExNQktNZVpOS2FHNGNDWUtrR0dnYUFLcXBOVFY0Q2lkelB4WE1DTTN1OTVsWmxNRGJhTWp0NDVmWW43RzRSS0N0TUxjWkt0MFBwSmdLSnZFT0R6XzQ?oc=5",
       "source": "MacRumors",
       "category": "business",
-      "published": "Wed, 25 Nov 2026 ",
+      "published": "Sat, 28 Nov 2026 ",
       "description": "",
       "score": 0,
       "author": ""
     },
     {
-      "title": "Deal: the Apple AirPods Pro 3 are 40% off, the Samsung Galaxy Buds4 Pro are 32% off - GSMArena.com news",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObk1JM05ZWjdQN1NmTXdFSE95Z3Y3eHRXNFh0djZJeEhjdE43SGpTM0Y4RkstU2RMUzM3Y2t1VlN4dDBpUVl3OGZSQm5iM29qaXg1TjFIMExlTzd0UEhDRmtpcjZEbXFocWZ3bHdRLXVFdDd0VTVlajFnWUsxNnpSNkVKRDBSdDFrWm5YMUh0R3h2R2NyYVZ2S1R4Q21YUkhEZllsQ0k4ZnBpbkZEblREaFlFNVNhWkJUdlpz0gG3AUFVX3lxTE1EakRxemtmelFPZ1lCa3RNOG8tN1dlWkdUeVV3dnpMa2pLb2FLVzVGdGw2OWxzTkpWM29Va0h5bDBKYXNVUlJURmxDSHRwTHdWenViRHpsOE1NV3FpQnExYW1NVXFJclRERWdyd1FpQUJDX0w4eE5xWUttY0JNb0d5UldPMFVLZloxSkxTaHYtZHdFMC1sTExObjZoc0Y3aFFxSU5YRktrZ2ZQa3VDd1dhUllmZjlxQQ?oc=5",
-      "source": "GSMArena.com",
+      "title": "Apple\u2019s AirPods hit their lowest price ever after Black Friday",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWjVHaHNxU1NiMk5GdVBoOXdsU0VRcnRaWUhMN1VNUWxOVzlDQW9HeXhac0ZGMjVuTWc3ZnZ4OE1tZ3lvYmRvSk9hUnBjejlHSHBsaDBKNU4xaXl6VENNZEd2eWhyUHl6NUV1cWRVY0puNlFqMWRxRXZ2OTIyX1RNQ0poeFlMOTA5M0MtTmRWeXppUzUteTY4RUxiQjUxYnZLSE5CN19fM2dFZ0E3a2JQbHdwUDBIaXc?oc=5",
+      "source": "New York Post",
       "category": "business",
       "published": "Sat, 28 Nov 2026 ",
       "description": "",
@@ -1460,100 +1460,100 @@
   ],
   "github": [
     {
+      "name": "public-apis/public-apis",
+      "description": "A collective list of free APIs",
+      "stars": 501966,
+      "language": "Python",
+      "url": "https://github.com/public-apis/public-apis",
+      "updated": "2026-11-29T05:07:08Z"
+    },
+    {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude ",
-      "stars": 312558,
+      "stars": 312586,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "updated": "2026-11-29T03:42:55Z"
+      "updated": "2026-11-29T05:05:24Z"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 266813,
+      "stars": 266812,
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated": "2026-11-29T03:57:01Z"
+      "updated": "2026-11-29T04:57:38Z"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "stars": 212393,
+      "stars": 212422,
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated": "2026-11-29T03:58:24Z"
+      "updated": "2026-11-29T05:06:56Z"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 200898,
+      "stars": 200918,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated": "2026-11-29T03:58:44Z"
+      "updated": "2026-11-29T05:02:54Z"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can ",
-      "stars": 188216,
+      "stars": 188213,
       "language": "Python",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "updated": "2026-11-29T02:34:51Z"
+      "updated": "2026-11-29T04:31:47Z"
     },
     {
       "name": "huggingface/transformers",
       "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal",
-      "stars": 169337,
+      "stars": 169339,
       "language": "Python",
       "url": "https://github.com/huggingface/transformers",
-      "updated": "2026-11-29T03:35:51Z"
+      "updated": "2026-11-29T04:35:43Z"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, ",
-      "stars": 162069,
+      "stars": 162071,
       "language": "Python",
       "url": "https://github.com/langgenius/dify",
-      "updated": "2026-11-29T03:55:04Z"
+      "updated": "2026-11-29T05:03:36Z"
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude C",
-      "stars": 154667,
+      "stars": 154682,
       "language": "Python",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "updated": "2026-11-29T03:53:45Z"
+      "updated": "2026-11-29T05:05:09Z"
+    },
+    {
+      "name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile an",
+      "stars": 143971,
+      "language": "TypeScript",
+      "url": "https://github.com/stablyai/orca",
+      "updated": "2026-11-29T05:07:05Z"
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transc",
+      "stars": 119918,
+      "language": "Python",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "updated": "2026-11-29T05:07:16Z"
     },
     {
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it",
-      "stars": 118587,
+      "stars": 118604,
       "language": "Rust",
       "url": "https://github.com/pbakaus/impeccable",
-      "updated": "2026-11-29T03:58:36Z"
-    },
-    {
-      "name": "Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CL",
-      "stars": 115700,
-      "language": "Python",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "updated": "2026-11-29T03:49:43Z"
-    },
-    {
-      "name": "career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an AT",
-      "stars": 85403,
-      "language": "JavaScript",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "updated": "2026-11-29T03:30:10Z"
-    },
-    {
-      "name": "rohitg00/ai-engineering-from-scratch",
-      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "stars": 81060,
-      "language": "Python",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "updated": "2026-11-29T03:46:27Z"
+      "updated": "2026-11-29T05:05:28Z"
     }
   ],
   "nasdaq_data": {
@@ -1562,7 +1562,7 @@
     "changePercent": 2.61,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Sun 29 Nov: 26,726.39, up +2.61% -- BULLISH. strong +2.61% move. Counter: price below SMA20, RSI 48.4 neutral-bearish, MACD bearish. Ride momentum with stops below session low.",
-    "timestamp": "2026-11-29T00:01:09.569934"
+    "timestamp": "2026-11-29T00:07:27.976675"
   },
   "sticky": {
     "cnbc": [

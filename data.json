@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-02T04:01:19.098961",
-  "summary": "Key topics today:\n- - Code-driven AI illustrations are more useful than images from image models (r/HackerNews, 201 pts)\n- - Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses (r/HackerNews, 201 pts)\n- - Amazon Ergo: A fast, cost-effective open-weights model (r/HackerNews, 101 pts)\n- - DeepMind's Model for Cancer Therapies (r/HackerNews, 101 pts)\n- - Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini) (r/HackerNews, 101 pts)",
+  "timestamp": "2026-12-02T04:08:30.027107",
+  "summary": "Key topics today:\n- - Code-driven AI illustrations are more useful than images from image models (r/HackerNews, 201 pts)\n- - Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses (r/HackerNews, 201 pts)\n- - DeepMind's Model for Cancer Therapies (r/HackerNews, 101 pts)\n- - Amazon Ergo: A fast, cost-effective open-weights model (r/HackerNews, 101 pts)\n- - Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini) (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "watch",
@@ -20,19 +20,19 @@
     },
     {
       "type": "buy",
+      "asset": "OMH",
+      "price": 11.22,
+      "change": 141.81,
+      "category": "stock",
+      "text": "OMH +141.8% momentum @ $11.22"
+    },
+    {
+      "type": "buy",
       "asset": "CBRS",
       "price": 116.77,
       "change": 23.91,
       "category": "stock",
       "text": "CBRS +23.9% momentum @ $116.77"
-    },
-    {
-      "type": "buy",
-      "asset": "LITE",
-      "price": 580.35,
-      "change": 12.77,
-      "category": "stock",
-      "text": "LITE +12.8% momentum @ $580.35"
     },
     {
       "type": "watch",
@@ -61,19 +61,19 @@
       "created": ""
     },
     {
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "subreddit": "HackerNews",
-      "score": 101,
-      "comments": 0,
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "created": ""
-    },
-    {
       "title": "DeepMind's Model for Cancer Therapies",
       "subreddit": "HackerNews",
       "score": 101,
       "comments": 0,
       "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "created": ""
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "subreddit": "HackerNews",
+      "score": 101,
+      "comments": 0,
+      "url": "https://www.aboutamazon.com/amazon-ergo",
       "created": ""
     },
     {
@@ -117,18 +117,18 @@
       "created": ""
     },
     {
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "title": "Minimal dark mode styles for Hacker News",
       "subreddit": "HackerNews",
       "score": 1,
       "comments": 0,
-      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "url": "https://antonz.org/hn-dark-mode/",
       "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-02T09:01:08.092367",
+    "timestamp": "2026-12-02T09:08:02.451994",
     "prices": [
       {
         "name": "Bittensor",
@@ -430,7 +430,7 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-02T09:00:42.872599",
+    "timestamp": "2026-12-02T09:07:38.228764",
     "trending": [
       {
         "symbol": "JEM",
@@ -440,25 +440,18 @@
         "name": "707 Cayman Holdings Limited"
       },
       {
+        "symbol": "OMH",
+        "price": 11.22,
+        "change": 6.58,
+        "change_percent": 141.81,
+        "name": "Ohmyhome Limited"
+      },
+      {
         "symbol": "CBRS",
         "price": 116.77,
         "change": 22.53,
         "change_percent": 23.91,
         "name": "Cerebras Systems Inc."
-      },
-      {
-        "symbol": "LITE",
-        "price": 580.35,
-        "change": 65.72,
-        "change_percent": 12.77,
-        "name": "Lumentum Holdings Inc."
-      },
-      {
-        "symbol": "ALAB",
-        "price": 226.33,
-        "change": 19.49,
-        "change_percent": 9.42,
-        "name": "Astera Labs, Inc."
       },
       {
         "symbol": "MRVL",
@@ -508,6 +501,13 @@
         "change": -7.07,
         "change_percent": -1.22,
         "name": "Berkshire Hathaway Inc. New"
+      },
+      {
+        "symbol": "NQ=F",
+        "price": 27313.75,
+        "change": -249.5,
+        "change_percent": -0.91,
+        "name": "Nasdaq 100 Dec 26"
       },
       {
         "symbol": ".SPX",
@@ -966,7 +966,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-02T09:01:03.489389",
+    "timestamp": "2026-12-02T09:07:58.893216",
     "items": [
       {
         "symbol": "SPX",
@@ -988,8 +988,8 @@
       },
       {
         "symbol": "VIX",
-        "price": 19.85,
-        "change": 3.06,
+        "price": 19.74,
+        "change": 2.49,
         "type": "index"
       },
       {
@@ -1000,26 +1000,26 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7393.25,
-        "change": -0.3,
+        "price": 7397.5,
+        "change": -0.24,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 27291.75,
-        "change": -0.99,
+        "price": 27313.0,
+        "change": -0.91,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 51039.0,
-        "change": 0.12,
+        "price": 51067.0,
+        "change": 0.17,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2767.7,
-        "change": -0.12,
+        "price": 2769.2,
+        "change": -0.07,
         "type": "future"
       },
       {
@@ -1030,74 +1030,80 @@
       },
       {
         "symbol": "GC=F",
-        "price": 3645.3,
-        "change": 0.49,
+        "price": 3650.3,
+        "change": 0.62,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 43.85,
-        "change": 2.47,
+        "price": 43.93,
+        "change": 2.64,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1296.2,
-        "change": 0.11,
+        "price": 1297.6,
+        "change": 0.22,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 900.5,
-        "change": 2.0,
+        "price": 899.5,
+        "change": 1.89,
         "type": "future"
       },
       {
         "symbol": "NG=F",
         "price": 3.52,
-        "change": 1.0,
+        "change": 1.09,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 182.65,
-        "change": -0.8,
+        "price": 182.67,
+        "change": -1.91,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 60025,
-        "change": -1.36,
+        "price": 59938,
+        "change": -1.8,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1677.87,
-        "change": -1.41,
+        "price": 1675.67,
+        "change": -1.96,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 72.86,
-        "change": -0.55,
+        "price": 72.72,
+        "change": -1.13,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 8.97,
-        "change": -4.07,
+        "price": 8.94,
+        "change": -4.74,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 6.5,
-        "change": -1.84,
+        "price": 6.49,
+        "change": -2.48,
         "type": "crypto"
       },
       {
         "symbol": "JEM",
         "price": 14.03,
         "change": 338.44,
+        "type": "mover"
+      },
+      {
+        "symbol": "OMH",
+        "price": 11.22,
+        "change": 141.81,
         "type": "mover"
       },
       {
@@ -1116,12 +1122,6 @@
         "symbol": "MRVL",
         "price": 153.67,
         "change": 9.34,
-        "type": "mover"
-      },
-      {
-        "symbol": "MDB",
-        "price": 336.0,
-        "change": 4.96,
         "type": "mover"
       },
       {
@@ -1158,7 +1158,7 @@
   },
   "business": [
     {
-      "title": "US billionaire investor Warren Buffett dies aged 96",
+      "title": "US billionaire investor Warren Buffett dies aged 96 - updates",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DeFFKaFROckVUd2tuYmZnd1lzb3N4VWtWZnRuSEpCWXJfb05OQ2NiUGdWUy1wcm9wcl9sWEdMQm10dHhXNVd0SHA2QVh4Tlg4bEhoa2hn?oc=5",
       "source": "BBC",
       "category": "business",
@@ -1208,6 +1208,16 @@
       "author": ""
     },
     {
+      "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43YWFoT1ZiUzJfX19oOFlDTWpPdE1MWU11WHQ3REJBclk1UU9kal9sNGYyWXl2b3ZzQzBSUnNDLVJtUHhFV3dvM1FGNllDdFNmLUY3UE1nMEVQaVhnX01McFd4T0ktSmlfQjNKSkRHelpfM2120gF6QVVfeXFMTVR5ZU9WUEZweWdSVlBtX0F3ekM3SGtaa0p3WWQxQU5RT0NUWENZS05YVW1jV29GQk52SnkyYVpXcVpnejVUYlZJUWtGWjlLWlFtLTRXMDdwTFlJeFdPRkdnalBYekJiLUUxei1pbm1fRUdHbVNpVlhDcGc?oc=5",
+      "source": "CNBC",
+      "category": "business",
+      "published": "Wed, 02 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
       "title": "Treasury 10-Year Yield Spikes to 5.06% after Labor Market Data: Job Openings Jump, Layoffs & Discharges Plunge",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdjlmSjNTR0FtTjBBX3VRWnVSTUlwdUVaSWlPRUNQcVRjQUk4T3RPU0lyVGNJVXFxSEQ0d2M2NnVmM2phb0lzT0haRmJGVm1zQk01MDNIUWpib1A5MkF1WkVpazNwZURFVktaUUFlc0pNX3RSVkE1VnBNLWlYSGhNM1F2TmJtM3UwNHQwci1FMnNMU3FybXhzRjdsTGI3VmhNOXNUZW82YklnUEQ1Y3UwOEVfV1lEYkY4d3I1ME1oTHk2d0xDVVR2YlR5ZUVJcGxLbWZxRXRRMA?oc=5",
       "source": "Wolf Street",
@@ -1221,16 +1231,6 @@
       "title": "Trump Says Congress Must Let Jensen Huang Get \u2018Back to Business\u2019",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUJaZTNoUFNBZjRDMnRWM21RX1ZaYjlrWVhkWFFjLVlqcEJ6VFlMSjRoeE9xdTgySS1SU1lZY1pRenRQVWlmZnpYY2w3Zmh2czBwR0JRLUNHd2lPSjZydzNNUkJib0VTc1N3T3c2MGFMaTJJSGxHZ0hmeEEzdFR1eGtRdVlkekplWE1uenc3RTBIbzhMdXcyNzRXOEd5eDNkUUtvT24xUkN1Y0J4dF9v?oc=5",
       "source": "Bloomberg.com",
-      "category": "business",
-      "published": "Tue, 01 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lcG1JMUJGaXNlNlBvOG5Tbl9YbHVING9rSWZsTTQ4VDR0ZkhXTEh4UlQwd29sVVRWRHZtcHRqQXNsSGM0LWpwaWxjTnFXdEd2TzVxN3dTVGYySmZWSi10ekJMQjJtRWtud3MtVjZkNHJaRE5tcmdtQXp5UdIBgAFBVV95cUxQYzJLQ0Fhd2U5ZnMta3VGTE9NTDh6TVRCd1VFX2c0cGlTQWpWZTl0aktJQzhBSmhuVTczUWpkM3VrMUlzZVhNVFBmNlpEYng3cXotWHZyQmJKU0ZHLXRZZ0NxalNYWVl0S1VESzRON3o3b2JQZnRiWElsYnZtSklkeA?oc=5",
-      "source": "CNBC",
       "category": "business",
       "published": "Tue, 01 Dec 2026 ",
       "description": "",
@@ -1310,11 +1310,11 @@
       "author": ""
     },
     {
-      "title": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVhMTG9fSThCeThJM0RqWE12NlhUYWhrTzJCczE5UWo0elJ4d0ZQVktjakJYNi15ZE9vdGZiLUdrVGduUzdNd0pUM25qWDhOSUhoTEc1MERCQkoxX1NJT201WEpOSUJaaXhEUEc1UDNXNE1MbGcyZkl5SXM0eTQ4NU5R?oc=5",
-      "source": "Eurogamer.net",
+      "title": "Apple Announces Five New (RED) Products",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlUzQU14a2J6RXFZSG5lMzB3cUNkX0E1SG16Z1dtNWcwQ1VVS2w2RlNnVFRsMkVaSWhiUVYyMmI5eDlveXV1SmQ1Rk4yMDN0U0NjNXExMTJVTWVyUzR4cWlqVHF5ck9PeFFkX0xwVFdKUzgtS1FTSkNkRjNUSGJJNA?oc=5",
+      "source": "MacRumors",
       "category": "business",
-      "published": "Tue, 01 Dec 2026 ",
+      "published": "Mon, 30 Nov 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1444,52 +1444,60 @@
   ],
   "github": [
     {
-      "name": "morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "stars": 486499,
+      "name": "openclaw/openclaw",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
+      "stars": 395547,
       "language": "TypeScript",
-      "url": "https://github.com/morluto/rea",
-      "updated": "2026-12-02T08:01:17Z"
+      "url": "https://github.com/openclaw/openclaw",
+      "updated": "2026-12-02T09:08:21Z"
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude ",
-      "stars": 314787,
+      "stars": 314816,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "updated": "2026-12-02T07:59:23Z"
+      "updated": "2026-12-02T09:07:36Z"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 267614,
+      "stars": 267625,
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated": "2026-12-02T07:56:40Z"
+      "updated": "2026-12-02T09:07:27Z"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our ",
-      "stars": 214793,
+      "stars": 214838,
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated": "2026-12-02T07:59:15Z"
+      "updated": "2026-12-02T09:01:14Z"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 203192,
+      "stars": 203236,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated": "2026-12-02T08:00:55Z"
+      "updated": "2026-12-02T09:07:58Z"
+    },
+    {
+      "name": "microsoft/vscode",
+      "description": "Visual Studio Code",
+      "stars": 195998,
+      "language": "TypeScript",
+      "url": "https://github.com/microsoft/vscode",
+      "updated": "2026-12-02T09:08:16Z"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can ",
-      "stars": 188252,
+      "stars": 188250,
       "language": "Python",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "updated": "2026-12-02T07:03:50Z"
+      "updated": "2026-12-02T09:04:11Z"
     },
     {
       "name": "huggingface/transformers",
@@ -1497,47 +1505,39 @@
       "stars": 169503,
       "language": "Python",
       "url": "https://github.com/huggingface/transformers",
-      "updated": "2026-12-02T07:48:10Z"
+      "updated": "2026-12-02T09:04:00Z"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, ",
-      "stars": 162272,
+      "stars": 162274,
       "language": "Python",
       "url": "https://github.com/langgenius/dify",
-      "updated": "2026-12-02T07:54:58Z"
+      "updated": "2026-12-02T09:04:12Z"
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude C",
-      "stars": 156014,
+      "stars": 156032,
       "language": "Python",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "updated": "2026-12-02T07:56:43Z"
+      "updated": "2026-12-02T09:07:49Z"
     },
     {
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it",
-      "stars": 120523,
+      "stars": 120563,
       "language": "Rust",
       "url": "https://github.com/pbakaus/impeccable",
-      "updated": "2026-12-02T08:01:02Z"
+      "updated": "2026-12-02T09:08:24Z"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CL",
-      "stars": 116563,
+      "stars": 116577,
       "language": "Python",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "updated": "2026-12-02T07:54:05Z"
-    },
-    {
-      "name": "career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an AT",
-      "stars": 86025,
-      "language": "JavaScript",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "updated": "2026-12-02T07:56:15Z"
+      "updated": "2026-12-02T09:03:15Z"
     }
   ],
   "nasdaq_data": {
@@ -1546,7 +1546,7 @@
     "changePercent": 1.69,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Wed 2 Dec: 27,523.77, up +1.69% -- BULLISH. price above SMA20, MACD bullish, strong +1.69% move. Counter: RSI 48.7 neutral-bearish. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-02T04:01:16.837013"
+    "timestamp": "2026-12-02T04:08:27.743495"
   },
   "sticky": {
     "cnbc": [
@@ -1632,11 +1632,11 @@
         "description": "WallStreetBets post tallies about $4.75 trillion lost from AI-linked stocks; rotation toward equal-weight S&P 500 discussed&nbsp;&nbsp;Digg"
       },
       {
-        "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Monday; Sandisk, Micron Technology to Open Higher - marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVUhDVi03dE1BbFJPWDZzLTBlTTQxc1EyenBJUERUd29faDBERzBwZG5MQnRYSEJrUWRlS0hMbWFCWjN5cWxKSW5DU0stTVhUNm04MTJRNnU0QWgzZE9rZndkZ0kxdGtveWxzR0xjdUJvX1FEMGF5MGtSdzZnVllFZnNNRnZvbWNOYUJvY1F1T1lhYWR4OVlxbVRIWUhNTlB3UkhpUUJILVpiVU1iWGFpaHl3U3IwSWxTUlMtWmxyamdvcnpPOEQ2WXNpTV9OZ283QmdTQkVhZ1N3RU9sUGhvNDZxbw?oc=5",
+        "title": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open Higher - marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX3BDbW9Sb3d4MXAtOVpPNzJWWnhFWXEyVXQxZkh5UWl5ckdLdGk1RTFvVmlOMlgzNE50TWdFM2NOZ0stQ1hDZHJjX0xXQWtlSmZXemI0WWJoTVItOWxhVlpRSzNKdzg2aW1DUmduQ01nQ0x2UDltTkdrajY3WGFZQ2NFMk9hUlMxVHhILWRrTVZWR3c5engyWlpFR0thVXd6a0d0d2pRX082VnZ2dEtuSU92bl8wVzV0LUEwdkpkTko0RDVZTi1PNWYtdXJJSEsxb1p0bGFqcDhHTVdWUzd0RFlHcw?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-11-30T11:38:38",
-        "description": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Monday; Sandisk, Micron Technology to Open Higher&nbsp;&nbsp;marketscreener.com"
+        "published": "2026-12-01T11:32:39",
+        "description": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open Higher&nbsp;&nbsp;marketscreener.com"
       },
       {
         "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Monday; Sandisk, Micron Technology to Open Higher - London School of Business and Research (LSBR)",
@@ -1685,72 +1685,72 @@
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7393.25,
-      "change": -22.0,
-      "change_percent": -0.3,
+      "price": 7397.25,
+      "change": -18.0,
+      "change_percent": -0.24,
       "name": "E-Mini S&P 500 Dec 26"
     },
     {
       "symbol": "NQ=F",
-      "price": 27291.25,
-      "change": -272.0,
-      "change_percent": -0.99,
+      "price": 27312.0,
+      "change": -251.25,
+      "change_percent": -0.91,
       "name": "Nasdaq 100 Dec 26"
     },
     {
       "symbol": "YM=F",
-      "price": 51039.0,
-      "change": 59.0,
-      "change_percent": 0.12,
+      "price": 51066.0,
+      "change": 86.0,
+      "change_percent": 0.17,
       "name": "Mini Dow Jones Indus.-$5 Dec 26"
     },
     {
       "symbol": "RTY=F",
-      "price": 2767.7,
-      "change": -3.4,
-      "change_percent": -0.12,
+      "price": 2769.1,
+      "change": -2.0,
+      "change_percent": -0.07,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 87.66,
-      "change": 1.25,
-      "change_percent": 1.45,
+      "price": 87.57,
+      "change": 1.16,
+      "change_percent": 1.34,
       "name": "Crude Oil Jan 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3645.6,
-      "change": 17.9,
-      "change_percent": 0.49,
+      "price": 3650.3,
+      "change": 22.6,
+      "change_percent": 0.62,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 43.85,
-      "change": 1.06,
-      "change_percent": 2.47,
+      "price": 43.92,
+      "change": 1.12,
+      "change_percent": 2.61,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1296.2,
-      "change": 1.4,
-      "change_percent": 0.11,
+      "price": 1297.6,
+      "change": 2.8,
+      "change_percent": 0.22,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 900.5,
-      "change": 17.7,
-      "change_percent": 2.0,
+      "price": 899.5,
+      "change": 16.7,
+      "change_percent": 1.89,
       "name": "Palladium Mar 27"
     },
     {
       "symbol": "NG=F",
       "price": 3.52,
-      "change": 0.03,
-      "change_percent": 1.0,
+      "change": 0.04,
+      "change_percent": 1.09,
       "name": "Natural Gas Jan 27"
     }
   ],

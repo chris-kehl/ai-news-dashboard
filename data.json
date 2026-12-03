@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T09:16:20.195434",
+  "timestamp": "2026-12-03T09:20:40.002711",
   "summary": "Key topics today:\n- - Anatomy of an AI Kill Chain (r/HackerNews, 101 pts)\n- - Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth (r/HackerNews, 101 pts)\n- - Nvidia partners with SpaceX to launch datacenters into space (r/HackerNews, 101 pts)\n- - Agent harnesses need their eBPF (r/HackerNews, 101 pts)\n- - Optimizing Decision Models by Asking Side Questions (r/HackerNews, 101 pts)",
   "signals": [
     {
@@ -28,6 +28,14 @@
     },
     {
       "type": "buy",
+      "asset": "LAES",
+      "price": 3.01,
+      "change": 72.99,
+      "category": "stock",
+      "text": "LAES +73.0% momentum @ $3.01"
+    },
+    {
+      "type": "buy",
       "asset": "QBTS",
       "price": 9.38,
       "change": 15.52,
@@ -41,14 +49,6 @@
       "change": 11.31,
       "category": "stock",
       "text": "BB +11.3% momentum @ $10.63"
-    },
-    {
-      "type": "sell",
-      "asset": "BTC-USD",
-      "price": 53095.97,
-      "change": -9.81,
-      "category": "stock",
-      "text": "BTC-USD -9.8% drop @ $53095.97"
     }
   ],
   "reddit": [
@@ -125,18 +125,18 @@
       "created": ""
     },
     {
-      "title": "Why is \"Will Jesus Christ return\" a Polymarket bet?",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
       "subreddit": "HackerNews",
       "score": 1,
       "comments": 0,
-      "url": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-03T14:16:09.556833",
+    "timestamp": "2026-12-03T14:20:29.846042",
     "prices": [
       {
         "name": "Bittensor",
@@ -438,8 +438,15 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-03T14:15:43.019017",
+    "timestamp": "2026-12-03T14:20:04.155496",
     "trending": [
+      {
+        "symbol": "LAES",
+        "price": 3.01,
+        "change": 1.27,
+        "change_percent": 72.99,
+        "name": "SEALSQ Corp"
+      },
       {
         "symbol": "QBTS",
         "price": 9.38,
@@ -449,9 +456,9 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 53095.97,
-        "change": -5772.02,
-        "change_percent": -9.81,
+        "price": 52923.73,
+        "change": -5944.26,
+        "change_percent": -10.1,
         "name": "Bitcoin USD"
       },
       {
@@ -460,13 +467,6 @@
         "change": 2.53,
         "change_percent": 9.63,
         "name": "IonQ, Inc."
-      },
-      {
-        "symbol": "HOOD",
-        "price": 75.42,
-        "change": 6.11,
-        "change_percent": 8.82,
-        "name": "Robinhood Markets, Inc."
       },
       {
         "symbol": "MSTR",
@@ -974,7 +974,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-03T14:16:05.759885",
+    "timestamp": "2026-12-03T14:20:26.227415",
     "items": [
       {
         "symbol": "SPX",
@@ -996,8 +996,8 @@
       },
       {
         "symbol": "VIX",
-        "price": 20.05,
-        "change": 9.09,
+        "price": 20.19,
+        "change": 9.85,
         "type": "index"
       },
       {
@@ -1008,98 +1008,98 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7362.0,
+        "price": 7361.75,
         "change": -0.71,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 27286.0,
-        "change": -0.47,
+        "price": 27288.5,
+        "change": -0.46,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 50919.0,
+        "price": 50920.0,
         "change": -0.8,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2766.8,
-        "change": -0.67,
+        "price": 2767.1,
+        "change": -0.66,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 85.02,
-        "change": -2.26,
+        "price": 84.94,
+        "change": -2.36,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3775.5,
-        "change": 2.61,
+        "price": 3763.6,
+        "change": 2.29,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 46.17,
-        "change": 4.38,
+        "price": 46.07,
+        "change": 4.14,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1353.6,
-        "change": 2.35,
+        "price": 1349.7,
+        "change": 2.06,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 954.5,
-        "change": -0.8,
+        "price": 952.0,
+        "change": -1.06,
         "type": "future"
       },
       {
         "symbol": "NG=F",
-        "price": 3.49,
-        "change": -1.77,
+        "price": 3.48,
+        "change": -1.89,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 175.4,
-        "change": -3.31,
+        "price": 174.74,
+        "change": -3.87,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 53200,
-        "change": -10.39,
+        "price": 52959,
+        "change": -10.8,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1571.82,
-        "change": -5.35,
+        "price": 1568.01,
+        "change": -5.75,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 66.6,
-        "change": -7.41,
+        "price": 66.23,
+        "change": -8.0,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 8.59,
-        "change": -3.59,
+        "price": 8.57,
+        "change": -4.11,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 6.17,
-        "change": -4.85,
+        "price": 6.15,
+        "change": -5.31,
         "type": "crypto"
       },
       {
@@ -1115,15 +1115,15 @@
         "type": "mover"
       },
       {
-        "symbol": "IONQ",
-        "price": 28.79,
-        "change": 9.63,
+        "symbol": "BTC-USD",
+        "price": 53043.25,
+        "change": -9.89,
         "type": "mover"
       },
       {
-        "symbol": "BTC-USD",
-        "price": 53263.96,
-        "change": -9.52,
+        "symbol": "IONQ",
+        "price": 28.79,
+        "change": 9.63,
         "type": "mover"
       },
       {
@@ -1176,8 +1176,18 @@
       "author": ""
     },
     {
-      "title": "'Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ3pRTkFJUVRScFhLZnhOenh0dWFCZWdOeF8weDFDRVVkQ2o3U0NpTzZ1Q0Q3cnpuMUFzWEZ1OEhJeng1ZjNIeU93WTVpeXB5NkVyX0RWNEptcnRQSVJvTGVTY0xOeHdXU09HSXV0WEdDaS1ZMS14NWppR1RjblJpZ1hKYXd4Y1lFYTVYUmxJYTBTZ9IBlwFBVV95cUxPTWdhcTh6UVpMQnBKLTA4bkJBWnhsaDlkLV9CYURJcTlhY0Y1Z2xZREFFMHJ6elVyMlRpVEFQcXViUHVEV255QlhiVFlDWG1aeGJGaUY1ZlZYMld0VUIwNnZhaXJ4bnhhQjU3M2IxMUtUbVB5OVZCdHJrMnBaN05jRnBuVWJZUkhKVU1aeHRycDdoLWlYQ0Vr?oc=5",
+      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSE54SDUwMkN1VXVIX0hMRS0wNmpuYS0wb09pRGlqQmdPYnF0UkYzbXNHSElmbmdXdjlwMW1rYXk2RlF2YVl0d0l3ZDhPOXgxc25xUlEyZklJMWtXWjNSUjd4ZUVqSkZZX1N6bFRfX21Mb1QzS0pzN1hUcllhYVU3Z0xlSmI2RVVsamVJamx1ZGV1bFZidDRrT2I3cGE3MXFHVWJ5MDZQaHlHLV9IYjZzUQ?oc=5",
+      "source": "WSJ",
+      "category": "business",
+      "published": "Thu, 03 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "What will happen to Warren Buffett\u2019s $158 billion fortune?",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeEJ5eGhWc2tDTVBuUnpaQ2ZkSjIxMnlJMW5RSFBhM0dMdHh5eTl0a3VTMWNCN1czMXNEOFc5eFVMa3Rya2lQeEo4MnZQbDFvTjRNLTRBc01DTEdRb0x4QklxOUYzakkzZ2M3dzNKTm9BR3huMDlwaWVOYzZrTy1mYjRSQjBaX3p0VmlvQ0RUZTAzY01jMG5v0gGcAUFVX3lxTE5ISmlHSHB1dVB2b2FQTjlSc1l3OG8zY1ROWjhGU0tTM0pPVk1UcnU3Y1h3MFlGUVhYOUMtM2luam9BazJ5SFc1WlI0cDFYSnlGSFFTTERhUHhMeHlXbnVxekw4dnh1NUZBLWdDQnRHSm16NUc3RnZaMGxaTmxzSk0zcDlweGY2OWN6U1FkazN0NWF3TjUyVlV2YXMwMQ?oc=5",
       "source": "CNBC",
       "category": "business",
       "published": "Thu, 03 Dec 2026 ",
@@ -1186,19 +1196,9 @@
       "author": ""
     },
     {
-      "title": "For Warren Buffett, 55th and Farnam Street was home sweet home",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa1NFellMNUdzNlRhUWpxYkVWNW1Od05JUk1FY01vVFdBOTNjRkRzVElhRjFDSW5zYTU0dUl5aWZrRWtHYVFxYTBjeWVxLWFxbmZkSDdjcU1rS2F4RWxJclltWFBTRFRtSml0Zm55b0JQOVFrSUdOaUczenRiQlB1enlraGEwdw?oc=5",
-      "source": "AP News",
-      "category": "business",
-      "published": "Wed, 02 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto \u2014 Live Updates",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEtiVmN4SXNSSW5vLTRCMnBzT1V5bjUzRzl2SXg1Q3B3SmkzNzlLWG0yLTdDZHlhYnluczZ3TTF3LWZmdUdKRmFqVURwNFg3cEZZU2o1U25FR1BJSzNIa2VLUlJQcGQtOUZsTHA1NjhHOHZHUzdESU5US1lpdEN1eG1la084Vkk?oc=5",
-      "source": "WSJ",
+      "title": "Stocks fall and bitcoin tumbles as security and Nvidia fears weigh",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
+      "source": "Reuters",
       "category": "business",
       "published": "Thu, 03 Dec 2026 ",
       "description": "",
@@ -1226,9 +1226,9 @@
       "author": ""
     },
     {
-      "title": "Hershey to buy protein-bar maker Built for $2.8 billion",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0FLUVVpQUl1RlJBZDNDdFRycjd4V3lubzlvZnJsUjdoek9jWTN3MDBEOEgtbExmRmliSXZHZkUtNXNXMW5KUlJ1QnI5RVl5N1hTQ0dwQkp0X2tPZHRMOUUtSUlEVGZlZmlwakRHeEx3Um9XN3lHemVfRXl0a3ZHR1lMWi1vaFRneGFyZGpFOVk3UHlnc29Fd2NJcGdoaGhBeW0zZ3ozMVRHbDFtSTlBZ1JhNXBGS1ZJU1c3SWZldEtTdw?oc=5",
-      "source": "Reuters",
+      "title": "Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekNXQlVSVUFibkdwN0FJWWMxSzA0YjI4N2xCVWpSWGJjc21MY0F0TEk2dU5aRENWN3VkS3cyTVJjY1M0WmNtWVZ4cmpuMEJ0aUItV2hUa1pTNlhOdTJqMHFwdHBUamZPYk0zaTRaUHpMSWkwN1IwVkxSUHhtcU90dnVtMm5QNXBtdzJ6MmFZbV9ndXV2LXM1M0NoXzdhXzlLV2txYzF5N0k?oc=5",
+      "source": "WSJ",
       "category": "business",
       "published": "Thu, 03 Dec 2026 ",
       "description": "",
@@ -1278,11 +1278,11 @@
       "author": ""
     },
     {
-      "title": "AMD Expands Ryzen 8000 With Ryzen 7 8695G and Six More Zen 4 SKUs",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1hpV1cxckRsTzl6N0VWMHFKVW8zMHdKNE10MjBUcERBNzJqNEtjSTNyRlM0NHhrMjJ2WUp1aElMTnFJRGpEd1ZpbV9scmFqNG91NE5MMG93RDRJdU1veUJ1ekczOVNMOUxoNV85cXRyNnhUeGxXVEhkLU9yTGU4ZmliQ3NJdFZfMGoxbWwtVVQwcWdrcURVb0tFMzU1bnhWNGfSAacBQVVfeXFMT1RnR2cwQ0phNjdMVURzbUdlSDFVWDU5Y2FCMmtqOWhsQU5wb3pFcUhSdVNvNUFlcFF6bDNXNWZPMXVHXzgyelV5VkV4WWRMcjRhMjJDZHJGRS1vTlFsQkg1N3ZuYi1uQkI3SVQtenlYY0NQUkc1RFRKZHBLdHZWWFNDRWlKNzJTRUJGMFlHWEdJLUdYNmxKUzJjN2tjMllVeGtLT2ZnbVE?oc=5",
-      "source": "TechPowerUp",
+      "title": "AMD adds seven Ryzen 8000 desktop CPUs, including Ryzen 7 8695F and Ryzen 5 8395F",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeUVaSWdLWktDdU1adzQtMHNCMUJrVHJVYXdHclRDS2o1OTBLaVhES0tsSjdvbnFaM1lTUmx5NUNsSmNqTEJkQmVyMVN0UHJtVmhNU24zbmU2aVJzQVdkYkx0dllFb1kxdGZudkFlUGhBaDUtOUZaWF93SHZCMlJtcU9nbkRKaGYzRjM2ZXhuYkIyNVBEQVJRT3BPTFhWUDIzOGNkbC1RVm1WSEd1?oc=5",
+      "source": "VideoCardz.com",
       "category": "business",
-      "published": "Tue, 01 Dec 2026 ",
+      "published": "Wed, 02 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1318,11 +1318,11 @@
       "author": ""
     },
     {
-      "title": "Apple\u2019s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTk9WNXZXS3hKVzhlSFEyTU9BRFZTQTV3NWYyNkc2VEV0QnVHNFJZSWtGLXNpWUxUM1pfeXMzLW9hYnVFel9WWU9mZVRNQnM2bWx1SnpQS214UFdISXc2T3BtS29xZmRkVkdiVFdkQ1dGTmJGVUZGazJVcllBLWVkbHNrUmFWWEc1OUtDcmVGU0ZGbzFsaWpaSGtqbXdacFJtdFZMdHAwNVVrZjBkLVd4bnlyNWM?oc=5",
-      "source": "TechCrunch",
+      "title": "World Championships of Warhammer 2026: LIVE UPDATES",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc29mSjFqaExKT0dkWVBhYk5Sc0RLdmNiYkFGVTVja21YU29uck91bFRDODI1SnVWRUQwY3k2aTRvazNwMlFiNTk3OHZ4bW5hU2ExS2ZsVFhKWnJpQzVKRWpEM3ZJNkY4RGNsUUJuV0hlZ0h0TGp5NG1veHhOZUhyZ29jemRjbWt3ZFFtT0daSGNuLVpJTURqVlp0Sl84X0JqQzVJc2hOWlNNRk1zSUxJRw?oc=5",
+      "source": "Warhammer Community",
       "category": "business",
-      "published": "Wed, 02 Dec 2026 ",
+      "published": "Thu, 03 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1554,7 +1554,7 @@
     "changePercent": -0.57,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Thu 3 Dec: 27,367.56, down -0.57% -- BEARISH. RSI 43.4 neutral-bearish, modest -0.57% down. Counter: price above SMA20, MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-03T09:16:17.559840"
+    "timestamp": "2026-12-03T09:20:37.673165"
   },
   "sticky": {
     "cnbc": [
@@ -1590,7 +1590,7 @@
         "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
         "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
         "source": "CNBC",
-        "published": "2026-12-03T14:10:22",
+        "published": "2026-12-03T14:19:14",
         "description": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet."
       },
       {
@@ -1647,13 +1647,6 @@
         "description": "WallStreetBets post tallies about $4.75 trillion lost from AI-linked stocks; rotation toward equal-weight S&P 500 discussed&nbsp;&nbsp;Digg"
       },
       {
-        "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Monday; Sandisk, Micron Technology to Open Higher - London School of Business and Research (LSBR)",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeUw4LVJjSnRteVc0Zm9jRWZ4eWRubDBNVnhYd1pHT3Z1MTVtZlRlSmEwWVJDRTQ1SHYxQ2poRHplVHVXaTdJY2JWMW5uZEFBWjB5RGhFMXd6bjBtYURyZTZpWHY0SDdDQ0VkX29jTDlmM1o2V2F4elBjU1N0TXpPWDNtZS1qTmlvLXdMa3d2SmR3ZnU2Tk1PVlk4LWo2d2lJVUlERWZneDNJVE5hWFpKT2xkd2hhUXRFNE1TVGNB?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-11-30T11:38:00",
-        "description": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Monday; Sandisk, Micron Technology to Open Higher&nbsp;&nbsp;London School of Business and Research (LSBR)"
-      },
-      {
         "title": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over - TradingView",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTdHeGhJRHhyS3AxYUw3X2EtQWFfdUw3Sm9zMkJvZXkwMnU5Rl94SDd6TGFxSE0wNWVzMmVkelBZR21FMWsySmlPX2xDNWI5VUUtMGQxVW1QZS15S2J0MC1FcWsxb0xlN2tlbDZSYTlON1l6MHhJZjhOSnV1dnJCcHJ2dFVXRkVBdXNGekNEMWJQZkJ5VVVnTGFVWTF6UmNzckJRSmZrb1B2RkxzRENGVTFKNHZKMUhFTmhBVTl5T1MwYXEwR2NUdm80TkkyLV82?oc=5",
         "source": "r/wallstreetbets",
@@ -1668,97 +1661,104 @@
         "description": "Wendy's gets the meme stock treatment after Reddit's WallStreetBets calls for a rescue&nbsp;&nbsp;Yahoo! Finance Canada"
       },
       {
-        "title": "WallStreetBets Creator Loses Trademark Dispute With Reddit - Legal 500",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRURpWE5aMFA5TUItam41MWVnNkpQbTFucnNLUUgwM0VsSWZwRUprMndHWXVLRm5zcjRVdldlVTA0WmlXYzdOOHlEWHF2c29PM204VWZJV0FkSmpTMmlOVzBVR202cTNyY2ZDUVVuNm5fUVgxeGJja1RZcHhWenVtdlQ2MG5RdldWZUlFZ3VvVHhtR3dPLVd0a245MlQ4eUZGbTVHZ1hUUjVBYW9pQXFFNFhkOTFTTzNqZy1xLTY3SXFXd1NmVkQwTFhwMzU?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-09-23T06:20:46",
-        "description": "WallStreetBets Creator Loses Trademark Dispute With Reddit&nbsp;&nbsp;Legal 500"
-      },
-      {
-        "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQ1JoX0VmOWhhZ3l5YVRuNWtZZFd0bzc3SGhlc1d6RjlNN1EySnJKTC1Wc1BYbS1CRkIwUmh0Zzhrc1pfUlBQT0R1ZDY0RXJDQjAweWdmMHhUdXBXeEktbGNUdnNDZ19BZENLVlJQQQ?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-11-07T08:00:00",
-        "description": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers&nbsp;&nbsp;Gayety"
-      },
-      {
         "title": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge - Business Insider",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3NjUWZkMTlycTBlQl9XOGl2cGFFR2E2Wnh5OG9icVV5RnRIVmNZSXNRMEZWZ0tKZjhMeVlLTUZOeFpyV3hRS2tzMEFLR0NpSUF5eTBlWlFqYlpOYkdMV1RFakNWRHE4NkU0bGtyVExrWVFCMVZHNjRqdWhndmxfaTVxazBaWGZteDdNa3BwdHlxbW1NSWE5QUhmTGJBZlA5d2FuTUxpWUNmTE9DOUFLa0dSTXpTcEVtX280?oc=5",
         "source": "r/wallstreetbets",
         "published": "2026-05-02T07:00:00",
         "description": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge&nbsp;&nbsp;Business Insider"
+      },
+      {
+        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-05-14T07:00:00",
+        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
+      },
+      {
+        "title": "Wall Street Bets on 'Rate Cuts Next Year' to Prepare for US Recession... 270,000 SOFR Options Pile In - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jMUlHWmtiV3BqQ040blFZYnh6Vi00ekZTOFlFS1dkR2dMM0FLMDJfcmJ2cjNZazN0WGgtSzQteUxzN29veUlGOU1wNVNFazVrWmZNa3IzaEdoYXgxbkpyYVVYZDA2RHZLREUyRUNDd2s4Q3Fhd2c?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-12-02T10:26:00",
+        "description": "Wall Street Bets on 'Rate Cuts Next Year' to Prepare for US Recession... 270,000 SOFR Options Pile In&nbsp;&nbsp;BigGo Finance"
+      },
+      {
+        "title": "Wall Street Bets on US Recession, Fed Rate Cuts Next Year - bloomingbit",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92aFN5aVRjSFg5QjRlTl9QTHJNQzhRYTZramFkSklKVDNWSG5sUE1CODZJRnpKS1QzNkdENU1HUWU1WG5yd3RpRUwzdjh0VGNxSHZfMA?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-12-02T10:07:38",
+        "description": "Wall Street Bets on US Recession, Fed Rate Cuts Next Year&nbsp;&nbsp;bloomingbit"
       }
     ]
   },
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7361.5,
-      "change": -53.25,
-      "change_percent": -0.72,
+      "price": 7361.75,
+      "change": -53.0,
+      "change_percent": -0.71,
       "name": "E-Mini S&P 500 Dec 26"
     },
     {
       "symbol": "NQ=F",
-      "price": 27286.75,
-      "change": -128.25,
-      "change_percent": -0.47,
+      "price": 27288.75,
+      "change": -126.25,
+      "change_percent": -0.46,
       "name": "Nasdaq 100 Dec 26"
     },
     {
       "symbol": "YM=F",
-      "price": 50921.0,
-      "change": -410.0,
+      "price": 50920.0,
+      "change": -411.0,
       "change_percent": -0.8,
       "name": "Mini Dow Jones Indus.-$5 Dec 26"
     },
     {
       "symbol": "RTY=F",
-      "price": 2766.7,
-      "change": -18.8,
-      "change_percent": -0.67,
+      "price": 2767.0,
+      "change": -18.5,
+      "change_percent": -0.66,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 85.0,
-      "change": -1.99,
-      "change_percent": -2.29,
+      "price": 84.93,
+      "change": -2.06,
+      "change_percent": -2.37,
       "name": "Crude Oil Jan 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3775.5,
-      "change": 96.0,
-      "change_percent": 2.61,
+      "price": 3763.4,
+      "change": 83.9,
+      "change_percent": 2.28,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 46.17,
-      "change": 1.93,
-      "change_percent": 4.37,
+      "price": 46.07,
+      "change": 1.83,
+      "change_percent": 4.14,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1353.6,
-      "change": 31.1,
-      "change_percent": 2.35,
+      "price": 1350.1,
+      "change": 27.6,
+      "change_percent": 2.09,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 954.5,
-      "change": -7.7,
-      "change_percent": -0.8,
+      "price": 952.0,
+      "change": -10.2,
+      "change_percent": -1.06,
       "name": "Palladium Mar 27"
     },
     {
       "symbol": "NG=F",
-      "price": 3.49,
-      "change": -0.06,
-      "change_percent": -1.77,
+      "price": 3.48,
+      "change": -0.07,
+      "change_percent": -1.89,
       "name": "Natural Gas Jan 27"
     }
   ],

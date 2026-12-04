@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-04T09:16:17.428443",
-  "summary": "Key topics today:\n- - OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\" (r/HackerNews, 201 pts)\n- - An OS with no threads: The Actor Model (r/HackerNews, 101 pts)\n- - Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) (r/HackerNews, 101 pts)\n- - How far behind are open-weight models? (r/HackerNews, 101 pts)\n- - MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model (r/HackerNews, 101 pts)",
+  "timestamp": "2026-12-04T09:21:09.430359",
+  "summary": "Key topics today:\n- - An OS with no threads: The Actor Model (r/HackerNews, 101 pts)\n- - Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) (r/HackerNews, 101 pts)\n- - How far behind are open-weight models? (r/HackerNews, 101 pts)\n- - MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model (r/HackerNews, 101 pts)\n- - Prelude 9B open European model (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "buy",
@@ -27,14 +27,6 @@
       "text": "TAO -3.6% @ $168.89"
     },
     {
-      "type": "buy",
-      "asset": "QXL",
-      "price": 4.17,
-      "change": 107.98,
-      "category": "stock",
-      "text": "QXL +108.0% momentum @ $4.17"
-    },
-    {
       "type": "sell",
       "asset": "MSTR",
       "price": 70.96,
@@ -51,23 +43,15 @@
       "text": "COIN -11.1% drop @ $97.38"
     },
     {
-      "type": "watch",
-      "asset": "AI SECTOR",
-      "price": null,
-      "change": null,
-      "category": "sentiment",
-      "text": "AI sector chatter up \u2014 watch NVDA, MSFT, TAO"
+      "type": "buy",
+      "asset": "NBIS",
+      "price": 114.85,
+      "change": 10.82,
+      "category": "stock",
+      "text": "NBIS +10.8% momentum @ $114.85"
     }
   ],
   "reddit": [
-    {
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "subreddit": "HackerNews",
-      "score": 201,
-      "comments": 0,
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "created": ""
-    },
     {
       "title": "An OS with no threads: The Actor Model",
       "subreddit": "HackerNews",
@@ -133,18 +117,26 @@
       "created": ""
     },
     {
-      "title": "Why Aren't We Working Less?",
+      "title": "Got PQC?",
       "subreddit": "HackerNews",
       "score": 1,
       "comments": 0,
-      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "url": "https://www.gotpqc.com",
+      "created": ""
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "subreddit": "HackerNews",
+      "score": 1,
+      "comments": 0,
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
       "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-04T14:16:07.601041",
+    "timestamp": "2026-12-04T14:21:00.534214",
     "prices": [
       {
         "name": "Bittensor",
@@ -301,7 +293,7 @@
   },
   "news": [
     {
-      "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered woman",
+      "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
       "source": "Bbc News",
       "category": "bbc_news",
@@ -446,15 +438,8 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-04T14:15:42.592252",
+    "timestamp": "2026-12-04T14:20:36.287090",
     "trending": [
-      {
-        "symbol": "QXL",
-        "price": 4.17,
-        "change": 2.17,
-        "change_percent": 107.98,
-        "name": "Quantum X Labs Inc."
-      },
       {
         "symbol": "NBIS",
         "price": 114.85,
@@ -506,9 +491,9 @@
       },
       {
         "symbol": "NQ=F",
-        "price": 27173.0,
-        "change": -483.5,
-        "change_percent": -1.75,
+        "price": 27198.0,
+        "change": -458.5,
+        "change_percent": -1.66,
         "name": "Nasdaq 100 Dec 26"
       },
       {
@@ -545,6 +530,13 @@
         "change": 0.15,
         "change_percent": 0.08,
         "name": "Arm Holdings plc"
+      },
+      {
+        "symbol": "TTD",
+        "price": 14.78,
+        "change": -0.01,
+        "change_percent": -0.07,
+        "name": "The Trade Desk, Inc."
       },
       {
         "symbol": ".SPX",
@@ -982,7 +974,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-04T14:16:03.678779",
+    "timestamp": "2026-12-04T14:20:57.039761",
     "items": [
       {
         "symbol": "SPX",
@@ -1004,8 +996,8 @@
       },
       {
         "symbol": "VIX",
-        "price": 19.66,
-        "change": 6.5,
+        "price": 19.76,
+        "change": 7.04,
         "type": "index"
       },
       {
@@ -1016,50 +1008,50 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7379.75,
-        "change": -0.48,
+        "price": 7382.0,
+        "change": -0.45,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 27199.5,
-        "change": -1.65,
+        "price": 27193.0,
+        "change": -1.68,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 51420.0,
-        "change": 0.36,
+        "price": 51448.0,
+        "change": 0.41,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2786.4,
-        "change": 0.14,
+        "price": 2791.0,
+        "change": 0.3,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 82.28,
-        "change": -2.47,
+        "price": 82.32,
+        "change": -2.42,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3739.6,
-        "change": -0.83,
+        "price": 3751.6,
+        "change": -0.51,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 45.53,
-        "change": -0.85,
+        "price": 45.63,
+        "change": -0.64,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1340.3,
-        "change": -1.07,
+        "price": 1341.8,
+        "change": -0.96,
         "type": "future"
       },
       {
@@ -1070,44 +1062,44 @@
       },
       {
         "symbol": "NG=F",
-        "price": 3.6,
-        "change": -1.64,
+        "price": 3.61,
+        "change": -1.28,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 168.99,
-        "change": -3.59,
+        "price": 168.22,
+        "change": -4.01,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 51939,
-        "change": -2.21,
+        "price": 51567,
+        "change": -2.73,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1581.01,
-        "change": 0.72,
+        "price": 1576.06,
+        "change": 0.54,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 65.56,
-        "change": -1.31,
+        "price": 65.44,
+        "change": -1.48,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 8.52,
-        "change": -0.53,
+        "price": 8.51,
+        "change": -0.92,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 6.11,
-        "change": -0.58,
+        "price": 6.09,
+        "change": -1.15,
         "type": "crypto"
       },
       {
@@ -1126,12 +1118,6 @@
         "symbol": "CRWV",
         "price": 54.62,
         "change": 7.04,
-        "type": "mover"
-      },
-      {
-        "symbol": "PATH",
-        "price": 11.41,
-        "change": -7.01,
         "type": "mover"
       },
       {
@@ -1154,8 +1140,8 @@
       },
       {
         "symbol": "NQ=F",
-        "price": 27188.0,
-        "change": -1.69,
+        "price": 27200.0,
+        "change": -1.65,
         "type": "mover"
       },
       {
@@ -1168,6 +1154,12 @@
         "symbol": "ORCL",
         "price": 107.69,
         "change": -1.41,
+        "type": "mover"
+      },
+      {
+        "symbol": "AMC",
+        "price": 3.06,
+        "change": 1.32,
         "type": "mover"
       }
     ]
@@ -1204,8 +1196,8 @@
       "author": ""
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq waver as OpenAI report revives AI fears, with jobs report on deck",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMnE4UkVNYnJUb2NiT1c1VnI3NGduVk9QeHk1U2RlempuYzhlMFNCOWJqOEhKeGFObmNHSEdLTHdqN1gzZENmZzB2QXVFRzBaVC1YVWR0Z1EtOHMyR0JsaURvWTlCYWRVRVpkNXU1dkZaTTRfbzVObzlzcFhKZF9qRWpETHpYWHVRRFRMajdGNUlpd0ZIR2hNSkRwNWZaQl9VRW1lLVE3eXE4S0wzakQtYlU5Tm1UaWtjVnpBRQ?oc=5",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkMzbzhuWDFfRFBnZWNhQ2pjUF9SM2tHOFZHVEpjeVB0RVlQV1FhdGxuLUFLanpFUGZYMHNDMHVoQzNwa2hMdk9oYzJBRzlfMTYxanN1Y0hHQk1jOGw2LUpNa1RIVmFoRVZIMkY5NnMzekFtcms3MmEtYTBlMFVQdkt3X1RoSU02LU1ESmJVMW5EX2RESVJtMGV4Y2hMVlR4eURsRlJQMlZfNTVFazNQTWdna3Ywd1RlV1Vmd0tpcVFodnppNHc4VjV0NTk5TUtzeFE?oc=5",
       "source": "Yahoo Finance",
       "category": "business",
       "published": "Fri, 04 Dec 2026 ",
@@ -1234,21 +1226,21 @@
       "author": ""
     },
     {
-      "title": "Tesla chair points to \u2018progress\u2019 on SpaceX merger",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVNvNzVtU3VaZlpUWUtEcTdZbHBhQWx5MFMtY0ttQzhkTW9UQU1NT0NTdDF1VjhpXzcyaWdod2I0eDhRQk5tdEk0MjJHVGpsUm5IdUI2M0pYYUVkb2EtZjBleGh6MmVmZE93RnlRWlVtUmc2UDl0N1FzbngtMmJXTGdCR0Y?oc=5",
-      "source": "Financial Times",
-      "category": "business",
-      "published": "Fri, 04 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYm5zYi1rQW1UTnZIU0pUblFzZDY2V1l6QkJlMkdqXzlvdFhObDhMS0dyODc2TE9senM0cFpKN3V2Q2FoZUZETVVLUEoxeU9kbVVUOTlzNlpTOTBKOTA1VE1XQnZDWkwzQ2FRbW5ZZXZRNk5YQWlkakg1RU1YT096bFc1clFSNUd1YlBnVnRtcm1EbVZaMW9sY3ZxOUNSWlNGSy1DeHEyZC0ybm5zRVpNSm9fS2dtTFhBWVhtV2xmTVdyQQ?oc=5",
       "source": "AP News",
       "category": "business",
       "published": "Thu, 03 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Tesla chair points to \u2018progress\u2019 on SpaceX merger",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVNvNzVtU3VaZlpUWUtEcTdZbHBhQWx5MFMtY0ttQzhkTW9UQU1NT0NTdDF1VjhpXzcyaWdod2I0eDhRQk5tdEk0MjJHVGpsUm5IdUI2M0pYYUVkb2EtZjBleGh6MmVmZE93RnlRWlVtUmc2UDl0N1FzbngtMmJXTGdCR0Y?oc=5",
+      "source": "Financial Times",
+      "category": "business",
+      "published": "Fri, 04 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1391,6 +1383,14 @@
       "source": "Defense News",
       "published": "Thu, 03 Dec 2026 ",
       "description": "Washington says although the International Stabilization Force is under U.S. command, no American forces will deploy to Gaza.",
+      "relevance_score": 4
+    },
+    {
+      "title": "US-backed peacekeeping force to enter Gaza: What are the risks?",
+      "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "Fri, 04 Dec 2026 ",
+      "description": "Analyst say the ISF&#039;s mandate is unclear and risks facilitating &#039;the West Bankinisation of Gaza&#039;.",
       "relevance_score": 4
     },
     {
@@ -1554,7 +1554,7 @@
     "changePercent": 0.89,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Fri 4 Dec: 27,610.99, up +0.89% -- BULLISH. price above SMA20, MACD bullish, modest +0.89% up. Counter: RSI 45.6 neutral-bearish. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-04T09:16:15.115038"
+    "timestamp": "2026-12-04T09:21:07.341185"
   },
   "sticky": {
     "cnbc": [
@@ -1608,11 +1608,11 @@
         "description": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17."
       },
       {
-        "title": "Tesla CEO Elon Musk warns of Cybercab risks: \u2018Taxi life is a hard life\u2019",
-        "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+        "title": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
+        "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
         "source": "CNBC",
-        "published": "2026-12-04T12:21:01",
-        "description": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses."
+        "published": "2026-12-04T13:57:27",
+        "description": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion."
       }
     ],
     "yahoo_finance": [],
@@ -1640,6 +1640,13 @@
         "description": "Wendy's gets the meme stock treatment after Reddit's WallStreetBets calls for a rescue&nbsp;&nbsp;Yahoo! Finance Canada"
       },
       {
+        "title": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTdHeGhJRHhyS3AxYUw3X2EtQWFfdUw3Sm9zMkJvZXkwMnU5Rl94SDd6TGFxSE0wNWVzMmVkelBZR21FMWsySmlPX2xDNWI5VUUtMGQxVW1QZS15S2J0MC1FcWsxb0xlN2tlbDZSYTlON1l6MHhJZjhOSnV1dnJCcHJ2dFVXRkVBdXNGekNEMWJQZkJ5VVVnTGFVWTF6UmNzckJRSmZrb1B2RkxzRENGVTFKNHZKMUhFTmhBVTl5T1MwYXEwR2NUdm80TkkyLV82?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-12-01T07:17:00",
+        "description": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over&nbsp;&nbsp;TradingView"
+      },
+      {
         "title": "WallStreetBets Creator Loses Trademark Dispute With Reddit - Legal 500",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRURpWE5aMFA5TUItam41MWVnNkpQbTFucnNLUUgwM0VsSWZwRUprMndHWXVLRm5zcjRVdldlVTA0WmlXYzdOOHlEWHF2c29PM204VWZJV0FkSmpTMmlOVzBVR202cTNyY2ZDUVVuNm5fUVgxeGJja1RZcHhWenVtdlQ2MG5RdldWZUlFZ3VvVHhtR3dPLVd0a245MlQ4eUZGbTVHZ1hUUjVBYW9pQXFFNFhkOTFTTzNqZy1xLTY3SXFXd1NmVkQwTFhwMzU?oc=5",
         "source": "r/wallstreetbets",
@@ -1652,13 +1659,6 @@
         "source": "r/wallstreetbets",
         "published": "2026-05-02T07:00:00",
         "description": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge&nbsp;&nbsp;Business Insider"
-      },
-      {
-        "title": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTdHeGhJRHhyS3AxYUw3X2EtQWFfdUw3Sm9zMkJvZXkwMnU5Rl94SDd6TGFxSE0wNWVzMmVkelBZR21FMWsySmlPX2xDNWI5VUUtMGQxVW1QZS15S2J0MC1FcWsxb0xlN2tlbDZSYTlON1l6MHhJZjhOSnV1dnJCcHJ2dFVXRkVBdXNGekNEMWJQZkJ5VVVnTGFVWTF6UmNzckJRSmZrb1B2RkxzRENGVTFKNHZKMUhFTmhBVTl5T1MwYXEwR2NUdm80TkkyLV82?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-12-01T07:17:00",
-        "description": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over&nbsp;&nbsp;TradingView"
       },
       {
         "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
@@ -1675,76 +1675,76 @@
         "description": "Social Buzz: Wallstreetbets Stocks Mostly Declining Premarket Wednesday; Marvell Technology, Sandisk to Open Lower&nbsp;&nbsp;marketscreener.com"
       },
       {
-        "title": "r/WallStreetBets really hates the SEC\u2019s proposal to weaken quarterly reporting - TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQTNhWDlFOENfSUYzTHhCTkh2S3BHbmRpRXQ2aEF1ZEx6VW0wSGlleTFNRUJ5YWc2UXNnWS1kaTVrcjVZVUxqWjg2NklUVzdReHV4c0tUM3hseEUtRS0zYlFFYS1NalVrMG1fLU5ycG9wX3FnYWtIOTd6bDBiTngzeVdLSXpUVGVyX3BDYkNIX0pPb1BzaDNaTkRvUG5vQTREYVBJYTVZMjFUdE0wRUVlX2tB?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-05-13T07:00:00",
-        "description": "r/WallStreetBets really hates the SEC\u2019s proposal to weaken quarterly reporting&nbsp;&nbsp;TechCrunch"
-      },
-      {
         "title": "Wall Street Bets on US Recession, Fed Rate Cuts Next Year - bloomingbit",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92aFN5aVRjSFg5QjRlTl9QTHJNQzhRYTZramFkSklKVDNWSG5sUE1CODZJRnpKS1QzNkdENU1HUWU1WG5yd3RpRUwzdjh0VGNxSHZfMA?oc=5",
         "source": "r/wallstreetbets",
         "published": "2026-12-02T10:07:38",
         "description": "Wall Street Bets on US Recession, Fed Rate Cuts Next Year&nbsp;&nbsp;bloomingbit"
+      },
+      {
+        "title": "r/WallStreetBets really hates the SEC\u2019s proposal to weaken quarterly reporting - TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQTNhWDlFOENfSUYzTHhCTkh2S3BHbmRpRXQ2aEF1ZEx6VW0wSGlleTFNRUJ5YWc2UXNnWS1kaTVrcjVZVUxqWjg2NklUVzdReHV4c0tUM3hseEUtRS0zYlFFYS1NalVrMG1fLU5ycG9wX3FnYWtIOTd6bDBiTngzeVdLSXpUVGVyX3BDYkNIX0pPb1BzaDNaTkRvUG5vQTREYVBJYTVZMjFUdE0wRUVlX2tB?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-05-13T07:00:00",
+        "description": "r/WallStreetBets really hates the SEC\u2019s proposal to weaken quarterly reporting&nbsp;&nbsp;TechCrunch"
       }
     ]
   },
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7380.25,
-      "change": -35.25,
-      "change_percent": -0.48,
+      "price": 7382.25,
+      "change": -33.25,
+      "change_percent": -0.45,
       "name": "E-Mini S&P 500 Dec 26"
     },
     {
       "symbol": "NQ=F",
-      "price": 27197.75,
-      "change": -458.75,
-      "change_percent": -1.66,
+      "price": 27196.0,
+      "change": -460.5,
+      "change_percent": -1.67,
       "name": "Nasdaq 100 Dec 26"
     },
     {
       "symbol": "YM=F",
-      "price": 51414.0,
-      "change": 176.0,
-      "change_percent": 0.34,
+      "price": 51443.0,
+      "change": 205.0,
+      "change_percent": 0.4,
       "name": "Mini Dow Jones Indus.-$5 Dec 26"
     },
     {
       "symbol": "RTY=F",
-      "price": 2786.1,
-      "change": 3.5,
-      "change_percent": 0.13,
+      "price": 2790.7,
+      "change": 8.1,
+      "change_percent": 0.29,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 82.28,
-      "change": -2.08,
-      "change_percent": -2.47,
+      "price": 82.31,
+      "change": -2.05,
+      "change_percent": -2.43,
       "name": "Crude Oil Jan 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3740.0,
-      "change": -30.9,
-      "change_percent": -0.82,
+      "price": 3751.2,
+      "change": -19.7,
+      "change_percent": -0.52,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 45.58,
-      "change": -0.35,
-      "change_percent": -0.76,
+      "price": 45.6,
+      "change": -0.33,
+      "change_percent": -0.72,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1341.0,
-      "change": -13.8,
-      "change_percent": -1.02,
+      "price": 1341.8,
+      "change": -13.0,
+      "change_percent": -0.96,
       "name": "Platinum Jan 27"
     },
     {
@@ -1756,9 +1756,9 @@
     },
     {
       "symbol": "NG=F",
-      "price": 3.6,
-      "change": -0.06,
-      "change_percent": -1.61,
+      "price": 3.61,
+      "change": -0.05,
+      "change_percent": -1.28,
       "name": "Natural Gas Jan 27"
     }
   ],

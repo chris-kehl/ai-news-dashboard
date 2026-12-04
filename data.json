@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T21:31:21.784074",
+  "timestamp": "2026-12-03T21:38:23.485238",
   "summary": "Key topics today:\n- - How far behind are open-weight models? (r/HackerNews, 101 pts)\n- - MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model (r/HackerNews, 101 pts)\n- - Prelude 9B open European model (r/HackerNews, 101 pts)\n- - Man hooks up his 1994 Jeep Cherokee to ChatGPT (r/HackerNews, 101 pts)\n- - Personal Finance in Claude (r/HackerNews, 101 pts)",
   "signals": [
     {
@@ -28,27 +28,27 @@
     },
     {
       "type": "buy",
-      "asset": "SNDK",
-      "price": 101.12,
-      "change": 12.27,
-      "category": "stock",
-      "text": "SNDK +12.3% momentum @ $101.12"
-    },
-    {
-      "type": "buy",
-      "asset": "BB",
-      "price": 10.63,
-      "change": 5.88,
-      "category": "stock",
-      "text": "BB +5.9% momentum @ $10.63"
-    },
-    {
-      "type": "watch",
       "asset": "IONQ",
-      "price": 28.79,
-      "change": 3.23,
+      "price": 34.64,
+      "change": 24.2,
       "category": "stock",
-      "text": "IONQ +3.2% @ $28.79"
+      "text": "IONQ +24.2% momentum @ $34.64"
+    },
+    {
+      "type": "sell",
+      "asset": "MSTR",
+      "price": 70.96,
+      "change": -16.9,
+      "category": "stock",
+      "text": "MSTR -16.9% drop @ $70.96"
+    },
+    {
+      "type": "sell",
+      "asset": "MSTR",
+      "price": 70.96,
+      "change": -16.9,
+      "category": "stock",
+      "text": "MSTR -16.9% drop @ $70.96"
     },
     {
       "type": "watch",
@@ -144,7 +144,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-04T02:31:11.318489",
+    "timestamp": "2026-12-04T02:37:56.523170",
     "prices": [
       {
         "name": "Bittensor",
@@ -446,8 +446,43 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-04T02:30:46.016942",
+    "timestamp": "2026-12-04T02:37:31.013610",
     "trending": [
+      {
+        "symbol": "IONQ",
+        "price": 34.64,
+        "change": 6.75,
+        "change_percent": 24.2,
+        "name": "IonQ, Inc."
+      },
+      {
+        "symbol": "MSTR",
+        "price": 70.96,
+        "change": -14.43,
+        "change_percent": -16.9,
+        "name": "Strategy Inc"
+      },
+      {
+        "symbol": "PANW",
+        "price": 461.91,
+        "change": 64.34,
+        "change_percent": 16.18,
+        "name": "Palo Alto Networks, Inc."
+      },
+      {
+        "symbol": "IBIT",
+        "price": 29.67,
+        "change": -4.52,
+        "change_percent": -13.22,
+        "name": "iShares Bitcoin Trust ETF"
+      },
+      {
+        "symbol": "NET",
+        "price": 373.65,
+        "change": 41.15,
+        "change_percent": 12.38,
+        "name": "Cloudflare, Inc."
+      },
       {
         "symbol": "SNDK",
         "price": 101.12,
@@ -456,81 +491,46 @@
         "name": "Sandisk Corporation"
       },
       {
-        "symbol": "IONQ",
-        "price": 28.79,
-        "change": 0.9,
-        "change_percent": 3.23,
-        "name": "IonQ, Inc."
-      },
-      {
         "symbol": "IBM",
-        "price": 252.66,
-        "change": 6.12,
-        "change_percent": 2.48,
+        "price": 274.67,
+        "change": 28.13,
+        "change_percent": 11.41,
         "name": "International Business Machines"
       },
       {
-        "symbol": "PANW",
-        "price": 404.58,
-        "change": 7.01,
-        "change_percent": 1.76,
-        "name": "Palo Alto Networks, Inc."
-      },
-      {
-        "symbol": "MSTR",
-        "price": 83.97,
-        "change": -1.42,
-        "change_percent": -1.66,
-        "name": "Strategy Inc"
-      },
-      {
-        "symbol": "MU",
-        "price": 719.51,
-        "change": -12.07,
-        "change_percent": -1.65,
-        "name": "Micron Technology, Inc."
-      },
-      {
-        "symbol": "IBIT",
-        "price": 33.72,
-        "change": -0.47,
-        "change_percent": -1.37,
-        "name": "iShares Bitcoin Trust ETF"
-      },
-      {
         "symbol": "COIN",
-        "price": 108.1,
-        "change": -1.49,
-        "change_percent": -1.36,
+        "price": 97.38,
+        "change": -12.21,
+        "change_percent": -11.14,
         "name": "Coinbase Global, Inc."
       },
       {
+        "symbol": "ANT",
+        "price": 121.04,
+        "change": 10.28,
+        "change_percent": 9.28,
+        "name": "Anthropic, PBC"
+      },
+      {
+        "symbol": "MU",
+        "price": 761.1,
+        "change": 29.52,
+        "change_percent": 4.04,
+        "name": "Micron Technology, Inc."
+      },
+      {
         "symbol": "S",
-        "price": 25.63,
-        "change": -0.34,
-        "change_percent": -1.31,
+        "price": 26.58,
+        "change": 0.61,
+        "change_percent": 2.35,
         "name": "SentinelOne, Inc."
       },
       {
         "symbol": "BTC-USD",
-        "price": 52133.73,
-        "change": -627.59,
-        "change_percent": -1.19,
+        "price": 51946.25,
+        "change": -815.07,
+        "change_percent": -1.54,
         "name": "Bitcoin USD"
-      },
-      {
-        "symbol": "ANT",
-        "price": 111.78,
-        "change": 1.02,
-        "change_percent": 0.92,
-        "name": "Anthropic, PBC"
-      },
-      {
-        "symbol": "NET",
-        "price": 329.98,
-        "change": -2.52,
-        "change_percent": -0.76,
-        "name": "Cloudflare, Inc."
       },
       {
         "symbol": ".DJI",
@@ -556,433 +556,433 @@
     ],
     "meme_momentum": [
       {
-        "symbol": "BB",
-        "price": 10.63,
-        "change": 0.59,
-        "change_percent": 5.88,
-        "name": "BlackBerry Limited"
-      },
-      {
-        "symbol": "NVDA",
-        "price": 151.72,
-        "change": -4.95,
-        "change_percent": -3.16,
-        "name": "NVIDIA Corporation"
-      },
-      {
-        "symbol": "HOOD",
-        "price": 75.42,
-        "change": 1.59,
-        "change_percent": 2.15,
-        "name": "Robinhood Markets, Inc."
-      },
-      {
-        "symbol": "PLTR",
-        "price": 183.84,
-        "change": 3.29,
-        "change_percent": 1.82,
-        "name": "Palantir Technologies Inc."
-      },
-      {
         "symbol": "MSTR",
-        "price": 83.97,
-        "change": -1.42,
-        "change_percent": -1.66,
+        "price": 70.96,
+        "change": -14.43,
+        "change_percent": -16.9,
         "name": "Strategy Inc"
       },
       {
         "symbol": "COIN",
-        "price": 108.1,
-        "change": -1.49,
-        "change_percent": -1.36,
+        "price": 97.38,
+        "change": -12.21,
+        "change_percent": -11.14,
         "name": "Coinbase Global, Inc."
       },
       {
-        "symbol": "AMC",
-        "price": 2.98,
-        "change": -0.04,
-        "change_percent": -1.32,
-        "name": "AMC Entertainment Holdings, Inc"
+        "symbol": "BB",
+        "price": 10.83,
+        "change": 0.79,
+        "change_percent": 7.87,
+        "name": "BlackBerry Limited"
       },
       {
         "symbol": "AMD",
-        "price": 457.75,
-        "change": -5.95,
-        "change_percent": -1.28,
+        "price": 490.43,
+        "change": 26.73,
+        "change_percent": 5.76,
         "name": "Advanced Micro Devices, Inc."
       },
       {
+        "symbol": "NVDA",
+        "price": 150.57,
+        "change": -6.1,
+        "change_percent": -3.89,
+        "name": "NVIDIA Corporation"
+      },
+      {
+        "symbol": "AMC",
+        "price": 3.06,
+        "change": 0.04,
+        "change_percent": 1.32,
+        "name": "AMC Entertainment Holdings, Inc"
+      },
+      {
+        "symbol": "HOOD",
+        "price": 73.2,
+        "change": -0.63,
+        "change_percent": -0.85,
+        "name": "Robinhood Markets, Inc."
+      },
+      {
         "symbol": "GME",
-        "price": 25.69,
-        "change": 0.08,
-        "change_percent": 0.31,
+        "price": 25.43,
+        "change": -0.18,
+        "change_percent": -0.7,
         "name": "GameStop Corporation"
       },
       {
+        "symbol": "PLTR",
+        "price": 181.77,
+        "change": 1.22,
+        "change_percent": 0.68,
+        "name": "Palantir Technologies Inc."
+      },
+      {
         "symbol": "TSLA",
-        "price": 424.59,
-        "change": 0.13,
-        "change_percent": 0.03,
+        "price": 424.76,
+        "change": 0.3,
+        "change_percent": 0.07,
         "name": "Tesla, Inc."
       }
     ],
     "dow30": [
       {
-        "symbol": "AMGN",
-        "price": 482.4,
-        "change": 15.77,
-        "change_percent": 3.38,
-        "name": "Amgen Inc."
-      },
-      {
-        "symbol": "MCD",
-        "price": 278.6,
-        "change": 6.78,
-        "change_percent": 2.49,
-        "name": "McDonald's Corporation"
-      },
-      {
         "symbol": "IBM",
-        "price": 252.66,
-        "change": 6.12,
-        "change_percent": 2.48,
+        "price": 274.67,
+        "change": 28.13,
+        "change_percent": 11.41,
         "name": "International Business Machines"
       },
       {
-        "symbol": "UNH",
-        "price": 359.25,
-        "change": 8.65,
-        "change_percent": 2.47,
-        "name": "UnitedHealth Group Incorporated"
-      },
-      {
-        "symbol": "VZ",
-        "price": 47.82,
-        "change": 1.02,
-        "change_percent": 2.18,
-        "name": "Verizon Communications Inc."
-      },
-      {
-        "symbol": "TRV",
-        "price": 408.04,
-        "change": 7.98,
-        "change_percent": 1.99,
-        "name": "The Travelers Companies, Inc."
-      },
-      {
-        "symbol": "V",
-        "price": 433.11,
-        "change": 8.14,
-        "change_percent": 1.92,
-        "name": "Visa Inc."
-      },
-      {
-        "symbol": "AXP",
-        "price": 320.43,
-        "change": 5.92,
-        "change_percent": 1.88,
-        "name": "American Express Company"
-      },
-      {
-        "symbol": "PG",
-        "price": 174.32,
-        "change": 2.3,
-        "change_percent": 1.34,
-        "name": "Procter & Gamble Company (The)"
-      },
-      {
-        "symbol": "MRK",
-        "price": 142.72,
-        "change": 1.62,
-        "change_percent": 1.15,
-        "name": "Merck & Company, Inc."
-      },
-      {
-        "symbol": "HON",
-        "price": 236.28,
-        "change": 2.42,
-        "change_percent": 1.03,
-        "name": "Honeywell International Inc."
-      },
-      {
-        "symbol": "CVX",
-        "price": 215.67,
-        "change": 2.06,
-        "change_percent": 0.96,
-        "name": "Chevron Corporation"
-      },
-      {
-        "symbol": "SHW",
-        "price": 358.43,
-        "change": 2.6,
-        "change_percent": 0.73,
-        "name": "Sherwin-Williams Company (The)"
-      },
-      {
-        "symbol": "JNJ",
-        "price": 267.53,
-        "change": 1.72,
-        "change_percent": 0.65,
-        "name": "Johnson & Johnson"
-      },
-      {
-        "symbol": "KO",
-        "price": 94.58,
-        "change": 0.6,
-        "change_percent": 0.64,
-        "name": "Coca-Cola Company (The)"
-      },
-      {
-        "symbol": "MMM",
-        "price": 191.92,
-        "change": 1.11,
-        "change_percent": 0.58,
-        "name": "3M Company"
-      },
-      {
-        "symbol": "JPM",
-        "price": 325.1,
-        "change": 0.99,
-        "change_percent": 0.31,
-        "name": "JP Morgan Chase & Co."
-      },
-      {
-        "symbol": "HD",
-        "price": 356.33,
-        "change": 1.05,
-        "change_percent": 0.3,
-        "name": "Home Depot, Inc. (The)"
-      },
-      {
-        "symbol": "DIS",
-        "price": 131.35,
-        "change": 0.37,
-        "change_percent": 0.28,
-        "name": "Walt Disney Company (The)"
-      },
-      {
-        "symbol": "NKE",
-        "price": 35.46,
-        "change": 0.1,
-        "change_percent": 0.28,
-        "name": "Nike, Inc."
-      },
-      {
-        "symbol": "MSFT",
-        "price": 476.54,
-        "change": 1.08,
-        "change_percent": 0.23,
-        "name": "Microsoft Corporation"
-      },
-      {
-        "symbol": "AMZN",
-        "price": 262.47,
-        "change": -0.01,
-        "change_percent": -0.0,
-        "name": "Amazon.com, Inc."
-      },
-      {
-        "symbol": "AAPL",
-        "price": 350.95,
-        "change": -0.24,
-        "change_percent": -0.07,
-        "name": "Apple Inc."
-      },
-      {
         "symbol": "CSCO",
-        "price": 101.44,
-        "change": -0.24,
-        "change_percent": -0.24,
+        "price": 109.06,
+        "change": 7.38,
+        "change_percent": 7.26,
         "name": "Cisco Systems, Inc."
       },
       {
-        "symbol": "GS",
-        "price": 846.95,
-        "change": -2.07,
-        "change_percent": -0.24,
-        "name": "Goldman Sachs Group, Inc. (The)"
+        "symbol": "UNH",
+        "price": 362.97,
+        "change": 12.37,
+        "change_percent": 3.53,
+        "name": "UnitedHealth Group Incorporated"
       },
       {
-        "symbol": "BA",
-        "price": 172.9,
-        "change": -0.67,
-        "change_percent": -0.39,
-        "name": "Boeing Company (The)"
+        "symbol": "MCD",
+        "price": 281.0,
+        "change": 9.18,
+        "change_percent": 3.38,
+        "name": "McDonald's Corporation"
       },
       {
-        "symbol": "WMT",
-        "price": 126.64,
-        "change": -0.71,
-        "change_percent": -0.56,
-        "name": "Walmart Inc."
+        "symbol": "AMGN",
+        "price": 477.52,
+        "change": 10.89,
+        "change_percent": 2.33,
+        "name": "Amgen Inc."
+      },
+      {
+        "symbol": "NKE",
+        "price": 36.07,
+        "change": 0.71,
+        "change_percent": 2.01,
+        "name": "Nike, Inc."
+      },
+      {
+        "symbol": "PG",
+        "price": 175.15,
+        "change": 3.13,
+        "change_percent": 1.82,
+        "name": "Procter & Gamble Company (The)"
+      },
+      {
+        "symbol": "HON",
+        "price": 237.32,
+        "change": 3.46,
+        "change_percent": 1.48,
+        "name": "Honeywell International Inc."
+      },
+      {
+        "symbol": "VZ",
+        "price": 47.43,
+        "change": 0.63,
+        "change_percent": 1.35,
+        "name": "Verizon Communications Inc."
+      },
+      {
+        "symbol": "SHW",
+        "price": 360.52,
+        "change": 4.69,
+        "change_percent": 1.32,
+        "name": "Sherwin-Williams Company (The)"
+      },
+      {
+        "symbol": "V",
+        "price": 430.33,
+        "change": 5.36,
+        "change_percent": 1.26,
+        "name": "Visa Inc."
+      },
+      {
+        "symbol": "MRK",
+        "price": 142.75,
+        "change": 1.65,
+        "change_percent": 1.17,
+        "name": "Merck & Company, Inc."
       },
       {
         "symbol": "CAT",
-        "price": 586.16,
-        "change": -3.85,
-        "change_percent": -0.65,
+        "price": 596.11,
+        "change": 6.1,
+        "change_percent": 1.03,
         "name": "Caterpillar, Inc."
       },
       {
-        "symbol": "CRM",
-        "price": 192.37,
-        "change": -2.12,
-        "change_percent": -1.09,
-        "name": "Salesforce, Inc."
+        "symbol": "KO",
+        "price": 94.85,
+        "change": 0.87,
+        "change_percent": 0.93,
+        "name": "Coca-Cola Company (The)"
       },
       {
         "symbol": "INTC",
-        "price": 60.5,
-        "change": -2.04,
-        "change_percent": -3.26,
+        "price": 63.06,
+        "change": 0.52,
+        "change_percent": 0.83,
         "name": "Intel Corporation"
+      },
+      {
+        "symbol": "TRV",
+        "price": 402.18,
+        "change": 2.12,
+        "change_percent": 0.53,
+        "name": "The Travelers Companies, Inc."
+      },
+      {
+        "symbol": "MMM",
+        "price": 190.97,
+        "change": 0.16,
+        "change_percent": 0.08,
+        "name": "3M Company"
+      },
+      {
+        "symbol": "BA",
+        "price": 173.57,
+        "change": 0.0,
+        "change_percent": 0.0,
+        "name": "Boeing Company (The)"
+      },
+      {
+        "symbol": "HD",
+        "price": 354.87,
+        "change": -0.41,
+        "change_percent": -0.12,
+        "name": "Home Depot, Inc. (The)"
+      },
+      {
+        "symbol": "AXP",
+        "price": 313.06,
+        "change": -1.45,
+        "change_percent": -0.46,
+        "name": "American Express Company"
+      },
+      {
+        "symbol": "JNJ",
+        "price": 264.38,
+        "change": -1.43,
+        "change_percent": -0.54,
+        "name": "Johnson & Johnson"
+      },
+      {
+        "symbol": "CVX",
+        "price": 212.33,
+        "change": -1.28,
+        "change_percent": -0.6,
+        "name": "Chevron Corporation"
+      },
+      {
+        "symbol": "GS",
+        "price": 842.57,
+        "change": -6.45,
+        "change_percent": -0.76,
+        "name": "Goldman Sachs Group, Inc. (The)"
+      },
+      {
+        "symbol": "DIS",
+        "price": 129.95,
+        "change": -1.03,
+        "change_percent": -0.79,
+        "name": "Walt Disney Company (The)"
+      },
+      {
+        "symbol": "JPM",
+        "price": 320.91,
+        "change": -3.2,
+        "change_percent": -0.99,
+        "name": "JP Morgan Chase & Co."
+      },
+      {
+        "symbol": "WMT",
+        "price": 126.04,
+        "change": -1.31,
+        "change_percent": -1.03,
+        "name": "Walmart Inc."
+      },
+      {
+        "symbol": "AAPL",
+        "price": 346.85,
+        "change": -4.34,
+        "change_percent": -1.24,
+        "name": "Apple Inc."
+      },
+      {
+        "symbol": "AMZN",
+        "price": 258.78,
+        "change": -3.7,
+        "change_percent": -1.41,
+        "name": "Amazon.com, Inc."
+      },
+      {
+        "symbol": "MSFT",
+        "price": 467.11,
+        "change": -8.35,
+        "change_percent": -1.76,
+        "name": "Microsoft Corporation"
+      },
+      {
+        "symbol": "CRM",
+        "price": 182.88,
+        "change": -11.61,
+        "change_percent": -5.97,
+        "name": "Salesforce, Inc."
       }
     ],
     "nd100": [
       {
-        "symbol": "TMO",
-        "price": 702.5,
-        "change": 25.54,
-        "change_percent": 3.77,
-        "name": "Thermo Fisher Scientific Inc"
-      },
-      {
-        "symbol": "TXN",
-        "price": 284.85,
-        "change": -10.15,
-        "change_percent": -3.44,
-        "name": "Texas Instruments Incorporated"
-      },
-      {
-        "symbol": "AMGN",
-        "price": 482.4,
-        "change": 15.77,
-        "change_percent": 3.38,
-        "name": "Amgen Inc."
-      },
-      {
-        "symbol": "NVDA",
-        "price": 151.72,
-        "change": -4.95,
-        "change_percent": -3.16,
-        "name": "NVIDIA Corporation"
-      },
-      {
-        "symbol": "GOOGL",
-        "price": 291.63,
-        "change": -8.35,
-        "change_percent": -2.78,
-        "name": "Alphabet Inc."
+        "symbol": "CSCO",
+        "price": 109.06,
+        "change": 7.38,
+        "change_percent": 7.26,
+        "name": "Cisco Systems, Inc."
       },
       {
         "symbol": "AMD",
-        "price": 457.75,
-        "change": -5.95,
-        "change_percent": -1.28,
+        "price": 490.43,
+        "change": 26.73,
+        "change_percent": 5.76,
         "name": "Advanced Micro Devices, Inc."
       },
       {
+        "symbol": "NVDA",
+        "price": 150.57,
+        "change": -6.1,
+        "change_percent": -3.89,
+        "name": "NVIDIA Corporation"
+      },
+      {
+        "symbol": "META",
+        "price": 627.51,
+        "change": -20.46,
+        "change_percent": -3.16,
+        "name": "Meta Platforms, Inc."
+      },
+      {
+        "symbol": "GOOGL",
+        "price": 291.71,
+        "change": -8.27,
+        "change_percent": -2.76,
+        "name": "Alphabet Inc."
+      },
+      {
+        "symbol": "TMO",
+        "price": 694.51,
+        "change": 17.55,
+        "change_percent": 2.59,
+        "name": "Thermo Fisher Scientific Inc"
+      },
+      {
+        "symbol": "ADBE",
+        "price": 217.81,
+        "change": -5.33,
+        "change_percent": -2.39,
+        "name": "Adobe Inc."
+      },
+      {
+        "symbol": "AMGN",
+        "price": 477.52,
+        "change": 10.89,
+        "change_percent": 2.33,
+        "name": "Amgen Inc."
+      },
+      {
+        "symbol": "NKE",
+        "price": 36.07,
+        "change": 0.71,
+        "change_percent": 2.01,
+        "name": "Nike, Inc."
+      },
+      {
+        "symbol": "MSFT",
+        "price": 467.11,
+        "change": -8.35,
+        "change_percent": -1.76,
+        "name": "Microsoft Corporation"
+      },
+      {
+        "symbol": "CMCSA",
+        "price": 24.91,
+        "change": -0.44,
+        "change_percent": -1.74,
+        "name": "Comcast Corporation"
+      },
+      {
         "symbol": "COST",
-        "price": 1090.29,
-        "change": 13.23,
-        "change_percent": 1.23,
+        "price": 1095.26,
+        "change": 18.2,
+        "change_percent": 1.69,
         "name": "Costco Wholesale Corporation"
       },
       {
         "symbol": "HON",
-        "price": 236.28,
-        "change": 2.42,
-        "change_percent": 1.03,
+        "price": 237.32,
+        "change": 3.46,
+        "change_percent": 1.48,
         "name": "Honeywell International Inc."
       },
       {
-        "symbol": "INTU",
-        "price": 276.53,
-        "change": 2.81,
-        "change_percent": 1.03,
-        "name": "Intuit Inc."
-      },
-      {
-        "symbol": "AVGO",
-        "price": 340.36,
-        "change": -1.5,
-        "change_percent": -0.44,
-        "name": "Broadcom Inc."
-      },
-      {
-        "symbol": "NKE",
-        "price": 35.46,
-        "change": 0.1,
-        "change_percent": 0.28,
-        "name": "Nike, Inc."
-      },
-      {
-        "symbol": "META",
-        "price": 646.3,
-        "change": -1.67,
-        "change_percent": -0.26,
-        "name": "Meta Platforms, Inc."
-      },
-      {
-        "symbol": "CSCO",
-        "price": 101.44,
-        "change": -0.24,
-        "change_percent": -0.24,
-        "name": "Cisco Systems, Inc."
-      },
-      {
-        "symbol": "CMCSA",
-        "price": 25.29,
-        "change": -0.06,
-        "change_percent": -0.24,
-        "name": "Comcast Corporation"
-      },
-      {
-        "symbol": "MSFT",
-        "price": 476.54,
-        "change": 1.08,
-        "change_percent": 0.23,
-        "name": "Microsoft Corporation"
-      },
-      {
-        "symbol": "ADBE",
-        "price": 222.81,
-        "change": -0.33,
-        "change_percent": -0.15,
-        "name": "Adobe Inc."
-      },
-      {
-        "symbol": "AAPL",
-        "price": 350.95,
-        "change": -0.24,
-        "change_percent": -0.07,
-        "name": "Apple Inc."
+        "symbol": "AMZN",
+        "price": 258.78,
+        "change": -3.7,
+        "change_percent": -1.41,
+        "name": "Amazon.com, Inc."
       },
       {
         "symbol": "PEP",
-        "price": 141.37,
-        "change": 0.09,
-        "change_percent": 0.06,
+        "price": 139.51,
+        "change": -1.77,
+        "change_percent": -1.25,
         "name": "Pepsico, Inc."
       },
       {
-        "symbol": "TSLA",
-        "price": 424.59,
-        "change": 0.13,
-        "change_percent": 0.03,
-        "name": "Tesla, Inc."
+        "symbol": "AAPL",
+        "price": 346.85,
+        "change": -4.34,
+        "change_percent": -1.24,
+        "name": "Apple Inc."
       },
       {
-        "symbol": "AMZN",
-        "price": 262.47,
-        "change": -0.01,
-        "change_percent": -0.0,
-        "name": "Amazon.com, Inc."
+        "symbol": "AVGO",
+        "price": 344.08,
+        "change": 2.22,
+        "change_percent": 0.65,
+        "name": "Broadcom Inc."
+      },
+      {
+        "symbol": "INTU",
+        "price": 272.51,
+        "change": -1.21,
+        "change_percent": -0.44,
+        "name": "Intuit Inc."
+      },
+      {
+        "symbol": "TXN",
+        "price": 294.63,
+        "change": -0.37,
+        "change_percent": -0.13,
+        "name": "Texas Instruments Incorporated"
+      },
+      {
+        "symbol": "TSLA",
+        "price": 424.76,
+        "change": 0.3,
+        "change_percent": 0.07,
+        "name": "Tesla, Inc."
       }
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-04T02:31:07.058271",
+    "timestamp": "2026-12-04T02:37:51.878089",
     "items": [
       {
         "symbol": "SPX",
@@ -1016,56 +1016,56 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7393.75,
-        "change": -0.28,
+        "price": 7386.5,
+        "change": -0.38,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 27513.5,
-        "change": 0.36,
+        "price": 27440.75,
+        "change": 0.09,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 51180.0,
-        "change": -0.29,
+        "price": 51175.0,
+        "change": -0.3,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2782.1,
-        "change": -0.12,
+        "price": 2781.2,
+        "change": -0.15,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 84.11,
-        "change": -3.31,
+        "price": 83.94,
+        "change": -3.51,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3747.9,
-        "change": 1.86,
+        "price": 3745.5,
+        "change": 1.79,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 45.6,
-        "change": 3.08,
+        "price": 45.56,
+        "change": 2.99,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1334.0,
-        "change": 0.87,
+        "price": 1333.7,
+        "change": 0.85,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 956.0,
-        "change": -0.64,
+        "price": 957.5,
+        "change": -0.49,
         "type": "future"
       },
       {
@@ -1076,39 +1076,57 @@
       },
       {
         "symbol": "TAO",
-        "price": 175.07,
-        "change": -4.34,
+        "price": 174.69,
+        "change": -4.67,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 52150,
-        "change": -12.03,
+        "price": 52012,
+        "change": -12.27,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1599.6,
-        "change": -3.69,
+        "price": 1597.13,
+        "change": -3.72,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 68.49,
-        "change": -3.55,
+        "price": 68.31,
+        "change": -3.85,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 8.62,
-        "change": -3.04,
+        "price": 8.6,
+        "change": -3.21,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
         "price": 6.19,
-        "change": -3.44,
+        "change": -3.43,
         "type": "crypto"
+      },
+      {
+        "symbol": "IONQ",
+        "price": 34.64,
+        "change": 24.2,
+        "type": "mover"
+      },
+      {
+        "symbol": "MSTR",
+        "price": 70.96,
+        "change": -16.9,
+        "type": "mover"
+      },
+      {
+        "symbol": "PANW",
+        "price": 461.91,
+        "change": 16.18,
+        "type": "mover"
       },
       {
         "symbol": "SNDK",
@@ -1117,57 +1135,39 @@
         "type": "mover"
       },
       {
-        "symbol": "BB",
-        "price": 10.63,
-        "change": 5.88,
-        "type": "mover"
-      },
-      {
-        "symbol": "IONQ",
-        "price": 28.79,
-        "change": 3.23,
-        "type": "mover"
-      },
-      {
         "symbol": "IBM",
-        "price": 252.66,
-        "change": 2.48,
-        "type": "mover"
-      },
-      {
-        "symbol": "PLTR",
-        "price": 183.84,
-        "change": 1.82,
-        "type": "mover"
-      },
-      {
-        "symbol": "PANW",
-        "price": 404.58,
-        "change": 1.76,
-        "type": "mover"
-      },
-      {
-        "symbol": "MSTR",
-        "price": 83.97,
-        "change": -1.66,
-        "type": "mover"
-      },
-      {
-        "symbol": "MU",
-        "price": 719.51,
-        "change": -1.65,
+        "price": 274.67,
+        "change": 11.41,
         "type": "mover"
       },
       {
         "symbol": "COIN",
-        "price": 108.1,
-        "change": -1.36,
+        "price": 97.38,
+        "change": -11.14,
         "type": "mover"
       },
       {
-        "symbol": "BTC-USD",
-        "price": 52063.66,
-        "change": -1.32,
+        "symbol": "ANT",
+        "price": 121.04,
+        "change": 9.28,
+        "type": "mover"
+      },
+      {
+        "symbol": "BB",
+        "price": 10.83,
+        "change": 7.87,
+        "type": "mover"
+      },
+      {
+        "symbol": "MU",
+        "price": 761.1,
+        "change": 4.04,
+        "type": "mover"
+      },
+      {
+        "symbol": "S",
+        "price": 26.58,
+        "change": 2.35,
         "type": "mover"
       }
     ]
@@ -1276,16 +1276,6 @@
       "author": ""
     },
     {
-      "title": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa3Z0dFhEeDhaMnlZZXJOYzRJNlV4TlZiTkx4eHlNSVR4VXVHcHRCMHVORDlFUEVxRXZFQXBRSzFYYXM0Nk1naWY4ZUtKYWZoTE1kcGRsRmJQTkdSYXZ0MExpOWk0UTNMcEZ2MjM0SHVsN3lCakVCQVZJRXJnLVU5YzJBOFQ2SVI0?oc=5",
-      "source": "The Verge",
-      "category": "business",
-      "published": "Thu, 03 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "Motorola Signature 27 Review: Technical Superiority",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdWVOLTZXc3Q3cVZZTzl0R01jQUxBSEtUa2M3ZjFzMVQxTVUxYlpmcnlJc082VzVZdm03ODd0VUVqNktxa0FUeFBzRkhXcjlxR2QzRzlRR21OelpSVlY0b1VCVk9kM2ZRbjJOSzczSHFQeURMZmtxVHlzQ3VwTEVPb0hEbnRVTDJTVk5DRA?oc=5",
       "source": "Engadget",
@@ -1306,9 +1296,29 @@
       "author": ""
     },
     {
+      "title": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa3Z0dFhEeDhaMnlZZXJOYzRJNlV4TlZiTkx4eHlNSVR4VXVHcHRCMHVORDlFUEVxRXZFQXBRSzFYYXM0Nk1naWY4ZUtKYWZoTE1kcGRsRmJQTkdSYXZ0MExpOWk0UTNMcEZ2MjM0SHVsN3lCakVCQVZJRXJnLVU5YzJBOFQ2SVI0?oc=5",
+      "source": "The Verge",
+      "category": "business",
+      "published": "Thu, 03 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
       "title": "Sony Introduces the UAB-C200 USB DAC",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KN0tZVktFdXdmelhpSzVoLXpuR1Q1NEdwQTE5ZzBWQXROcXRzMjRYMW5MRV9JUUYxWWFfdVRqN05oczh1SzZvZUkyMGlkVWxmc0lNdUxSTy1nZFJzVkRfQnczVEUyMkdxWWUyR0F3bFdkSUd0T0hJdTQwNNIBgAFBVV95cUxNemxmTVZqUkY5MVJ2VHdFT3JIX1BCcHdLN244S1I3LXI0ZGtTdjgwVHhaY0FnT3Jvd1ZGcndvTjhXWnVGVW5FYmdZWFhiS3NwUnR5bEowdExpWFIxZF9lUFVyeHctQTVYVzhETl9BTlZnY25nRWR0NnpXN0hpWGVlVw?oc=5",
       "source": "TechPowerUp",
+      "category": "business",
+      "published": "Thu, 03 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "\u2018Iron Man\u2019 Video Game Trailer: Marvel, Electronic Arts Reveal Tony Stark\u2019s New Story Ahead of 2027 Release",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNmNZYURHXzVMMUYzTGM0NWFkeDZXMDZnRG85OEx5bXo0VjVOa2JOb19Cbkl2Q3BIT01Wa3RxX3ZnWFliQW9aOVpvTmJ3cjFFWk02dXdWSEw4WnQ0V0VtZzJacU1LdjJleHdRYklxX0tjS0prUGpLLTlnWUZURy0xSFl2akdCQmpTTTY4?oc=5",
+      "source": "Variety",
       "category": "business",
       "published": "Thu, 03 Dec 2026 ",
       "description": "",
@@ -1321,16 +1331,6 @@
       "source": "Ars Technica",
       "category": "business",
       "published": "Wed, 02 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "\u2018Iron Man\u2019 Video Game Trailer: Marvel, Electronic Arts Reveal Tony Stark\u2019s New Story Ahead of 2027 Release",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNmNZYURHXzVMMUYzTGM0NWFkeDZXMDZnRG85OEx5bXo0VjVOa2JOb19Cbkl2Q3BIT01Wa3RxX3ZnWFliQW9aOVpvTmJ3cjFFWk02dXdWSEw4WnQ0V0VtZzJacU1LdjJleHdRYklxX0tjS0prUGpLLTlnWUZURy0xSFl2akdCQmpTTTY4?oc=5",
-      "source": "Variety",
-      "category": "business",
-      "published": "Thu, 03 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1368,14 +1368,6 @@
       "published": "Thu, 03 Dec 2026 ",
       "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
       "relevance_score": 8
-    },
-    {
-      "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
-      "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "Thu, 03 Dec 2026 ",
-      "description": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
-      "relevance_score": 7
     },
     {
       "title": "US general discusses peacekeeping force in southern Gaza",
@@ -1440,112 +1432,104 @@
       "published": "Thu, 03 Dec 2026 ",
       "description": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
       "relevance_score": 3
-    },
-    {
-      "title": "Trump signs permitting bill for development despite environment concerns",
-      "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "Thu, 03 Dec 2026 ",
-      "description": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
-      "relevance_score": 1
     }
   ],
   "github": [
     {
+      "name": "morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "stars": 488629,
+      "language": "TypeScript",
+      "url": "https://github.com/morluto/rea",
+      "updated": "2026-12-04T02:38:13Z"
+    },
+    {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude ",
-      "stars": 315974,
+      "stars": 316014,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "updated": "2026-12-04T01:30:53Z"
+      "updated": "2026-12-04T02:35:28Z"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 268101,
+      "stars": 268110,
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated": "2026-12-04T01:27:48Z"
+      "updated": "2026-12-04T02:36:14Z"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our ",
-      "stars": 216275,
+      "stars": 216315,
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated": "2026-12-04T01:29:34Z"
+      "updated": "2026-12-04T02:37:04Z"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 204316,
+      "stars": 204329,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated": "2026-12-04T01:24:50Z"
+      "updated": "2026-12-04T02:35:41Z"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "stars": 201659,
+      "language": "C++",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "updated": "2026-12-04T02:37:57Z"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with yo",
-      "stars": 188273,
+      "stars": 188275,
       "language": "Python",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "updated": "2026-12-04T01:26:21Z"
+      "updated": "2026-12-04T02:03:35Z"
     },
     {
       "name": "huggingface/transformers",
       "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal",
-      "stars": 169590,
+      "stars": 169592,
       "language": "Python",
       "url": "https://github.com/huggingface/transformers",
-      "updated": "2026-12-04T01:08:16Z"
+      "updated": "2026-12-04T02:33:35Z"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, ",
-      "stars": 162381,
+      "stars": 162386,
       "language": "Python",
       "url": "https://github.com/langgenius/dify",
-      "updated": "2026-12-04T01:01:57Z"
+      "updated": "2026-12-04T02:36:56Z"
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude C",
-      "stars": 156711,
+      "stars": 156730,
       "language": "Python",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "updated": "2026-12-04T01:30:20Z"
+      "updated": "2026-12-04T02:36:08Z"
     },
     {
-      "name": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile an",
-      "stars": 154322,
+      "name": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "stars": 125494,
       "language": "TypeScript",
-      "url": "https://github.com/stablyai/orca",
-      "updated": "2026-12-04T01:31:09Z"
+      "url": "https://github.com/earendil-works/pi",
+      "updated": "2026-12-04T02:37:31Z"
     },
     {
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it",
-      "stars": 121582,
+      "stars": 121611,
       "language": "Rust",
       "url": "https://github.com/pbakaus/impeccable",
-      "updated": "2026-12-04T01:28:30Z"
-    },
-    {
-      "name": "Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CL",
-      "stars": 116964,
-      "language": "Python",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "updated": "2026-12-04T01:28:54Z"
-    },
-    {
-      "name": "career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an AT",
-      "stars": 86373,
-      "language": "JavaScript",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "updated": "2026-12-04T01:26:19Z"
+      "updated": "2026-12-04T02:37:24Z"
     }
   ],
   "nasdaq_data": {
@@ -1554,7 +1538,7 @@
     "changePercent": 0.89,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Thu 3 Dec: 27,610.99, up +0.89% -- BULLISH. price above SMA20, MACD bullish, modest +0.89% up. Counter: RSI 45.6 neutral-bearish. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-03T21:31:19.367480"
+    "timestamp": "2026-12-03T21:38:20.994642"
   },
   "sticky": {
     "cnbc": [
@@ -1668,6 +1652,13 @@
         "description": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge&nbsp;&nbsp;Business Insider"
       },
       {
+        "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQ1JoX0VmOWhhZ3l5YVRuNWtZZFd0bzc3SGhlc1d6RjlNN1EySnJKTC1Wc1BYbS1CRkIwUmh0Zzhrc1pfUlBQT0R1ZDY0RXJDQjAweWdmMHhUdXBXeEktbGNUdnNDZ19BZENLVlJQQQ?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-11-07T08:00:00",
+        "description": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers&nbsp;&nbsp;Gayety"
+      },
+      {
         "title": "Wall Street Bets on 'Rate Cuts Next Year' to Prepare for US Recession... 270,000 SOFR Options Pile In - BigGo Finance",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jMUlHWmtiV3BqQ040blFZYnh6Vi00ekZTOFlFS1dkR2dMM0FLMDJfcmJ2cjNZazN0WGgtSzQteUxzN29veUlGOU1wNVNFazVrWmZNa3IzaEdoYXgxbkpyYVVYZDA2RHZLREUyRUNDd2s4Q3Fhd2c?oc=5",
         "source": "r/wallstreetbets",
@@ -1680,78 +1671,71 @@
         "source": "r/wallstreetbets",
         "published": "2026-05-14T07:00:00",
         "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
-      },
-      {
-        "title": "Wall Street Bets on US Recession, Fed Rate Cuts Next Year - bloomingbit",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92aFN5aVRjSFg5QjRlTl9QTHJNQzhRYTZramFkSklKVDNWSG5sUE1CODZJRnpKS1QzNkdENU1HUWU1WG5yd3RpRUwzdjh0VGNxSHZfMA?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-12-02T10:07:38",
-        "description": "Wall Street Bets on US Recession, Fed Rate Cuts Next Year&nbsp;&nbsp;bloomingbit"
       }
     ]
   },
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7394.25,
-      "change": -20.5,
-      "change_percent": -0.28,
+      "price": 7387.0,
+      "change": -27.75,
+      "change_percent": -0.37,
       "name": "E-Mini S&P 500 Dec 26"
     },
     {
       "symbol": "NQ=F",
-      "price": 27513.5,
-      "change": 98.5,
-      "change_percent": 0.36,
+      "price": 27446.5,
+      "change": 31.5,
+      "change_percent": 0.11,
       "name": "Nasdaq 100 Dec 26"
     },
     {
       "symbol": "YM=F",
-      "price": 51180.0,
-      "change": -151.0,
-      "change_percent": -0.29,
+      "price": 51179.0,
+      "change": -152.0,
+      "change_percent": -0.3,
       "name": "Mini Dow Jones Indus.-$5 Dec 26"
     },
     {
       "symbol": "RTY=F",
-      "price": 2782.1,
-      "change": -3.4,
-      "change_percent": -0.12,
+      "price": 2781.1,
+      "change": -4.4,
+      "change_percent": -0.16,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 84.11,
-      "change": -2.88,
-      "change_percent": -3.31,
+      "price": 83.96,
+      "change": -3.03,
+      "change_percent": -3.48,
       "name": "Crude Oil Jan 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3747.5,
-      "change": 68.0,
-      "change_percent": 1.85,
+      "price": 3745.6,
+      "change": 66.1,
+      "change_percent": 1.8,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 45.6,
-      "change": 1.36,
-      "change_percent": 3.08,
+      "price": 45.56,
+      "change": 1.33,
+      "change_percent": 3.0,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1334.0,
-      "change": 11.5,
-      "change_percent": 0.87,
+      "price": 1333.7,
+      "change": 11.2,
+      "change_percent": 0.85,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 956.0,
-      "change": -6.2,
-      "change_percent": -0.64,
+      "price": 957.5,
+      "change": -4.7,
+      "change_percent": -0.49,
       "name": "Palladium Mar 27"
     },
     {

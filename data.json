@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T12:16:18.692871",
+  "timestamp": "2026-12-05T12:21:17.689577",
   "summary": "Key topics today:\n- - OpenAI mcpfs: MCP Filesystem Tools (r/HackerNews, 201 pts)\n- - My OpenAI Dot made a discovery without me asking (r/HackerNews, 201 pts)\n- - Mistral Vibe: The coding agent for chonky codebases (r/HackerNews, 101 pts)\n- - Make Me a Million-Bench: a benchmark where AIs build companies in the real world (r/HackerNews, 101 pts)\n- - AI Cyberattack on the Government of Canada has left defence vulnerable (r/HackerNews, 101 pts)",
   "signals": [
     {
@@ -43,12 +43,12 @@
       "text": "MSTR -23.3% drop @ $64.40"
     },
     {
-      "type": "sell",
-      "asset": "IBIT",
-      "price": 27.55,
-      "change": -18.3,
+      "type": "buy",
+      "asset": "ALGO-USD",
+      "price": 0.13,
+      "change": 18.72,
       "category": "stock",
-      "text": "IBIT -18.3% drop @ $27.55"
+      "text": "ALGO-USD +18.7% momentum @ $0.13"
     },
     {
       "type": "watch",
@@ -101,19 +101,19 @@
       "created": ""
     },
     {
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "subreddit": "HackerNews",
-      "score": 101,
-      "comments": 0,
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "created": ""
-    },
-    {
       "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
       "subreddit": "HackerNews",
       "score": 101,
       "comments": 0,
       "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "created": ""
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "subreddit": "HackerNews",
+      "score": 101,
+      "comments": 0,
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "created": ""
     },
     {
@@ -144,7 +144,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-05T17:16:08.110163",
+    "timestamp": "2026-12-05T17:21:08.871183",
     "prices": [
       {
         "name": "Bittensor",
@@ -333,12 +333,12 @@
       "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found."
     },
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "Bbc News",
       "category": "bbc_news",
       "published": "Sat, 05 Dec 2026 ",
-      "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
     },
     {
       "title": "After the Burnham bounce, is this week the government's first wobble?",
@@ -446,7 +446,7 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-05T17:15:41.453219",
+    "timestamp": "2026-12-05T17:20:45.203779",
     "trending": [
       {
         "symbol": "MSTR",
@@ -456,18 +456,18 @@
         "name": "Strategy Inc"
       },
       {
+        "symbol": "ALGO-USD",
+        "price": 0.13,
+        "change": 0.02,
+        "change_percent": 18.72,
+        "name": "Algorand USD"
+      },
+      {
         "symbol": "IBIT",
         "price": 27.55,
         "change": -6.17,
         "change_percent": -18.3,
         "name": "iShares Bitcoin Trust ETF"
-      },
-      {
-        "symbol": "ALGO-USD",
-        "price": 0.12,
-        "change": 0.02,
-        "change_percent": 17.53,
-        "name": "Algorand USD"
       },
       {
         "symbol": "DJT",
@@ -477,53 +477,46 @@
         "name": "Trump Media & Technology Group "
       },
       {
-        "symbol": "ZEC-USD",
-        "price": 796.96,
-        "change": -114.73,
-        "change_percent": -12.58,
-        "name": "Zcash USD"
+        "symbol": "BMNR",
+        "price": 12.27,
+        "change": -1.77,
+        "change_percent": -12.61,
+        "name": "BitMine Immersion Technologies,"
       },
       {
-        "symbol": "FCNTX",
-        "price": 23.84,
-        "change": -2.69,
-        "change_percent": -10.14,
-        "name": "Fidelity Contra Fund"
+        "symbol": "ZEC-USD",
+        "price": 810.59,
+        "change": -101.1,
+        "change_percent": -11.09,
+        "name": "Zcash USD"
       },
       {
         "symbol": "DOGE-USD",
         "price": 0.04,
         "change": -0.0,
-        "change_percent": -7.71,
+        "change_percent": -7.45,
         "name": "Dogecoin USD"
       },
       {
         "symbol": "ETH-USD",
-        "price": 1308.33,
-        "change": -104.02,
-        "change_percent": -7.37,
+        "price": 1311.43,
+        "change": -100.92,
+        "change_percent": -7.15,
         "name": "Ethereum USD"
       },
       {
         "symbol": "BTC-USD",
-        "price": 43030.61,
-        "change": -2327.68,
-        "change_percent": -5.13,
+        "price": 43287.64,
+        "change": -2070.65,
+        "change_percent": -4.57,
         "name": "Bitcoin USD"
       },
       {
         "symbol": "SOL-USD",
-        "price": 55.22,
-        "change": -2.36,
-        "change_percent": -4.1,
+        "price": 55.51,
+        "change": -2.07,
+        "change_percent": -3.6,
         "name": "Solana USD"
-      },
-      {
-        "symbol": "XRP-USD",
-        "price": 0.72,
-        "change": -0.01,
-        "change_percent": -1.69,
-        "name": "XRP USD"
       },
       {
         "symbol": ".SPX",
@@ -531,6 +524,13 @@
         "change": -108.91,
         "change_percent": -1.47,
         "name": "S&P 500"
+      },
+      {
+        "symbol": "XRP-USD",
+        "price": 0.73,
+        "change": -0.01,
+        "change_percent": -0.93,
+        "name": "XRP USD"
       },
       {
         "symbol": ".DJI",
@@ -982,7 +982,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-05T17:16:01.810594",
+    "timestamp": "2026-12-05T17:21:05.543955",
     "items": [
       {
         "symbol": "SPX",
@@ -1076,50 +1076,50 @@
       },
       {
         "symbol": "TAO",
-        "price": 139.83,
-        "change": -14.56,
+        "price": 140.09,
+        "change": -14.52,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 43068,
-        "change": -14.9,
+        "price": 43106,
+        "change": -14.57,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1310.26,
-        "change": -15.55,
+        "price": 1308.75,
+        "change": -15.5,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 55.27,
-        "change": -14.29,
+        "price": 55.34,
+        "change": -14.08,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.14,
-        "change": -14.22,
+        "price": 7.15,
+        "change": -13.99,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.25,
-        "change": -12.62,
+        "price": 5.24,
+        "change": -12.34,
         "type": "crypto"
       },
       {
-        "symbol": "IBIT",
-        "price": 27.55,
-        "change": -18.3,
+        "symbol": "MSTR",
+        "price": 64.4,
+        "change": -23.31,
         "type": "mover"
       },
       {
         "symbol": "ALGO-USD",
-        "price": 0.12,
-        "change": 17.21,
+        "price": 0.13,
+        "change": 19.14,
         "type": "mover"
       },
       {
@@ -1129,39 +1129,39 @@
         "type": "mover"
       },
       {
+        "symbol": "ZEC-USD",
+        "price": 813.69,
+        "change": -10.75,
+        "type": "mover"
+      },
+      {
         "symbol": "AMC",
         "price": 3.29,
         "change": 10.4,
         "type": "mover"
       },
       {
-        "symbol": "FCNTX",
-        "price": 23.84,
-        "change": -10.14,
-        "type": "mover"
-      },
-      {
         "symbol": "DOGE-USD",
         "price": 0.04,
-        "change": -8.03,
+        "change": -7.47,
         "type": "mover"
       },
       {
         "symbol": "ETH-USD",
-        "price": 1303.43,
-        "change": -7.71,
+        "price": 1311.06,
+        "change": -7.17,
         "type": "mover"
       },
       {
         "symbol": "BTC-USD",
-        "price": 42901.01,
-        "change": -5.42,
+        "price": 43289.82,
+        "change": -4.56,
         "type": "mover"
       },
       {
         "symbol": "SOL-USD",
-        "price": 55.08,
-        "change": -4.35,
+        "price": 55.53,
+        "change": -3.56,
         "type": "mover"
       },
       {
@@ -1276,21 +1276,21 @@
       "author": ""
     },
     {
-      "title": "Dyson\u2019s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDFzR1pQN1IyUEl4dkxOX0ZXbmhoNXFsNVl6azY1MEJvVlZaUU1sQ3ZCZUZkMDU4Nk8yVW1WM2FNaTJEbXE1TWhwaUtwZ3VMbkhMWEU3ZUprYmdHVmxWaDRqNGRtVmV1Tkp1aTJiYVZWZWhoT1gyekZJaDBvMnJQbmRPYzAxNWxrRlZ5ZThvYV85NTV0WWNCVm4zbmZqVlQ3RTI0?oc=5",
-      "source": "WIRED",
-      "category": "business",
-      "published": "Sat, 05 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "A fifth of all iOS apps are now optimized for the iPhone Duo - GSMArena.com news",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSXR0YVhDQ1VKb0pmd1NLNEtBb29FSGh6bjJUSnltMUFmV08xbEZ5Q2RhX2tuajBPdV9fQzRTbFQ5dU1UY3pjUVY3M21YbUdjLUhid25Cc1lRUV9FVjBZdTVMZUVMeEJ0Zm9ybDBYdUJpdDA0WUJteS1kNnJzVzNRMTZtV3dlQ2FYUzAzbGZtV2c5VlctcW41aWhmOE8ycDBMbEHSAZ4BQVVfeXFMTmxVcjJ4ZDBreU9FS0FoVk5BazRzRkJRR0ZTNkZpRUlwanQ5dWt3VjVZQUZReHU3TzBBRm5PQ0ZSa0ZYZGpaRTROMURiOGxpYjEybXJQMUtEVGZ0RUVSNVhHa21uUFF2cVFuQXNlUC04UWdWX2x0UHJ4RTE4RUgwUGE0SlVwUzBOR3lmSEF1eTNMelNKYjY0SDlsTDlfOXc?oc=5",
       "source": "GSMArena.com",
       "category": "business",
       "published": "Fri, 04 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Dyson\u2019s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDFzR1pQN1IyUEl4dkxOX0ZXbmhoNXFsNVl6azY1MEJvVlZaUU1sQ3ZCZUZkMDU4Nk8yVW1WM2FNaTJEbXE1TWhwaUtwZ3VMbkhMWEU3ZUprYmdHVmxWaDRqNGRtVmV1Tkp1aTJiYVZWZWhoT1gyekZJaDBvMnJQbmRPYzAxNWxrRlZ5ZThvYV85NTV0WWNCVm4zbmZqVlQ3RTI0?oc=5",
+      "source": "WIRED",
+      "category": "business",
+      "published": "Sat, 05 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1402,6 +1402,14 @@
       "relevance_score": 4
     },
     {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "Bbc World",
+      "published": "Sat, 05 Dec 2026 ",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "relevance_score": 4
+    },
+    {
       "title": "Highway tunnel fire in China kills 26, state media reports",
       "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
       "source": "Bbc World",
@@ -1418,11 +1426,11 @@
       "relevance_score": 3
     },
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "Bbc World",
+      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+      "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+      "source": "Al Jazeera",
       "published": "Sat, 05 Dec 2026 ",
-      "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "description": "Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.",
       "relevance_score": 3
     },
     {
@@ -1447,14 +1455,6 @@
       "source": "Al Jazeera",
       "published": "Sat, 05 Dec 2026 ",
       "description": "Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan",
-      "relevance_score": 1
-    },
-    {
-      "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro\u2019s sentence",
-      "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "Sat, 05 Dec 2026 ",
-      "description": "The legislation could cut prison terms for those convicted in the January 2023 attacks on the government.",
       "relevance_score": 1
     }
   ],
@@ -1562,7 +1562,7 @@
     "changePercent": -2.59,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Sat 5 Dec: 26,895.39, down -2.59% -- BEARISH. price below SMA20, RSI 43.6 neutral-bearish, strong -2.59% selloff. Counter: MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-05T12:16:16.331833"
+    "timestamp": "2026-12-05T12:21:15.471855"
   },
   "sticky": {
     "cnbc": [

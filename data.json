@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T07:16:15.102694",
+  "timestamp": "2026-12-06T07:24:44.642312",
   "summary": "Key topics today:\n- - Joint statement from Anthropic and OpenAI on recent advances in cryptography (r/HackerNews, 301 pts)\n- - Claude Coke: Would Al agents buy cocaine from the dark web? (r/HackerNews, 201 pts)\n- - MAI Transcribe 2.5: The new frontier of speech recognition (r/HackerNews, 101 pts)\n- - The bitter lesson for agent memory (r/HackerNews, 101 pts)\n- - I gave Claude a $100 drone and some instructions (r/HackerNews, 101 pts)",
   "signals": [
     {
@@ -35,20 +35,20 @@
       "text": "MSTR -23.3% drop @ $64.40"
     },
     {
+      "type": "buy",
+      "asset": "QNT",
+      "price": 51.52,
+      "change": 17.12,
+      "category": "stock",
+      "text": "QNT +17.1% momentum @ $51.52"
+    },
+    {
       "type": "sell",
       "asset": "COIN",
       "price": 91.32,
       "change": -15.52,
       "category": "stock",
       "text": "COIN -15.5% drop @ $91.32"
-    },
-    {
-      "type": "buy",
-      "asset": "AMC",
-      "price": 3.29,
-      "change": 10.4,
-      "category": "stock",
-      "text": "AMC +10.4% momentum @ $3.29"
     },
     {
       "type": "watch",
@@ -144,7 +144,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-06T12:16:05.284838",
+    "timestamp": "2026-12-06T12:24:18.177674",
     "prices": [
       {
         "name": "Bittensor",
@@ -349,7 +349,7 @@
       "description": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen."
     },
     {
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "title": "Hamas military chief killed in overnight Gaza strike",
       "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
       "source": "Bbc World",
       "category": "bbc_world",
@@ -437,30 +437,37 @@
       "description": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature."
     },
     {
-      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+      "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
       "source": "Npr",
       "category": "npr",
       "published": "Sun, 06 Dec 2026 ",
-      "description": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life."
+      "description": "It's called 23/5 \u2014 and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not trilled."
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-06T12:15:40.947235",
+    "timestamp": "2026-12-06T12:23:54.339545",
     "trending": [
+      {
+        "symbol": "QNT",
+        "price": 51.52,
+        "change": 7.53,
+        "change_percent": 17.12,
+        "name": "Quantinuum Inc."
+      },
       {
         "symbol": "ALGO-USD",
         "price": 0.12,
         "change": -0.01,
-        "change_percent": -7.78,
+        "change_percent": -7.51,
         "name": "Algorand USD"
       },
       {
-        "symbol": "SOL-USD",
-        "price": 60.19,
-        "change": 3.65,
-        "change_percent": 6.45,
-        "name": "Solana USD"
+        "symbol": "NIO",
+        "price": 2.4,
+        "change": -0.12,
+        "change_percent": -4.76,
+        "name": "NIO Inc."
       },
       {
         "symbol": "INTC",
@@ -519,6 +526,13 @@
         "name": "Berkshire Hathaway Inc."
       },
       {
+        "symbol": "PG",
+        "price": 175.88,
+        "change": 1.56,
+        "change_percent": 0.89,
+        "name": "Procter & Gamble Company (The)"
+      },
+      {
         "symbol": ".DJI",
         "price": 50760.79,
         "change": -396.08,
@@ -526,18 +540,18 @@
         "name": "DJIA"
       },
       {
-        "symbol": "JPY=X",
-        "price": 160.93,
-        "change": 0.36,
-        "change_percent": 0.22,
-        "name": "USD/JPY"
-      },
-      {
         "symbol": ".RUT",
         "price": 2772.905,
         "change": -5.79,
         "change_percent": -0.21,
         "name": "RUSS 2K"
+      },
+      {
+        "symbol": "NQ=F",
+        "price": 26937.75,
+        "change": 0.0,
+        "change_percent": 0.0,
+        "name": "Nasdaq 100 Dec 26"
       }
     ],
     "meme_momentum": [
@@ -968,7 +982,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-06T12:16:01.169475",
+    "timestamp": "2026-12-06T12:24:14.658407",
     "items": [
       {
         "symbol": "SPX",
@@ -1062,39 +1076,45 @@
       },
       {
         "symbol": "TAO",
-        "price": 151.85,
-        "change": 6.73,
+        "price": 152.86,
+        "change": 7.88,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 45105,
-        "change": 5.49,
+        "price": 45345,
+        "change": 7.01,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1405.6,
-        "change": 3.66,
+        "price": 1411.94,
+        "change": 5.45,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 60.19,
-        "change": 7.76,
+        "price": 60.32,
+        "change": 8.59,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.42,
-        "change": 1.77,
+        "price": 7.46,
+        "change": 2.94,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.54,
-        "change": 4.43,
+        "price": 5.56,
+        "change": 5.56,
         "type": "crypto"
+      },
+      {
+        "symbol": "QNT",
+        "price": 51.52,
+        "change": 17.12,
+        "type": "mover"
       },
       {
         "symbol": "AMC",
@@ -1105,13 +1125,7 @@
       {
         "symbol": "ALGO-USD",
         "price": 0.12,
-        "change": -7.52,
-        "type": "mover"
-      },
-      {
-        "symbol": "SOL-USD",
-        "price": 60.17,
-        "change": 6.41,
+        "change": -7.35,
         "type": "mover"
       },
       {
@@ -1133,12 +1147,6 @@
         "type": "mover"
       },
       {
-        "symbol": "test",
-        "price": 39.98,
-        "change": -2.84,
-        "type": "mover"
-      },
-      {
         "symbol": "^TWII",
         "price": 40963.46,
         "change": -2.57,
@@ -1155,14 +1163,20 @@
         "price": 25.2,
         "change": -1.91,
         "type": "mover"
+      },
+      {
+        "symbol": "ABBV",
+        "price": 289.55,
+        "change": 1.17,
+        "type": "mover"
       }
     ]
   },
   "business": [
     {
-      "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVVKSXkyOHNJV1l5TnFpelhiLU5yTnpTek13TXQ4Q0pGRGlDYmZLOWUtYnM4Q0Y0SGdiNGMwc0pOYi1CX01JOGJ3UzRiVHlra2NfNXdCSG9oRVJETUQzM2taRnRfZ0kwWnBJSnBSWlVuRzJhRVVGT3hwMzlTelRrMnBkQ1V0Uzk2bGZGRjBINlVEQnNTVTBERXd0QlFJNUYxYm1YY19aMjNyYUJpUTd1emtobUozdw?oc=5",
-      "source": "WSJ",
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5",
+      "source": "CNBC",
       "category": "business",
       "published": "Sun, 06 Dec 2026 ",
       "description": "",
@@ -1170,9 +1184,9 @@
       "author": ""
     },
     {
-      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5",
-      "source": "CNBC",
+      "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVVKSXkyOHNJV1l5TnFpelhiLU5yTnpTek13TXQ4Q0pGRGlDYmZLOWUtYnM4Q0Y0SGdiNGMwc0pOYi1CX01JOGJ3UzRiVHlra2NfNXdCSG9oRVJETUQzM2taRnRfZ0kwWnBJSnBSWlVuRzJhRVVGT3hwMzlTelRrMnBkQ1V0Uzk2bGZGRjBINlVEQnNTVTBERXd0QlFJNUYxYm1YY19aMjNyYUJpUTd1emtobUozdw?oc=5",
+      "source": "WSJ",
       "category": "business",
       "published": "Sun, 06 Dec 2026 ",
       "description": "",
@@ -1230,9 +1244,9 @@
       "author": ""
     },
     {
-      "title": "Tesla, SpaceX Race to Seal Record Mega-Merger",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdU1hYW9BWmM2Q0sxeWlrWE9qOFg2QktYdjljRkFkT1JLX1haZmZGM2JXbHdNZUNTUktlcHBsRGl5ZGZ3TjJ1dDc3QlVqSzlNY1hIYjFLMEZFLWZDRE5NTnFRbWxfNDdMNV9KVnFjRERaUGttWjFyOTZheS0wVmh3cGdiTGVkQm85YUcyMWFn?oc=5",
-      "source": "Newser",
+      "title": "US suffers surprise job losses in November, but labor market not unraveling",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
+      "source": "Reuters",
       "category": "business",
       "published": "Fri, 04 Dec 2026 ",
       "description": "",
@@ -1324,7 +1338,7 @@
   ],
   "defense": [
     {
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "title": "Hamas military chief killed in overnight Gaza strike",
       "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
       "source": "Bbc World",
       "published": "Sun, 06 Dec 2026 ",
@@ -1446,100 +1460,100 @@
   ],
   "github": [
     {
+      "name": "openclaw/openclaw",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
+      "stars": 395726,
+      "language": "TypeScript",
+      "url": "https://github.com/openclaw/openclaw",
+      "updated": "2026-12-06T12:24:30Z"
+    },
+    {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude ",
-      "stars": 317346,
+      "stars": 317377,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "updated": "2026-12-06T11:13:04Z"
+      "updated": "2026-12-06T12:24:00Z"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 268660,
+      "stars": 268669,
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated": "2026-12-06T11:13:47Z"
+      "updated": "2026-12-06T12:20:37Z"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our ",
-      "stars": 217391,
+      "stars": 217412,
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated": "2026-12-06T11:15:39Z"
+      "updated": "2026-12-06T12:22:58Z"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 205647,
+      "stars": 205672,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated": "2026-12-06T11:14:09Z"
+      "updated": "2026-12-06T12:23:32Z"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with yo",
-      "stars": 188305,
+      "stars": 188303,
       "language": "Python",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "updated": "2026-12-06T10:49:47Z"
+      "updated": "2026-12-06T12:07:51Z"
     },
     {
       "name": "huggingface/transformers",
       "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal",
-      "stars": 169675,
+      "stars": 169677,
       "language": "Python",
       "url": "https://github.com/huggingface/transformers",
-      "updated": "2026-12-06T10:56:01Z"
+      "updated": "2026-12-06T12:09:46Z"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, ",
-      "stars": 162501,
+      "stars": 162508,
       "language": "Python",
       "url": "https://github.com/langgenius/dify",
-      "updated": "2026-12-06T11:00:40Z"
+      "updated": "2026-12-06T12:13:54Z"
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude C",
-      "stars": 157579,
+      "stars": 157602,
       "language": "Python",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "updated": "2026-12-06T11:13:19Z"
+      "updated": "2026-12-06T12:24:11Z"
     },
     {
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it",
-      "stars": 122736,
+      "stars": 122765,
       "language": "Rust",
       "url": "https://github.com/pbakaus/impeccable",
-      "updated": "2026-12-06T11:14:11Z"
+      "updated": "2026-12-06T12:24:20Z"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CL",
-      "stars": 117506,
+      "stars": 117515,
       "language": "Python",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "updated": "2026-12-06T11:14:25Z"
-    },
-    {
-      "name": "pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "stars": 90644,
-      "language": "TypeScript",
-      "url": "https://github.com/pingdotgg/t3code",
-      "updated": "2026-12-06T11:15:49Z"
+      "updated": "2026-12-06T12:20:07Z"
     },
     {
       "name": "career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an AT",
-      "stars": 86675,
+      "stars": 86681,
       "language": "JavaScript",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "updated": "2026-12-06T11:13:52Z"
+      "updated": "2026-12-06T12:21:31Z"
     }
   ],
   "nasdaq_data": {
@@ -1548,7 +1562,7 @@
     "changePercent": -2.59,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Sun 6 Dec: 26,895.39, down -2.59% -- BEARISH. price below SMA20, RSI 43.6 neutral-bearish, strong -2.59% selloff. Counter: MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-06T07:16:12.405681"
+    "timestamp": "2026-12-06T07:24:42.250881"
   },
   "sticky": {
     "cnbc": [
@@ -1669,18 +1683,18 @@
         "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
       },
       {
-        "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQ1JoX0VmOWhhZ3l5YVRuNWtZZFd0bzc3SGhlc1d6RjlNN1EySnJKTC1Wc1BYbS1CRkIwUmh0Zzhrc1pfUlBQT0R1ZDY0RXJDQjAweWdmMHhUdXBXeEktbGNUdnNDZ19BZENLVlJQQQ?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-11-07T08:00:00",
-        "description": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers&nbsp;&nbsp;Gayety"
-      },
-      {
         "title": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over - TradingView",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTdHeGhJRHhyS3AxYUw3X2EtQWFfdUw3Sm9zMkJvZXkwMnU5Rl94SDd6TGFxSE0wNWVzMmVkelBZR21FMWsySmlPX2xDNWI5VUUtMGQxVW1QZS15S2J0MC1FcWsxb0xlN2tlbDZSYTlON1l6MHhJZjhOSnV1dnJCcHJ2dFVXRkVBdXNGekNEMWJQZkJ5VVVnTGFVWTF6UmNzckJRSmZrb1B2RkxzRENGVTFKNHZKMUhFTmhBVTl5T1MwYXEwR2NUdm80TkkyLV82?oc=5",
         "source": "r/wallstreetbets",
         "published": "2026-12-01T07:17:00",
         "description": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over&nbsp;&nbsp;TradingView"
+      },
+      {
+        "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQ1JoX0VmOWhhZ3l5YVRuNWtZZFd0bzc3SGhlc1d6RjlNN1EySnJKTC1Wc1BYbS1CRkIwUmh0Zzhrc1pfUlBQT0R1ZDY0RXJDQjAweWdmMHhUdXBXeEktbGNUdnNDZ19BZENLVlJQQQ?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-11-07T08:00:00",
+        "description": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers&nbsp;&nbsp;Gayety"
       }
     ]
   },

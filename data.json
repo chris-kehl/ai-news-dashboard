@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T19:01:16.653745",
+  "timestamp": "2026-12-05T19:09:39.293440",
   "summary": "Key topics today:\n- - Joint statement from Anthropic and OpenAI on recent advances in cryptography (r/HackerNews, 301 pts)\n- - Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters (r/HackerNews, 201 pts)\n- - OpenAI mcpfs: MCP Filesystem Tools (r/HackerNews, 201 pts)\n- - 13 Years' Data Fuels NASA's Prithvi AI Model (r/HackerNews, 201 pts)\n- - Mistral Vibe: The coding agent for chonky codebases (r/HackerNews, 101 pts)",
   "signals": [
     {
@@ -27,14 +27,6 @@
       "text": "BTC -4.7% @ $43,020.00"
     },
     {
-      "type": "buy",
-      "asset": "ALGO-USD",
-      "price": 0.13,
-      "change": 24.11,
-      "category": "stock",
-      "text": "ALGO-USD +24.1% momentum @ $0.13"
-    },
-    {
       "type": "sell",
       "asset": "MSTR",
       "price": 64.4,
@@ -43,12 +35,20 @@
       "text": "MSTR -23.3% drop @ $64.40"
     },
     {
-      "type": "buy",
-      "asset": "HBAR-USD",
-      "price": 0.05,
-      "change": 21.07,
+      "type": "sell",
+      "asset": "DJT",
+      "price": 3.94,
+      "change": -15.99,
       "category": "stock",
-      "text": "HBAR-USD +21.1% momentum @ $0.05"
+      "text": "DJT -16.0% drop @ $3.94"
+    },
+    {
+      "type": "sell",
+      "asset": "COIN",
+      "price": 91.32,
+      "change": -15.52,
+      "category": "stock",
+      "text": "COIN -15.5% drop @ $91.32"
     },
     {
       "type": "watch",
@@ -144,7 +144,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-06T00:01:07.485971",
+    "timestamp": "2026-12-06T00:09:28.766482",
     "prices": [
       {
         "name": "Bittensor",
@@ -405,7 +405,7 @@
       "description": "24/7 coverage of breaking news and live events"
     },
     {
-      "title": "Iran live updates: Initial indications F-16 went down due to friendly fire",
+      "title": "Iran live updates: Initial indications F-16 went down due to friendly fire: Sources",
       "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
       "source": "Abc News",
       "category": "abc_news",
@@ -446,70 +446,14 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-06T00:00:41.272446",
+    "timestamp": "2026-12-06T00:09:04.724726",
     "trending": [
-      {
-        "symbol": "ALGO-USD",
-        "price": 0.13,
-        "change": 0.03,
-        "change_percent": 24.11,
-        "name": "Algorand USD"
-      },
-      {
-        "symbol": "HBAR-USD",
-        "price": 0.05,
-        "change": 0.01,
-        "change_percent": 21.07,
-        "name": "Hedera USD"
-      },
       {
         "symbol": "DJT",
         "price": 3.94,
         "change": -0.75,
         "change_percent": -15.99,
         "name": "Trump Media & Technology Group "
-      },
-      {
-        "symbol": "XLM-USD",
-        "price": 0.12,
-        "change": 0.01,
-        "change_percent": 13.48,
-        "name": "Stellar USD"
-      },
-      {
-        "symbol": "ZEC-USD",
-        "price": 826.02,
-        "change": -85.67,
-        "change_percent": -9.4,
-        "name": "Zcash USD"
-      },
-      {
-        "symbol": "ETH-USD",
-        "price": 1328.06,
-        "change": -85.04,
-        "change_percent": -6.02,
-        "name": "Ethereum USD"
-      },
-      {
-        "symbol": "BTC-USD",
-        "price": 43027.32,
-        "change": -2392.09,
-        "change_percent": -5.27,
-        "name": "Bitcoin USD"
-      },
-      {
-        "symbol": "DOGE-USD",
-        "price": 0.04,
-        "change": -0.0,
-        "change_percent": -4.96,
-        "name": "Dogecoin USD"
-      },
-      {
-        "symbol": "SOL-USD",
-        "price": 56.57,
-        "change": -1.01,
-        "change_percent": -1.76,
-        "name": "Solana USD"
       },
       {
         "symbol": ".SPX",
@@ -526,6 +470,13 @@
         "name": "Berkshire Hathaway Inc."
       },
       {
+        "symbol": "ZEC-USD",
+        "price": 833.3,
+        "change": 6.42,
+        "change_percent": 0.78,
+        "name": "Zcash USD"
+      },
+      {
         "symbol": ".DJI",
         "price": 50760.79,
         "change": -396.08,
@@ -533,11 +484,53 @@
         "name": "DJIA"
       },
       {
-        "symbol": "XRP-USD",
-        "price": 0.74,
+        "symbol": "XLM-USD",
+        "price": 0.12,
         "change": 0.0,
-        "change_percent": 0.37,
-        "name": "XRP USD"
+        "change_percent": 0.64,
+        "name": "Stellar USD"
+      },
+      {
+        "symbol": "ALGO-USD",
+        "price": 0.13,
+        "change": -0.0,
+        "change_percent": -0.59,
+        "name": "Algorand USD"
+      },
+      {
+        "symbol": "HBAR-USD",
+        "price": 0.05,
+        "change": 0.0,
+        "change_percent": 0.49,
+        "name": "Hedera USD"
+      },
+      {
+        "symbol": "ETH-USD",
+        "price": 1334.22,
+        "change": 6.28,
+        "change_percent": 0.47,
+        "name": "Ethereum USD"
+      },
+      {
+        "symbol": "DOGE-USD",
+        "price": 0.04,
+        "change": 0.0,
+        "change_percent": 0.34,
+        "name": "Dogecoin USD"
+      },
+      {
+        "symbol": "BTC-USD",
+        "price": 43153.85,
+        "change": 134.18,
+        "change_percent": 0.31,
+        "name": "Bitcoin USD"
+      },
+      {
+        "symbol": "SOL-USD",
+        "price": 56.7,
+        "change": 0.16,
+        "change_percent": 0.28,
+        "name": "Solana USD"
       },
       {
         "symbol": ".RUT",
@@ -552,6 +545,13 @@
         "change": -0.01,
         "change_percent": -0.04,
         "name": "The Kraft Heinz Company"
+      },
+      {
+        "symbol": "XRP-USD",
+        "price": 0.74,
+        "change": -0.0,
+        "change_percent": -0.02,
+        "name": "XRP USD"
       }
     ],
     "meme_momentum": [
@@ -982,7 +982,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-06T00:01:03.687656",
+    "timestamp": "2026-12-06T00:09:25.373227",
     "items": [
       {
         "symbol": "SPX",
@@ -1076,80 +1076,44 @@
       },
       {
         "symbol": "TAO",
-        "price": 144.21,
-        "change": 0.72,
+        "price": 144.6,
+        "change": 2.18,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 43056,
-        "change": -5.09,
+        "price": 43157,
+        "change": -3.27,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1328.72,
-        "change": -5.91,
+        "price": 1333.41,
+        "change": -5.13,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 56.58,
-        "change": -1.67,
+        "price": 56.66,
+        "change": 0.18,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.27,
-        "change": -3.74,
+        "price": 7.28,
+        "change": -2.28,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.35,
-        "change": -1.44,
+        "price": 5.37,
+        "change": -0.15,
         "type": "crypto"
-      },
-      {
-        "symbol": "ALGO-USD",
-        "price": 0.13,
-        "change": 23.01,
-        "type": "mover"
-      },
-      {
-        "symbol": "HBAR-USD",
-        "price": 0.05,
-        "change": 21.3,
-        "type": "mover"
-      },
-      {
-        "symbol": "XLM-USD",
-        "price": 0.12,
-        "change": 13.34,
-        "type": "mover"
       },
       {
         "symbol": "AMC",
         "price": 3.29,
         "change": 10.4,
-        "type": "mover"
-      },
-      {
-        "symbol": "ETH-USD",
-        "price": 1328.16,
-        "change": -6.01,
-        "type": "mover"
-      },
-      {
-        "symbol": "BTC-USD",
-        "price": 43040.78,
-        "change": -5.24,
-        "type": "mover"
-      },
-      {
-        "symbol": "DOGE-USD",
-        "price": 0.04,
-        "change": -4.9,
         "type": "mover"
       },
       {
@@ -1165,18 +1129,54 @@
         "type": "mover"
       },
       {
-        "symbol": "SOL-USD",
-        "price": 56.54,
-        "change": -1.81,
+        "symbol": "ALGO-USD",
+        "price": 0.13,
+        "change": -1.04,
+        "type": "mover"
+      },
+      {
+        "symbol": "XLM-USD",
+        "price": 0.12,
+        "change": 1.04,
+        "type": "mover"
+      },
+      {
+        "symbol": "BRK-A",
+        "price": 873200.0,
+        "change": 0.89,
+        "type": "mover"
+      },
+      {
+        "symbol": "BB",
+        "price": 10.72,
+        "change": 0.85,
+        "type": "mover"
+      },
+      {
+        "symbol": "ETH-USD",
+        "price": 1335.37,
+        "change": 0.56,
+        "type": "mover"
+      },
+      {
+        "symbol": "DOGE-USD",
+        "price": 0.04,
+        "change": 0.52,
+        "type": "mover"
+      },
+      {
+        "symbol": "BTC-USD",
+        "price": 43207.66,
+        "change": 0.44,
         "type": "mover"
       }
     ]
   },
   "business": [
     {
-      "title": "Lawyers Suing Nvidia Seize \u2018Gold Mine\u2019 in Huang Senate Testimony",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
-      "source": "Bloomberg.com",
+      "title": "Jensen Huang does not recall",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83dTloLXN3b0JMeDhaY2pxZGlHeWg5UG5JbE1BMk4weVR3dGRpSU8wVXpnX1Exb0loVV9xNVJqNUd1Zm1fS2JDZGNxYjZ0LXU2SGdrYkVMWWg4MW1kMW9aQTNTTFMxcVdzUF85RzIzeTk?oc=5",
+      "source": "TechCrunch",
       "category": "business",
       "published": "Sat, 05 Dec 2026 ",
       "description": "",
@@ -1204,16 +1204,6 @@
       "author": ""
     },
     {
-      "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkFvTC1QZjlBQWtucnJGbVR5T1VWdDVUdnB5OHpFMlFmUWVKT1R5b2x3cHA5WVV6Uk9PbVZwUHVyajBBYzUySUdsUjZBWk5XcVdMRUxvZnF0LUl6ZGxGZFlFLWQ2Q3M5ZEJlMHdCV0wzRXF2YV9HYmRsNWhLT2VqTzBhQVVVUGJCS3JQNzRTdTNpcGN3TXBSOEJsWFVNSDkxY2lFRnVjMjdHYklVOVhEdkRCRVNzUENHdTM2VjZvN1hmM0ZFQWpmcmFUNUZuS3dPMnFxeFJ0b1U?oc=5",
-      "source": "Yahoo Finance",
-      "category": "business",
-      "published": "Sat, 05 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSmFBZ0tHVmYzM0o0bjFudkRSNDF1RHRzWTZVdDZNaXpCdDZGbmJxZmk2c05uOXdHZnhvV2Yyc193UFZ6aV9LTS1ta2d5OTZSZHF6bnBzWU94Y1dOU1ltbnplT1pWVHRhb01SeFdSeWMwd1NONE92Wnc1Wk1WNUFoRHc0Rm9UU2NUbkZEQ3pGdjNPT3NySGkyM0FPUHl2TXktY1FHMjM3d29zWUs4U09uekJIXy10YkU2TGJJT0NBWllPbENMemtBZnV1TzBQLTJDdEFDZWN2WEQxbEp2TkdxUG1sSkJrLUZsVDVOcVhTaF9vclp1U0E?oc=5",
       "source": "The Motley Fool",
@@ -1227,6 +1217,16 @@
       "title": "23-hour-per-day stock trading starts tomorrow",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeldmamxpcUhySWFRS1NEaWh5WWRlQ2p3QjFEZmE3NjU4OWF5eTBQamxPS2IyUGI5MTNGMzlVMmV6cGl5cjcxMWxUd0Y3bEFHaXB5RFRHaGFEc1hTbEltVmh6UWJaZ1hoMmtFLTNBOGtKZTFPQ3EyTlgweXBhRHF3ZUk1REdUOXdF?oc=5",
       "source": "Morning Brew",
+      "category": "business",
+      "published": "Sat, 05 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkFvTC1QZjlBQWtucnJGbVR5T1VWdDVUdnB5OHpFMlFmUWVKT1R5b2x3cHA5WVV6Uk9PbVZwUHVyajBBYzUySUdsUjZBWk5XcVdMRUxvZnF0LUl6ZGxGZFlFLWQ2Q3M5ZEJlMHdCV0wzRXF2YV9HYmRsNWhLT2VqTzBhQVVVUGJCS3JQNzRTdTNpcGN3TXBSOEJsWFVNSDkxY2lFRnVjMjdHYklVOVhEdkRCRVNzUENHdTM2VjZvN1hmM0ZFQWpmcmFUNUZuS3dPMnFxeFJ0b1U?oc=5",
+      "source": "Yahoo Finance",
       "category": "business",
       "published": "Sat, 05 Dec 2026 ",
       "description": "",
@@ -1286,9 +1286,9 @@
       "author": ""
     },
     {
-      "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZUlpKMUhxVkFtcURTd1lteDl3OXA0Wm1GaUV4emlCZFFDRW5GaEcxakh6Vlk2MDBZdlJ1SWdnajRDM1BlYnRqOTJxcVc4SVkyczFNQ0VOMHRWQlZsQzVxeGozb1cxZU5UbnR2anRoZXdDYnM?oc=5",
-      "source": "Polygon.com",
+      "title": "You Have A Secret Private Jet And Speedboat In \u2018GTA 6\u2019",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFFmbXc2TmdSWEVYRUdzZFg0X0xLUEk1VU5zSEhFV00zcWhYN29Ec0NUcl9iSGZaSW1DbGtkZGY2U215ZWRKT0VsdkJnOE9LcWgyYjNIY1RQQURoWUpwXzBmTWlGcG5QNG9DQjVXSTV5bDV6a19ZMlRDMkVtUnpXRTk3V1labWJVbzFoS1JOVXhyTXRkVDlON2I1THBtdzhRVW5WVDdn?oc=5",
+      "source": "Forbes",
       "category": "business",
       "published": "Sat, 05 Dec 2026 ",
       "description": "",
@@ -1316,6 +1316,16 @@
       "author": ""
     },
     {
+      "title": "NYT Strands Hints for December 5, 2026",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyNno5MFFBY1RRYndzS0VCM3c5QkE5b3J0cEZRV2FvdWtsWUJrVUtNOERNUlU1d2VPeDJ3MzBzSFlER2lnQkZHel9kRWZPV1JuWHA2eDFhNUNkSEc5OThFSk1xM3RpcjlWMnp5dEJxMmkwbXdhMEZfLUFCbl8?oc=5",
+      "source": "The New York Times",
+      "category": "business",
+      "published": "Fri, 04 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
       "title": "\u2018This is just crazy\u2019: A plan to light up the night with space mirrors is facing fierce pushback",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVRwVUtmUmZiS01HZm5ZdnI5UjdVcWROLURBZy1nOVZyQXlQaTVidlhiSnI0WHJOU3F6R0IzU29jdHRSLUQ4d3JIXzA0WUdnMVpkc3FpWlNrZTQyMElmMzV6VmlYakJoWHRtb1N2bGd6R2hfQjVsMENISFA3NWRoaERQVFVjaWRhbTdxM1FUMA?oc=5",
       "source": "Yahoo",
@@ -1324,26 +1334,16 @@
       "description": "",
       "score": 0,
       "author": ""
-    },
-    {
-      "title": "Grand Theft Auto VI Has Made the PlayStation 5 \u2018Sold Out Everywhere\u2019",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5aVgxbFNuN0FYTDAxcDlQdS0xYng0aGNBU0lXc3g0TGUzdElxTE51UjgtSlhQcWNJbE1LeXA0TjQ0QjJGaG96SGhuVGozcHc2dDJtQmpMS2p3RXZVMnMtbzgwU2p2MFJScUZ4LUNqSEZiNGxXeHNheG13?oc=5",
-      "source": "The New York Times",
-      "category": "business",
-      "published": "Sat, 05 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
     }
   ],
   "defense": [
     {
-      "title": "Iran\u2019s national identity in the face of the US-Israeli War",
-      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+      "title": "Iran war live: IRGC says 5 ships on fire; Hezbollah protests in Beirut",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "Sat, 05 Dec 2026 ",
-      "description": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
-      "relevance_score": 12
+      "published": "Sun, 06 Dec 2026 ",
+      "description": "Hezbollah says its supporters will continue protests against decision to send a weapons case to security court.",
+      "relevance_score": 10
     },
     {
       "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
@@ -1383,6 +1383,14 @@
       "source": "Defense News",
       "published": "Fri, 04 Dec 2026 ",
       "description": "The Chinese military will debut new systems at its biennial exhibition, from tanks to drones and helicopters.",
+      "relevance_score": 6
+    },
+    {
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "Sat, 05 Dec 2026 ",
+      "description": "IRGC&#039;s naval forces say the vessels were transporting crude oil illicitly and using \u2018unauthorised routes&#039;.",
       "relevance_score": 6
     },
     {
@@ -1426,11 +1434,11 @@
       "relevance_score": 4
     },
     {
-      "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
-      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "title": "Full stop saves Palestine Action protester from \u2018terrorism\u2019 arrest",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "Sat, 05 Dec 2026 ",
-      "description": "Iran&#039;s naval forces say the vessels were transporting crude oil illicitly and using \u2018unauthorised routes&#039;.",
+      "description": "A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.",
       "relevance_score": 4
     },
     {
@@ -1448,14 +1456,6 @@
       "published": "Sat, 05 Dec 2026 ",
       "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "relevance_score": 4
-    },
-    {
-      "title": "US Army to prioritize plug-and-play features in spending on new weapons",
-      "url": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
-      "source": "Defense News",
-      "published": "Fri, 04 Dec 2026 ",
-      "description": "The U.S. Army acquisition trend follows lessons from the war in Ukraine, where sensors, electronic warfare, precision fires and low-cost drones are putting all forces at risk all the time.",
-      "relevance_score": 3
     }
   ],
   "github": [
@@ -1562,7 +1562,7 @@
     "changePercent": -2.59,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Sat 5 Dec: 26,895.39, down -2.59% -- BEARISH. price below SMA20, RSI 43.6 neutral-bearish, strong -2.59% selloff. Counter: MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-05T19:01:14.525273"
+    "timestamp": "2026-12-05T19:09:36.757373"
   },
   "sticky": {
     "cnbc": [
@@ -1683,18 +1683,18 @@
         "description": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over&nbsp;&nbsp;TradingView"
       },
       {
-        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-05-14T07:00:00",
-        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
-      },
-      {
         "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQ1JoX0VmOWhhZ3l5YVRuNWtZZFd0bzc3SGhlc1d6RjlNN1EySnJKTC1Wc1BYbS1CRkIwUmh0Zzhrc1pfUlBQT0R1ZDY0RXJDQjAweWdmMHhUdXBXeEktbGNUdnNDZ19BZENLVlJQQQ?oc=5",
         "source": "r/wallstreetbets",
         "published": "2026-11-07T08:00:00",
         "description": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers&nbsp;&nbsp;Gayety"
+      },
+      {
+        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-05-14T07:00:00",
+        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
       }
     ]
   },

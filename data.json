@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-06T02:01:15.696328",
+  "timestamp": "2026-12-06T02:14:57.582417",
   "summary": "Key topics today:\n- - Joint statement from Anthropic and OpenAI on recent advances in cryptography (r/HackerNews, 301 pts)\n- - Claude Coke: Would Al agents buy cocaine from the dark web? (r/HackerNews, 201 pts)\n- - MAI Transcribe 2.5: The new frontier of speech recognition (r/HackerNews, 101 pts)\n- - The bitter lesson for agent memory (r/HackerNews, 101 pts)\n- - I gave Claude a $100 drone and some instructions (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "watch",
       "asset": "BTC",
-      "price": 43636,
-      "change": -2.93,
+      "price": 43508,
+      "change": -2.89,
       "category": "crypto",
-      "text": "BTC -2.9% @ $43,636.00"
+      "text": "BTC -2.9% @ $43,508.00"
     },
     {
       "type": "watch",
@@ -27,20 +27,20 @@
       "text": "MSTR -23.3% drop @ $64.40"
     },
     {
+      "type": "buy",
+      "asset": "QNT",
+      "price": 51.52,
+      "change": 17.12,
+      "category": "stock",
+      "text": "QNT +17.1% momentum @ $51.52"
+    },
+    {
       "type": "sell",
       "asset": "COIN",
       "price": 91.32,
       "change": -15.52,
       "category": "stock",
       "text": "COIN -15.5% drop @ $91.32"
-    },
-    {
-      "type": "buy",
-      "asset": "AMC",
-      "price": 3.29,
-      "change": 10.4,
-      "category": "stock",
-      "text": "AMC +10.4% momentum @ $3.29"
     },
     {
       "type": "watch",
@@ -136,84 +136,84 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-06T07:01:05.359227",
+    "timestamp": "2026-12-06T07:14:47.986146",
     "prices": [
       {
         "name": "Bittensor",
         "symbol": "TAO",
-        "price": 147.04,
-        "change_24h": 0.21,
-        "market_cap": 1725262342
+        "price": 147.73,
+        "change_24h": 0.4,
+        "market_cap": 1733298476
       },
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "price": 43636,
-        "change_24h": -2.93,
-        "market_cap": 877953820275
+        "price": 43508,
+        "change_24h": -2.89,
+        "market_cap": 875382089109
       },
       {
         "name": "Tether",
         "symbol": "USDT",
-        "price": 0.999228,
-        "change_24h": 0.04,
-        "market_cap": 172544661753
+        "price": 0.999198,
+        "change_24h": 0.05,
+        "market_cap": 172539426701
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "price": 1390.41,
-        "change_24h": -1.22,
-        "market_cap": 170018497986
+        "price": 1386.21,
+        "change_24h": -1.14,
+        "market_cap": 169504838353
       },
       {
         "name": "USDC",
         "symbol": "USDC",
-        "price": 0.99956,
+        "price": 0.999574,
         "change_24h": 0.01,
-        "market_cap": 68766978206
+        "market_cap": 68767025126
       },
       {
         "name": "BNB",
         "symbol": "BNB",
-        "price": 435.53,
-        "change_24h": -1.16,
-        "market_cap": 57275648478
+        "price": 434.71,
+        "change_24h": -1.29,
+        "market_cap": 57168380454
       },
       {
         "name": "XRP",
         "symbol": "XRP",
-        "price": 0.741915,
-        "change_24h": -0.02,
-        "market_cap": 47123929094
+        "price": 0.739238,
+        "change_24h": -0.79,
+        "market_cap": 46953862999
       },
       {
         "name": "Solana",
         "symbol": "SOL",
-        "price": 58.54,
-        "change_24h": 1.49,
-        "market_cap": 34716817547
+        "price": 58.41,
+        "change_24h": 1.27,
+        "market_cap": 34638451110
       },
       {
         "name": "Figure Heloc",
         "symbol": "FIGR_HELOC",
         "price": 1.065,
         "change_24h": 2.18,
-        "market_cap": 29525117906
+        "market_cap": 29526067270
       },
       {
         "name": "TRON",
         "symbol": "TRX",
-        "price": 0.257906,
-        "change_24h": -0.75,
-        "market_cap": 24519961077
+        "price": 0.258229,
+        "change_24h": -0.63,
+        "market_cap": 24550656169
       },
       {
         "name": "Hyperliquid",
         "symbol": "HYPE",
-        "price": 58.91,
-        "change_24h": -0.8,
-        "market_cap": 13996302103
+        "price": 58.9,
+        "change_24h": -1.78,
+        "market_cap": 13992597301
       }
     ],
     "news": [
@@ -438,42 +438,35 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-06T07:00:41.027018",
+    "timestamp": "2026-12-06T07:14:24.317158",
     "trending": [
       {
-        "symbol": "HBAR-USD",
-        "price": 0.05,
-        "change": -0.0,
-        "change_percent": -8.86,
-        "name": "Hedera USD"
+        "symbol": "QNT",
+        "price": 51.52,
+        "change": 7.53,
+        "change_percent": 17.12,
+        "name": "Quantinuum Inc."
       },
       {
         "symbol": "ALGO-USD",
         "price": 0.12,
         "change": -0.01,
-        "change_percent": -7.56,
+        "change_percent": -6.47,
         "name": "Algorand USD"
       },
       {
-        "symbol": "ETH-USD",
-        "price": 1389.74,
-        "change": 61.8,
-        "change_percent": 4.65,
-        "name": "Ethereum USD"
-      },
-      {
-        "symbol": "XLM-USD",
-        "price": 0.11,
-        "change": -0.0,
-        "change_percent": -3.59,
-        "name": "Stellar USD"
-      },
-      {
         "symbol": "SOL-USD",
-        "price": 58.42,
-        "change": 1.88,
-        "change_percent": 3.32,
+        "price": 58.6,
+        "change": 2.06,
+        "change_percent": 3.64,
         "name": "Solana USD"
+      },
+      {
+        "symbol": "BAC",
+        "price": 46.8,
+        "change": -1.7,
+        "change_percent": -3.51,
+        "name": "Bank of America Corporation"
       },
       {
         "symbol": "INTC",
@@ -483,6 +476,20 @@
         "name": "Intel Corporation"
       },
       {
+        "symbol": "XLM-USD",
+        "price": 0.11,
+        "change": -0.0,
+        "change_percent": -3.21,
+        "name": "Stellar USD"
+      },
+      {
+        "symbol": "^KS11",
+        "price": 5241.55,
+        "change": -107.31,
+        "change_percent": -2.01,
+        "name": "KOSPI Composite Index"
+      },
+      {
         "symbol": "ADBE",
         "price": 218.6,
         "change": -4.21,
@@ -490,11 +497,11 @@
         "name": "Adobe Inc."
       },
       {
-        "symbol": "O",
-        "price": 60.25,
-        "change": 0.91,
-        "change_percent": 1.53,
-        "name": "Realty Income Corporation"
+        "symbol": "BTC-USD",
+        "price": 43686.24,
+        "change": 667.9,
+        "change_percent": 1.55,
+        "name": "Bitcoin USD"
       },
       {
         "symbol": ".SPX",
@@ -502,13 +509,6 @@
         "change": -108.91,
         "change_percent": -1.47,
         "name": "S&P 500"
-      },
-      {
-        "symbol": "BTC-USD",
-        "price": 43593.66,
-        "change": 573.99,
-        "change_percent": 1.33,
-        "name": "Bitcoin USD"
       },
       {
         "symbol": "BRK-B",
@@ -525,18 +525,18 @@
         "name": "Berkshire Hathaway Inc."
       },
       {
-        "symbol": "TLT",
-        "price": 80.51,
-        "change": 0.71,
-        "change_percent": 0.89,
-        "name": "iShares 20+ Year Treasury Bond "
-      },
-      {
         "symbol": ".DJI",
         "price": 50760.79,
         "change": -396.08,
         "change_percent": -0.77,
         "name": "DJIA"
+      },
+      {
+        "symbol": "SCHD",
+        "price": 35.71,
+        "change": 0.11,
+        "change_percent": 0.31,
+        "name": "Schwab US Dividend Equity ETF"
       },
       {
         "symbol": ".RUT",
@@ -974,7 +974,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-06T07:01:01.664028",
+    "timestamp": "2026-12-06T07:14:44.242228",
     "items": [
       {
         "symbol": "SPX",
@@ -1068,39 +1068,45 @@
       },
       {
         "symbol": "TAO",
-        "price": 147.24,
-        "change": 0.61,
+        "price": 147.72,
+        "change": 0.46,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 43701,
-        "change": -2.69,
+        "price": 43508,
+        "change": -2.94,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1392.67,
-        "change": -0.89,
+        "price": 1386.21,
+        "change": -1.13,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 58.59,
-        "change": 1.81,
+        "price": 58.41,
+        "change": 1.23,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.37,
-        "change": -2.0,
+        "price": 7.34,
+        "change": -2.77,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.43,
-        "change": -0.57,
+        "price": 5.41,
+        "change": -1.13,
         "type": "crypto"
+      },
+      {
+        "symbol": "QNT",
+        "price": 51.52,
+        "change": 17.12,
+        "type": "mover"
       },
       {
         "symbol": "AMC",
@@ -1109,27 +1115,21 @@
         "type": "mover"
       },
       {
-        "symbol": "HBAR-USD",
-        "price": 0.05,
-        "change": -9.05,
-        "type": "mover"
-      },
-      {
         "symbol": "ALGO-USD",
         "price": 0.12,
-        "change": -7.24,
+        "change": -6.97,
         "type": "mover"
       },
       {
-        "symbol": "ETH-USD",
-        "price": 1388.21,
-        "change": 4.54,
+        "symbol": "SOL-USD",
+        "price": 58.57,
+        "change": 3.58,
         "type": "mover"
       },
       {
-        "symbol": "XLM-USD",
-        "price": 0.11,
-        "change": -3.69,
+        "symbol": "BAC",
+        "price": 46.8,
+        "change": -3.51,
         "type": "mover"
       },
       {
@@ -1145,21 +1145,21 @@
         "type": "mover"
       },
       {
-        "symbol": "SOL-USD",
-        "price": 58.35,
-        "change": 3.19,
+        "symbol": "XLM-USD",
+        "price": 0.11,
+        "change": -3.19,
+        "type": "mover"
+      },
+      {
+        "symbol": "^KS11",
+        "price": 5241.55,
+        "change": -2.01,
         "type": "mover"
       },
       {
         "symbol": "GME",
         "price": 25.2,
         "change": -1.91,
-        "type": "mover"
-      },
-      {
-        "symbol": "ADBE",
-        "price": 218.6,
-        "change": -1.89,
         "type": "mover"
       }
     ]
@@ -1196,9 +1196,9 @@
       "author": ""
     },
     {
-      "title": "What 23-Hour Trading on Wall Street Means for Investors in Asia",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2RnYWdCdzFBLVllWE91LXZBcnlWTFA2SEFwTTFycUFUcktUZ3J4N0VSYmZndXAxY1hDSFJPekNuN0NzNTBCVFdaTFlQeXBuN1RLdm1PblEwdldEVU9nVW9iUjZYUVhTaVhINEY5c3p4NWhtVHdOQUV5bGpfTkd3bGtTTWktUDFGQURrRTZCNU9mR1hucnpsR0kxUExGeUpwb3NYWUFCTmhuTW9FZ3EybXJXNjBObXhuT1U4?oc=5",
-      "source": "Bloomberg.com",
+      "title": "Wall Street prepares to pull an all-nighter on stock trading",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmwzQUhzWXlhRTZld2ZubEI1dDJOaVY1RWplemxrSG9ncDJBUFpFRFVfc0hvbnA5eEFBZk1xNG9obnV1OTVNTkFDUTk2NDRDZW1GUi1QaFJMdktKTkNhVWd0TDVqc0l2V2tNT19YY1BTelpzTGlpTmhJUGR1ejZYZ1hTQms?oc=5",
+      "source": "Financial Times",
       "category": "business",
       "published": "Sun, 06 Dec 2026 ",
       "description": "",
@@ -1209,16 +1209,6 @@
       "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TQmxkamdxTklSSHRCQjZ4TkR0S0xkSnluU0tMOERvblZ4aHpVVS03OXRua1lIWXJURzNMZmVsWWp4bFlfa25YUkd2NVQ1cXZ2dExfYTR1Q2t4RkwzNnJPVmxnN0o5QTY3TVFaSG94WlNCTUZy?oc=5",
       "source": "Barron's",
-      "category": "business",
-      "published": "Sat, 05 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSmFBZ0tHVmYzM0o0bjFudkRSNDF1RHRzWTZVdDZNaXpCdDZGbmJxZmk2c05uOXdHZnhvV2Yyc193UFZ6aV9LTS1ta2d5OTZSZHF6bnBzWU94Y1dOU1ltbnplT1pWVHRhb01SeFdSeWMwd1NONE92Wnc1Wk1WNUFoRHc0Rm9UU2NUbkZEQ3pGdjNPT3NySGkyM0FPUHl2TXktY1FHMjM3d29zWUs4U09uekJIXy10YkU2TGJJT0NBWllPbENMemtBZnV1TzBQLTJDdEFDZWN2WEQxbEp2TkdxUG1sSkJrLUZsVDVOcVhTaF9vclp1U0E?oc=5",
-      "source": "The Motley Fool",
       "category": "business",
       "published": "Sat, 05 Dec 2026 ",
       "description": "",
@@ -1239,6 +1229,16 @@
       "title": "The fight over the pending hemp ban is morphing into an alcohol industry battle",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMFhIQnNMbDN2NzRzaEFyWml1R2U0dGdpakZGelU5MV9oeWpQSmV0ZFF2ZE5xM2NGMVFwTmc2cmZFR1JONGU1LTNRRk96dGI4YlRUYmhUS1VaS2dfbVZ4cUp4R250QnBoUlIxWk13cGJHWkdLLS1CbzZhYVlBVC03S0FfRExpYkxZZnpLVk9sOHFLY00?oc=5",
       "source": "Politico",
+      "category": "business",
+      "published": "Sat, 05 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+      "source": "Reuters",
       "category": "business",
       "published": "Sat, 05 Dec 2026 ",
       "description": "",
@@ -1394,6 +1394,14 @@
       "relevance_score": 4
     },
     {
+      "title": "Children in war zones cannot wait for another anniversary",
+      "url": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "Sun, 06 Dec 2026 ",
+      "description": "Urgent steps need to be taken by governments and the UN to protect children in conflict zones.",
+      "relevance_score": 4
+    },
+    {
       "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
       "source": "Al Jazeera",
@@ -1407,14 +1415,6 @@
       "source": "Al Jazeera",
       "published": "Sun, 06 Dec 2026 ",
       "description": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
-      "relevance_score": 4
-    },
-    {
-      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "Sun, 06 Dec 2026 ",
-      "description": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
       "relevance_score": 4
     },
     {
@@ -1554,7 +1554,7 @@
     "changePercent": -2.59,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Sun 6 Dec: 26,895.39, down -2.59% -- BEARISH. price below SMA20, RSI 43.6 neutral-bearish, strong -2.59% selloff. Counter: MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-06T02:01:13.323940"
+    "timestamp": "2026-12-06T02:14:55.352022"
   },
   "sticky": {
     "cnbc": [

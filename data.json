@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-06T15:16:15.068121",
-  "summary": "Key topics today:\n- - Making Open-Source Models Reliable Research Assistants for Mathematicians (r/HackerNews, 101 pts)\n- - LLM UI Smells and How to Avoid Them (r/HackerNews, 101 pts)\n- - Local models are good enough now (r/HackerNews, 101 pts)\n- - MAI Transcribe 2.5: The new frontier of speech recognition (r/HackerNews, 101 pts)\n- - OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY (r/HackerNews, 101 pts)",
+  "timestamp": "2026-12-06T15:19:05.553034",
+  "summary": "Key topics today:\n- - Making Open-Source Models Reliable Research Assistants for Mathematicians (r/HackerNews, 101 pts)\n- - LLM UI Smells and How to Avoid Them (r/HackerNews, 101 pts)\n- - Local models are good enough now (r/HackerNews, 101 pts)\n- - MAI Transcribe 2.5: The new frontier of speech recognition (r/HackerNews, 101 pts)\n- - Show HN: Opsh \u2013 A terminal AI assistant for Linux servers over SSH (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "buy",
@@ -43,12 +43,12 @@
       "text": "COIN -15.5% drop @ $91.32"
     },
     {
-      "type": "buy",
-      "asset": "AMC",
-      "price": 3.29,
-      "change": 10.4,
+      "type": "sell",
+      "asset": "IREN",
+      "price": 14.48,
+      "change": -10.95,
       "category": "stock",
-      "text": "AMC +10.4% momentum @ $3.29"
+      "text": "IREN -10.9% drop @ $14.48"
     },
     {
       "type": "watch",
@@ -93,19 +93,19 @@
       "created": ""
     },
     {
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-      "subreddit": "HackerNews",
-      "score": 101,
-      "comments": 0,
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "created": ""
-    },
-    {
       "title": "Show HN: Opsh \u2013 A terminal AI assistant for Linux servers over SSH",
       "subreddit": "HackerNews",
       "score": 101,
       "comments": 0,
       "url": "https://opsh.dev/",
+      "created": ""
+    },
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "subreddit": "HackerNews",
+      "score": 101,
+      "comments": 0,
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
       "created": ""
     },
     {
@@ -144,7 +144,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-06T20:16:04.680981",
+    "timestamp": "2026-12-06T20:18:56.686301",
     "prices": [
       {
         "name": "Bittensor",
@@ -446,8 +446,15 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-06T20:15:40.603558",
+    "timestamp": "2026-12-06T20:18:33.580176",
     "trending": [
+      {
+        "symbol": "IREN",
+        "price": 14.48,
+        "change": -1.78,
+        "change_percent": -10.95,
+        "name": "IREN LIMITED"
+      },
       {
         "symbol": "NVDA",
         "price": 138.81,
@@ -456,18 +463,18 @@
         "name": "NVIDIA Corporation"
       },
       {
+        "symbol": "SPCX",
+        "price": 132.01,
+        "change": -7.86,
+        "change_percent": -5.62,
+        "name": "Space Exploration Technologies "
+      },
+      {
         "symbol": "CIEN",
         "price": 278.01,
         "change": -13.33,
         "change_percent": -4.58,
         "name": "Ciena Corporation"
-      },
-      {
-        "symbol": "INTC",
-        "price": 58.51,
-        "change": -1.99,
-        "change_percent": -3.29,
-        "name": "Intel Corporation"
       },
       {
         "symbol": "^TWII",
@@ -491,13 +498,6 @@
         "name": "S&P 500"
       },
       {
-        "symbol": "LULU",
-        "price": 102.56,
-        "change": -1.35,
-        "change_percent": -1.3,
-        "name": "lululemon athletica inc."
-      },
-      {
         "symbol": "MU",
         "price": 727.08,
         "change": 7.57,
@@ -505,11 +505,11 @@
         "name": "Micron Technology, Inc."
       },
       {
-        "symbol": "BRK-B",
-        "price": 581.95,
-        "change": 5.99,
-        "change_percent": 1.04,
-        "name": "Berkshire Hathaway Inc. New"
+        "symbol": "ASML",
+        "price": 1323.35,
+        "change": 11.9,
+        "change_percent": 0.91,
+        "name": "ASML Holding N.V. - New York Re"
       },
       {
         "symbol": "BRK-A",
@@ -526,18 +526,11 @@
         "name": "DJIA"
       },
       {
-        "symbol": "NBIS",
-        "price": 101.65,
-        "change": -0.67,
-        "change_percent": -0.65,
-        "name": "Nebius Group N.V."
-      },
-      {
-        "symbol": "ISRG",
-        "price": 421.63,
-        "change": 1.14,
-        "change_percent": 0.27,
-        "name": "Intuitive Surgical, Inc."
+        "symbol": "AVAV",
+        "price": 104.06,
+        "change": 0.35,
+        "change_percent": 0.34,
+        "name": "AeroVironment, Inc."
       },
       {
         "symbol": ".RUT",
@@ -547,11 +540,18 @@
         "name": "RUSS 2K"
       },
       {
-        "symbol": "NQ=F",
-        "price": 26937.75,
+        "symbol": "PLUG",
+        "price": 1.22,
         "change": 0.0,
         "change_percent": 0.0,
-        "name": "Nasdaq 100 Dec 26"
+        "name": "Plug Power, Inc."
+      },
+      {
+        "symbol": "ES=F",
+        "price": 7305.0,
+        "change": 0.0,
+        "change_percent": 0.0,
+        "name": "E-Mini S&P 500 Dec 26"
       }
     ],
     "meme_momentum": [
@@ -982,7 +982,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-06T20:16:00.802940",
+    "timestamp": "2026-12-06T20:18:53.386610",
     "items": [
       {
         "symbol": "SPX",
@@ -1076,38 +1076,38 @@
       },
       {
         "symbol": "TAO",
-        "price": 158.12,
-        "change": 11.55,
+        "price": 157.95,
+        "change": 11.13,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 46774,
-        "change": 8.2,
+        "price": 46678,
+        "change": 7.65,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1452.06,
-        "change": 10.57,
+        "price": 1450.67,
+        "change": 10.02,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
         "price": 62.08,
-        "change": 10.14,
+        "change": 9.92,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
         "price": 7.58,
-        "change": 4.94,
+        "change": 4.64,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.72,
-        "change": 7.88,
+        "price": 5.71,
+        "change": 7.26,
         "type": "crypto"
       },
       {
@@ -1123,15 +1123,15 @@
         "type": "mover"
       },
       {
-        "symbol": "CIEN",
-        "price": 278.01,
-        "change": -4.58,
+        "symbol": "SPCX",
+        "price": 132.01,
+        "change": -5.62,
         "type": "mover"
       },
       {
-        "symbol": "INTC",
-        "price": 58.51,
-        "change": -3.29,
+        "symbol": "CIEN",
+        "price": 278.01,
+        "change": -4.58,
         "type": "mover"
       },
       {
@@ -1165,9 +1165,9 @@
         "type": "mover"
       },
       {
-        "symbol": "BRK-A",
-        "price": 873200.0,
-        "change": 0.89,
+        "symbol": "ASML",
+        "price": 1323.35,
+        "change": 0.91,
         "type": "mover"
       }
     ]
@@ -1204,9 +1204,9 @@
       "author": ""
     },
     {
-      "title": "Standard Chartered restores digital banking services in some countries after outage",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
-      "source": "Reuters",
+      "title": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa25NaFd2TDlFdGk4akpBbjRfRDFXeTIzZGwxT0lhQnA0VVFRb004OVA2TElocklVVUlWNy1vQlNTcXRlRERvZ29tckd3alhUdWMzajdURkhaLTFVeVYxeFBjTW01aWxQY09xbmYtbm5sT1Z2UUdDbVlhY3RlTTM2dmljTWl3M1NtUmZUaFg1ejJPOEtlVVRrS29pVm5yaktSMEVmalEycDEwaVYzdHk3WHpjVW1Tc3Q1ZW0zZS0zNA?oc=5",
+      "source": "The Washington Post",
       "category": "business",
       "published": "Sun, 06 Dec 2026 ",
       "description": "",
@@ -1214,9 +1214,9 @@
       "author": ""
     },
     {
-      "title": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa25NaFd2TDlFdGk4akpBbjRfRDFXeTIzZGwxT0lhQnA0VVFRb004OVA2TElocklVVUlWNy1vQlNTcXRlRERvZ29tckd3alhUdWMzajdURkhaLTFVeVYxeFBjTW01aWxQY09xbmYtbm5sT1Z2UUdDbVlhY3RlTTM2dmljTWl3M1NtUmZUaFg1ejJPOEtlVVRrS29pVm5yaktSMEVmalEycDEwaVYzdHk3WHpjVW1Tc3Q1ZW0zZS0zNA?oc=5",
-      "source": "The Washington Post",
+      "title": "Standard Chartered restores digital banking services in some countries after outage",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
+      "source": "Reuters",
       "category": "business",
       "published": "Sun, 06 Dec 2026 ",
       "description": "",
@@ -1394,7 +1394,7 @@
       "relevance_score": 4
     },
     {
-      "title": "Eisenkot says he has formed a new emergency government in Israel",
+      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
       "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "Sun, 06 Dec 2026 ",
@@ -1554,7 +1554,7 @@
     "changePercent": -2.59,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Sun 6 Dec: 26,895.39, down -2.59% -- BEARISH. price below SMA20, RSI 43.6 neutral-bearish, strong -2.59% selloff. Counter: MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-06T15:16:12.691533"
+    "timestamp": "2026-12-06T15:19:03.322136"
   },
   "sticky": {
     "cnbc": [

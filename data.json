@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T04:01:14.376926",
+  "timestamp": "2026-12-06T04:09:08.490107",
   "summary": "Key topics today:\n- - Joint statement from Anthropic and OpenAI on recent advances in cryptography (r/HackerNews, 301 pts)\n- - Claude Coke: Would Al agents buy cocaine from the dark web? (r/HackerNews, 201 pts)\n- - MAI Transcribe 2.5: The new frontier of speech recognition (r/HackerNews, 101 pts)\n- - The bitter lesson for agent memory (r/HackerNews, 101 pts)\n- - I gave Claude a $100 drone and some instructions (r/HackerNews, 101 pts)",
   "signals": [
     {
@@ -27,20 +27,20 @@
       "text": "MSTR -23.3% drop @ $64.40"
     },
     {
-      "type": "buy",
-      "asset": "QNT",
-      "price": 51.52,
-      "change": 17.12,
-      "category": "stock",
-      "text": "QNT +17.1% momentum @ $51.52"
-    },
-    {
       "type": "sell",
       "asset": "COIN",
       "price": 91.32,
       "change": -15.52,
       "category": "stock",
       "text": "COIN -15.5% drop @ $91.32"
+    },
+    {
+      "type": "buy",
+      "asset": "AMC",
+      "price": 3.29,
+      "change": 10.4,
+      "category": "stock",
+      "text": "AMC +10.4% momentum @ $3.29"
     },
     {
       "type": "watch",
@@ -136,7 +136,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-06T09:01:04.368367",
+    "timestamp": "2026-12-06T09:08:41.473050",
     "prices": [
       {
         "name": "Bittensor",
@@ -438,42 +438,14 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-06T09:00:40.234578",
+    "timestamp": "2026-12-06T09:08:17.749486",
     "trending": [
-      {
-        "symbol": "QNT",
-        "price": 51.52,
-        "change": 7.53,
-        "change_percent": 17.12,
-        "name": "Quantinuum Inc."
-      },
-      {
-        "symbol": "ARM",
-        "price": 161.39,
-        "change": -12.43,
-        "change_percent": -7.15,
-        "name": "Arm Holdings plc"
-      },
       {
         "symbol": "ALGO-USD",
         "price": 0.12,
         "change": -0.01,
-        "change_percent": -6.85,
+        "change_percent": -6.55,
         "name": "Algorand USD"
-      },
-      {
-        "symbol": "ETH-USD",
-        "price": 1395.6,
-        "change": 67.71,
-        "change_percent": 5.1,
-        "name": "Ethereum USD"
-      },
-      {
-        "symbol": "SOL-USD",
-        "price": 58.88,
-        "change": 2.34,
-        "change_percent": 4.13,
-        "name": "Solana USD"
       },
       {
         "symbol": "INTC",
@@ -483,18 +455,18 @@
         "name": "Intel Corporation"
       },
       {
+        "symbol": "test",
+        "price": 39.98,
+        "change": -1.17,
+        "change_percent": -2.84,
+        "name": "YieldMax TSLA Performance & Dis"
+      },
+      {
         "symbol": "^TWII",
         "price": 40963.46,
         "change": -1079.63,
         "change_percent": -2.57,
         "name": "TSEC CAPITALIZATION WEIGHTED ST"
-      },
-      {
-        "symbol": "BTC-USD",
-        "price": 43907.06,
-        "change": 888.72,
-        "change_percent": 2.07,
-        "name": "Bitcoin USD"
       },
       {
         "symbol": "^KS11",
@@ -504,11 +476,11 @@
         "name": "KOSPI Composite Index"
       },
       {
-        "symbol": "QQQM",
-        "price": 269.52,
-        "change": -4.83,
-        "change_percent": -1.76,
-        "name": "Invesco NASDAQ 100 ETF"
+        "symbol": "BTC-USD",
+        "price": 43798.19,
+        "change": 779.86,
+        "change_percent": 1.81,
+        "name": "Bitcoin USD"
       },
       {
         "symbol": ".SPX",
@@ -516,13 +488,6 @@
         "change": -108.91,
         "change_percent": -1.47,
         "name": "S&P 500"
-      },
-      {
-        "symbol": "AAPL",
-        "price": 345.87,
-        "change": -5.08,
-        "change_percent": -1.45,
-        "name": "Apple Inc."
       },
       {
         "symbol": "BRK-A",
@@ -544,6 +509,13 @@
         "change": -5.79,
         "change_percent": -0.21,
         "name": "RUSS 2K"
+      },
+      {
+        "symbol": "NQ=F",
+        "price": 26937.75,
+        "change": 0.0,
+        "change_percent": 0.0,
+        "name": "Nasdaq 100 Dec 26"
       }
     ],
     "meme_momentum": [
@@ -974,7 +946,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-06T09:01:00.286932",
+    "timestamp": "2026-12-06T09:08:37.755127",
     "items": [
       {
         "symbol": "SPX",
@@ -1068,45 +1040,39 @@
       },
       {
         "symbol": "TAO",
-        "price": 148.59,
-        "change": 0.36,
+        "price": 148.54,
+        "change": 1.0,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 43955,
-        "change": -2.6,
+        "price": 43808,
+        "change": -2.71,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1397.14,
-        "change": -0.76,
+        "price": 1393.87,
+        "change": -0.94,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 58.94,
-        "change": 2.39,
+        "price": 58.96,
+        "change": 2.98,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.35,
-        "change": -3.15,
+        "price": 7.36,
+        "change": -2.69,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
         "price": 5.44,
-        "change": -1.27,
+        "change": -1.05,
         "type": "crypto"
-      },
-      {
-        "symbol": "QNT",
-        "price": 51.52,
-        "change": 17.12,
-        "type": "mover"
       },
       {
         "symbol": "AMC",
@@ -1115,21 +1081,15 @@
         "type": "mover"
       },
       {
+        "symbol": "NVDA",
+        "price": 138.81,
+        "change": -8.51,
+        "type": "mover"
+      },
+      {
         "symbol": "ALGO-USD",
         "price": 0.12,
-        "change": -7.28,
-        "type": "mover"
-      },
-      {
-        "symbol": "ETH-USD",
-        "price": 1393.28,
-        "change": 4.92,
-        "type": "mover"
-      },
-      {
-        "symbol": "SOL-USD",
-        "price": 58.8,
-        "change": 3.99,
+        "change": -6.38,
         "type": "mover"
       },
       {
@@ -1139,9 +1099,21 @@
         "type": "mover"
       },
       {
+        "symbol": "TSLA",
+        "price": 410.65,
+        "change": -3.28,
+        "type": "mover"
+      },
+      {
         "symbol": "PLTR",
         "price": 177.92,
         "change": -3.22,
+        "type": "mover"
+      },
+      {
+        "symbol": "test",
+        "price": 39.98,
+        "change": -2.84,
         "type": "mover"
       },
       {
@@ -1226,19 +1198,19 @@
       "author": ""
     },
     {
-      "title": "Tesla, SpaceX Race to Seal Record Mega-Merger",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdU1hYW9BWmM2Q0sxeWlrWE9qOFg2QktYdjljRkFkT1JLX1haZmZGM2JXbHdNZUNTUktlcHBsRGl5ZGZ3TjJ1dDc3QlVqSzlNY1hIYjFLMEZFLWZDRE5NTnFRbWxfNDdMNV9KVnFjRERaUGttWjFyOTZheS0wVmh3cGdiTGVkQm85YUcyMWFn?oc=5",
-      "source": "Newser",
+      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Za3loNjVmblBBNnVrNlNIRWhpd2ROOTJILUZ5U1ZiV2xVRE5oNjNHT3hjZUdBUjhFLXV4c0hQNTlPR01mN2MydFF4UFlNaUNYUlBBSU5ma3hlUGE2VGc1bnVQbExRejF3NHlMdXpHR21VanQ2cXg3bjhQZDFobHM?oc=5",
+      "source": "The New York Times",
       "category": "business",
-      "published": "Fri, 04 Dec 2026 ",
+      "published": "Sat, 05 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
     },
     {
-      "title": "The fight over the pending hemp ban is morphing into an alcohol industry battle",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMFhIQnNMbDN2NzRzaEFyWml1R2U0dGdpakZGelU5MV9oeWpQSmV0ZFF2ZE5xM2NGMVFwTmc2cmZFR1JONGU1LTNRRk96dGI4YlRUYmhUS1VaS2dfbVZ4cUp4R250QnBoUlIxWk13cGJHWkdLLS1CbzZhYVlBVC03S0FfRExpYkxZZnpLVk9sOHFLY00?oc=5",
-      "source": "Politico",
+      "title": "Goldman Sachs breaks from Micron\u2019s CEO with a blunt 2028 verdict",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS2h3cDNWcXFIWm5mb1RuZEt5ZGdPdzAwWm9wNzg4bE04THhTT2pabWhybjBFaEg1M3I3SW53c1JmYkNVRWl0eHlDZmV1UFRKaUVsSEl5RnJiWkdUTm0xM3BQOU1aaUhpWVhnYlJ1NXUwR3d1STRiQi0wNmpqd3p1WUF5ai1XUFR6ZGVXV1RvM0stRlhmaWczaTUzTWI?oc=5",
+      "source": "Yahoo Finance",
       "category": "business",
       "published": "Sat, 05 Dec 2026 ",
       "description": "",
@@ -1454,34 +1426,34 @@
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude ",
-      "stars": 317275,
+      "stars": 317295,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "updated": "2026-12-06T07:59:50Z"
+      "updated": "2026-12-06T09:08:43Z"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 268622,
+      "stars": 268636,
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated": "2026-12-06T07:55:26Z"
+      "updated": "2026-12-06T09:06:21Z"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our ",
-      "stars": 217344,
+      "stars": 217363,
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated": "2026-12-06T08:00:05Z"
+      "updated": "2026-12-06T09:08:18Z"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 205579,
+      "stars": 205594,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated": "2026-12-06T08:00:10Z"
+      "updated": "2026-12-06T09:01:24Z"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
@@ -1489,63 +1461,63 @@
       "stars": 188301,
       "language": "Python",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "updated": "2026-12-06T07:16:42Z"
+      "updated": "2026-12-06T08:58:19Z"
     },
     {
       "name": "huggingface/transformers",
       "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal",
-      "stars": 169672,
+      "stars": 169673,
       "language": "Python",
       "url": "https://github.com/huggingface/transformers",
-      "updated": "2026-12-06T07:58:48Z"
+      "updated": "2026-12-06T08:40:58Z"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, ",
-      "stars": 162494,
+      "stars": 162498,
       "language": "Python",
       "url": "https://github.com/langgenius/dify",
-      "updated": "2026-12-06T07:28:00Z"
+      "updated": "2026-12-06T08:43:39Z"
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude C",
-      "stars": 157513,
+      "stars": 157532,
       "language": "Python",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "updated": "2026-12-06T08:00:18Z"
+      "updated": "2026-12-06T09:08:19Z"
     },
     {
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it",
-      "stars": 122668,
+      "stars": 122688,
       "language": "Rust",
       "url": "https://github.com/pbakaus/impeccable",
-      "updated": "2026-12-06T07:58:20Z"
+      "updated": "2026-12-06T09:06:43Z"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CL",
-      "stars": 117477,
+      "stars": 117483,
       "language": "Python",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "updated": "2026-12-06T07:52:29Z"
-    },
-    {
-      "name": "heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app.",
-      "stars": 96369,
-      "language": "TypeScript",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "updated": "2026-12-06T08:00:53Z"
+      "updated": "2026-12-06T09:06:44Z"
     },
     {
       "name": "career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an AT",
-      "stars": 86655,
+      "stars": 86660,
       "language": "JavaScript",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "updated": "2026-12-06T07:56:18Z"
+      "updated": "2026-12-06T08:56:41Z"
+    },
+    {
+      "name": "hugohe3/ppt-master",
+      "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts",
+      "stars": 82663,
+      "language": "Python",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "updated": "2026-12-06T09:08:50Z"
     }
   ],
   "nasdaq_data": {
@@ -1554,7 +1526,7 @@
     "changePercent": -2.59,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Sun 6 Dec: 26,895.39, down -2.59% -- BEARISH. price below SMA20, RSI 43.6 neutral-bearish, strong -2.59% selloff. Counter: MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-06T04:01:12.055272"
+    "timestamp": "2026-12-06T04:09:06.415197"
   },
   "sticky": {
     "cnbc": [
@@ -1668,18 +1640,18 @@
         "description": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge&nbsp;&nbsp;Business Insider"
       },
       {
-        "title": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTdHeGhJRHhyS3AxYUw3X2EtQWFfdUw3Sm9zMkJvZXkwMnU5Rl94SDd6TGFxSE0wNWVzMmVkelBZR21FMWsySmlPX2xDNWI5VUUtMGQxVW1QZS15S2J0MC1FcWsxb0xlN2tlbDZSYTlON1l6MHhJZjhOSnV1dnJCcHJ2dFVXRkVBdXNGekNEMWJQZkJ5VVVnTGFVWTF6UmNzckJRSmZrb1B2RkxzRENGVTFKNHZKMUhFTmhBVTl5T1MwYXEwR2NUdm80TkkyLV82?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-12-01T07:17:00",
-        "description": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over&nbsp;&nbsp;TradingView"
-      },
-      {
         "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
         "source": "r/wallstreetbets",
         "published": "2026-05-14T07:00:00",
         "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
+      },
+      {
+        "title": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTdHeGhJRHhyS3AxYUw3X2EtQWFfdUw3Sm9zMkJvZXkwMnU5Rl94SDd6TGFxSE0wNWVzMmVkelBZR21FMWsySmlPX2xDNWI5VUUtMGQxVW1QZS15S2J0MC1FcWsxb0xlN2tlbDZSYTlON1l6MHhJZjhOSnV1dnJCcHJ2dFVXRkVBdXNGekNEMWJQZkJ5VVVnTGFVWTF6UmNzckJRSmZrb1B2RkxzRENGVTFKNHZKMUhFTmhBVTl5T1MwYXEwR2NUdm80TkkyLV82?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-12-01T07:17:00",
+        "description": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over&nbsp;&nbsp;TradingView"
       },
       {
         "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",

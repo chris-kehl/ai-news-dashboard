@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-06T10:01:16.811245",
-  "summary": "Key topics today:\n- - Joint statement from Anthropic and OpenAI on recent advances in cryptography (r/HackerNews, 301 pts)\n- - Local models are good enough now (r/HackerNews, 101 pts)\n- - LLM UI Smells and How to Avoid Them (r/HackerNews, 101 pts)\n- - MAI Transcribe 2.5: The new frontier of speech recognition (r/HackerNews, 101 pts)\n- - The bitter lesson for agent memory (r/HackerNews, 101 pts)",
+  "timestamp": "2026-12-06T10:08:00.884403",
+  "summary": "Key topics today:\n- - Joint statement from Anthropic and OpenAI on recent advances in cryptography (r/HackerNews, 301 pts)\n- - Local models are good enough now (r/HackerNews, 101 pts)\n- - MAI Transcribe 2.5: The new frontier of speech recognition (r/HackerNews, 101 pts)\n- - LLM UI Smells and How to Avoid Them (r/HackerNews, 101 pts)\n- - The bitter lesson for agent memory (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "buy",
@@ -35,20 +35,20 @@
       "text": "MSTR -23.3% drop @ $64.40"
     },
     {
+      "type": "buy",
+      "asset": "QNT",
+      "price": 51.52,
+      "change": 17.12,
+      "category": "stock",
+      "text": "QNT +17.1% momentum @ $51.52"
+    },
+    {
       "type": "sell",
       "asset": "COIN",
       "price": 91.32,
       "change": -15.52,
       "category": "stock",
       "text": "COIN -15.5% drop @ $91.32"
-    },
-    {
-      "type": "buy",
-      "asset": "AMC",
-      "price": 3.29,
-      "change": 10.4,
-      "category": "stock",
-      "text": "AMC +10.4% momentum @ $3.29"
     },
     {
       "type": "watch",
@@ -77,19 +77,19 @@
       "created": ""
     },
     {
-      "title": "LLM UI Smells and How to Avoid Them",
-      "subreddit": "HackerNews",
-      "score": 101,
-      "comments": 0,
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "created": ""
-    },
-    {
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "subreddit": "HackerNews",
       "score": 101,
       "comments": 0,
       "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "created": ""
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "subreddit": "HackerNews",
+      "score": 101,
+      "comments": 0,
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "created": ""
     },
     {
@@ -144,7 +144,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-06T15:01:05.516059",
+    "timestamp": "2026-12-06T15:07:51.273592",
     "prices": [
       {
         "name": "Bittensor",
@@ -446,8 +446,22 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-06T15:00:41.055217",
+    "timestamp": "2026-12-06T15:07:27.463467",
     "trending": [
+      {
+        "symbol": "QNT",
+        "price": 51.52,
+        "change": 7.53,
+        "change_percent": 17.12,
+        "name": "Quantinuum Inc."
+      },
+      {
+        "symbol": "IBRX",
+        "price": 5.38,
+        "change": -0.44,
+        "change_percent": -7.56,
+        "name": "ImmunityBio, Inc."
+      },
       {
         "symbol": "AVGO",
         "price": 317.18,
@@ -468,13 +482,6 @@
         "change": -13.33,
         "change_percent": -4.58,
         "name": "Ciena Corporation"
-      },
-      {
-        "symbol": "ALGO-USD",
-        "price": 0.13,
-        "change": -0.0,
-        "change_percent": -3.39,
-        "name": "Algorand USD"
       },
       {
         "symbol": "INTC",
@@ -498,20 +505,6 @@
         "name": "KOSPI Composite Index"
       },
       {
-        "symbol": "ADBE",
-        "price": 218.6,
-        "change": -4.21,
-        "change_percent": -1.89,
-        "name": "Adobe Inc."
-      },
-      {
-        "symbol": "^HSI",
-        "price": 22272.52,
-        "change": -390.83,
-        "change_percent": -1.72,
-        "name": "HANG SENG INDEX"
-      },
-      {
         "symbol": ".SPX",
         "price": 7297.07,
         "change": -108.91,
@@ -526,6 +519,13 @@
         "name": "AbbVie Inc."
       },
       {
+        "symbol": "BRK-B",
+        "price": 581.95,
+        "change": 5.99,
+        "change_percent": 1.04,
+        "name": "Berkshire Hathaway Inc. New"
+      },
+      {
         "symbol": "BRK-A",
         "price": 873200.0,
         "change": 7725.0,
@@ -533,18 +533,18 @@
         "name": "Berkshire Hathaway Inc."
       },
       {
+        "symbol": "ALGO-USD",
+        "price": 0.13,
+        "change": -0.0,
+        "change_percent": -0.81,
+        "name": "Algorand USD"
+      },
+      {
         "symbol": ".DJI",
         "price": 50760.79,
         "change": -396.08,
         "change_percent": -0.77,
         "name": "DJIA"
-      },
-      {
-        "symbol": "^BSESN",
-        "price": 83796.94,
-        "change": 429.57,
-        "change_percent": 0.52,
-        "name": "S&P BSE SENSEX"
       },
       {
         "symbol": ".RUT",
@@ -982,7 +982,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-06T15:01:01.890566",
+    "timestamp": "2026-12-06T15:07:47.818249",
     "items": [
       {
         "symbol": "SPX",
@@ -1076,38 +1076,38 @@
       },
       {
         "symbol": "TAO",
-        "price": 153.77,
-        "change": 8.61,
+        "price": 153.37,
+        "change": 9.04,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 45924,
-        "change": 7.05,
+        "price": 45899,
+        "change": 7.44,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1423.88,
-        "change": 8.73,
+        "price": 1422.26,
+        "change": 8.99,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 61.01,
-        "change": 10.39,
+        "price": 60.95,
+        "change": 10.62,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.52,
-        "change": 5.74,
+        "price": 7.54,
+        "change": 6.23,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.62,
-        "change": 7.64,
+        "price": 5.61,
+        "change": 7.98,
         "type": "crypto"
       },
       {
@@ -1129,6 +1129,12 @@
         "type": "mover"
       },
       {
+        "symbol": "CIEN",
+        "price": 278.01,
+        "change": -4.58,
+        "type": "mover"
+      },
+      {
         "symbol": "INTC",
         "price": 58.51,
         "change": -3.29,
@@ -1138,12 +1144,6 @@
         "symbol": "PLTR",
         "price": 177.92,
         "change": -3.22,
-        "type": "mover"
-      },
-      {
-        "symbol": "ALGO-USD",
-        "price": 0.13,
-        "change": -3.13,
         "type": "mover"
       },
       {
@@ -1165,9 +1165,9 @@
         "type": "mover"
       },
       {
-        "symbol": "^HSI",
-        "price": 22272.52,
-        "change": -1.72,
+        "symbol": "ABBV",
+        "price": 289.55,
+        "change": 1.17,
         "type": "mover"
       }
     ]
@@ -1184,9 +1184,9 @@
       "author": ""
     },
     {
-      "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
-      "source": "Axios",
+      "title": "Israel's cyber chief warns internet security at risk due to AI hacking tools",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNjVDTkhXNC1nOWU4bTNid2RoU3JzVmoyVnVlZUxJVTN0ZVJuTWsyR0lzbm95THhLUlk4dGk2VUYyTENhdVhqQ3BzdWdvVHB6STlseFVXbnd1djJxaHhKbUNxWQ?oc=5",
+      "source": "The Jerusalem Post",
       "category": "business",
       "published": "Sun, 06 Dec 2026 ",
       "description": "",
@@ -1224,6 +1224,16 @@
       "author": ""
     },
     {
+      "title": "Blanche: Justice Department has 'absolutely' no evidence Huang, Nvidia committed crime",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHZVYmtlSFlKM216UlJ0XzFJdGpxcEV5VS0yNnNES2NpR0dTZHZMRm1HTWZ0REhiNjNMSERHRHNaZ0g1RlNBdGRRdERJZVFlbUNsSHdOemlzMGNLbDdzcHg2U281eEZlUU1JSkdqSmFXYnhBeXZmVDAzNEdJQzFTaS1rbUdXZnlzVTZ4TFd4dXNBVHQ2ajFyNFFXb2R1N05TYkNhLXc3czgxc2ZLYVdLb3hEUkxBaGR10gG-AUFVX3lxTFB3amJyU1VhTlg4bGhTX1h4SlQ3N2w4WnR6SmU3SWRDTDdYOW40RjhST0FsZ0V6RU95ZV9ISGtHeW1yTFBndm5WZF9UdldkUXZCdDdqUWU2OENBWUd0bGxCQl9xekNDRFk4OTl4NWloNGpHSnV3a3U2UUtiUnF5em1RRzdwaWdBNEI3OVNLX0MwTzRCRTNLWVY5eEIzRFhvZWFvbk1vd25tUlpHcFlodU1aUDh6RkpvNDl0TnlxeFE?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "category": "business",
+      "published": "Sun, 06 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
       "title": "Hill Republicans are furious Trump wants to thwart a hemp ban. They could shut down the government over it.",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmMyYkN5MXRyT1dYQnRyRlAtNXpvbWFvVVFmclJkZHZoamhySFBSSDUwX2lqNnpxdEI2VXJwd0x4UXJpWFZOTnpEQTk2dThkWGJGOFhOUnlMUWg2eGNnOURFNHdRTnJSa3hESG9EUjUwVVo3OUlTZGtadkVLUGlEeHpR?oc=5",
       "source": "Politico",
@@ -1242,16 +1252,6 @@
       "description": "",
       "score": 0,
       "author": ""
-    },
-    {
-      "title": "Southern California\u2019s famed Roscoe\u2019s House of Chicken and Waffles suspends operations",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZVd1YmRWNFhHc21WMlB3RXp4WkxPb0xURmdYcmt3MUlybU55NzlKSlVzTFpHR2pWUGRuWlVxNl8yZUp3U0hKdUM4cjJYdjRuLW5CY3NGMHZPdjUySjVUMWRVdTVtRWJxQ2Qzd0R5ZVVfRDFmb1dveEVLN1htV1lnV0RIYVpjU181U0JFZWhWSWNUOHlacHlPa2VDY1k?oc=5",
-      "source": "AP News",
-      "category": "business",
-      "published": "Sun, 06 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
     }
   ],
   "tech_business": [
@@ -1261,6 +1261,16 @@
       "source": "Ars Technica",
       "category": "business",
       "published": "Sun, 06 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Is the iPhone Duo better than a Pro for music and movies? I spent 6 weeks finding out",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TZkdKZi0tZnI5R2xoR0JHT1lhME16S0FoZjItR3RQamh6SUF0Ml9SaWdET3ZzMXIxbWQzdXhBZ2hweFh0eWlGNHRTVFVZaFVPNHFTMjIxWEl1VDYwR09Wb2RjTER3bDBlbFo2UVRR?oc=5",
+      "source": "What Hi-Fi?",
+      "category": "business",
+      "published": "Sat, 05 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1324,27 +1334,9 @@
       "description": "",
       "score": 0,
       "author": ""
-    },
-    {
-      "title": "Grand Theft Auto VI Has Made the PlayStation 5 \u2018Sold Out Everywhere\u2019",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5aVgxbFNuN0FYTDAxcDlQdS0xYng0aGNBU0lXc3g0TGUzdElxTE51UjgtSlhQcWNJbE1LeXA0TjQ0QjJGaG96SGhuVGozcHc2dDJtQmpMS2p3RXZVMnMtbzgwU2p2MFJScUZ4LUNqSEZiNGxXeHNheG13?oc=5",
-      "source": "The New York Times",
-      "category": "business",
-      "published": "Sat, 05 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
     }
   ],
   "defense": [
-    {
-      "title": "Israel kills fifth Hamas commander, highlighting Gaza\u2019s \u2018ceasefire trap\u2019",
-      "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "Sun, 06 Dec 2026 ",
-      "description": "Nafez Sabih&#039;s assassination exposes how Israel uses Gaza &#039;truce&#039; to hunt Hamas leaders and sway domestic politics.",
-      "relevance_score": 12
-    },
     {
       "title": "Hamas military chief killed in overnight Gaza strike",
       "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
@@ -1546,7 +1538,7 @@
     "changePercent": -2.59,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Sun 6 Dec: 26,895.39, down -2.59% -- BEARISH. price below SMA20, RSI 43.6 neutral-bearish, strong -2.59% selloff. Counter: MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-06T10:01:13.869775"
+    "timestamp": "2026-12-06T10:07:58.466290"
   },
   "sticky": {
     "cnbc": [
@@ -1589,7 +1581,7 @@
         "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
         "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
         "source": "CNBC",
-        "published": "2026-12-05T13:00:01",
+        "published": "2026-12-06T15:06:45",
         "description": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time."
       },
       {

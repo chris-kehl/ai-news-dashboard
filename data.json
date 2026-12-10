@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T16:24:36.623269",
+  "timestamp": "2026-12-10T16:24:38.161220",
   "summary": "Key topics today:\n- - DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO (r/HackerNews, 101 pts)\n- - Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco (r/HackerNews, 101 pts)\n- - Grafana introduces open-weight models for Observability (r/HackerNews, 101 pts)\n- - Show HN: Cekura \u2013 Benchmarking emotional intelligence in voice AI (r/HackerNews, 101 pts)\n- - Worst. Car Rental. Ever. (r/HackerNews, 1 pts)",
   "signals": [
     {
@@ -25,6 +25,30 @@
       "change": -3.49,
       "category": "crypto",
       "text": "HYPE -3.5% @ $60.75"
+    },
+    {
+      "type": "watch",
+      "asset": ".DJI",
+      "price": 49148.59,
+      "change": -3.13,
+      "category": "stock",
+      "text": ".DJI -3.1% @ $49148.59"
+    },
+    {
+      "type": "watch",
+      "asset": ".RUT",
+      "price": 2653.026,
+      "change": -2.99,
+      "category": "stock",
+      "text": ".RUT -3.0% @ $2653.03"
+    },
+    {
+      "type": "watch",
+      "asset": ".SPX",
+      "price": 7046.57,
+      "change": -2.91,
+      "category": "stock",
+      "text": ".SPX -2.9% @ $7046.57"
     }
   ],
   "reddit": [
@@ -112,7 +136,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-10T21:24:28.803969",
+    "timestamp": "2026-12-10T21:24:30.173089",
     "prices": [
       {
         "name": "Bittensor",
@@ -269,10 +293,68 @@
   },
   "news": [],
   "stocks": {
-    "timestamp": "2026-12-10T21:24:08.244033",
-    "trending": [],
+    "timestamp": "2026-12-10T21:24:11.059788",
+    "trending": [
+      {
+        "symbol": ".DJI",
+        "price": 49148.59,
+        "change": -1586.58,
+        "change_percent": -3.13,
+        "name": "DJIA"
+      },
+      {
+        "symbol": ".RUT",
+        "price": 2653.026,
+        "change": -81.83,
+        "change_percent": -2.99,
+        "name": "RUSS 2K"
+      },
+      {
+        "symbol": ".SPX",
+        "price": 7046.57,
+        "change": -211.5,
+        "change_percent": -2.91,
+        "name": "S&P 500"
+      }
+    ],
     "meme_momentum": [],
-    "dow30": [],
+    "dow30": [
+      {
+        "symbol": "WMT",
+        "price": 124.62,
+        "change": -1.69,
+        "change_percent": -1.34,
+        "name": "Walmart Inc."
+      },
+      {
+        "symbol": "V",
+        "price": 430.51,
+        "change": -6.96,
+        "change_percent": -1.59,
+        "name": "Visa Inc."
+      },
+      {
+        "symbol": "VZ",
+        "price": 48.01,
+        "change": -1.02,
+        "change_percent": -2.08,
+        "name": "Verizon Communications Inc."
+      },
+      {
+        "symbol": "UNH",
+        "price": 346.02,
+        "change": -15.56,
+        "change_percent": -4.3,
+        "name": "UnitedHealth Group Incorporated"
+      },
+      {
+        "symbol": "TRV",
+        "price": 390.8,
+        "change": -17.7,
+        "change_percent": -4.33,
+        "name": "The Travelers Companies, Inc."
+      }
+    ],
     "nd100": [
       {
         "symbol": "ADBE",
@@ -280,6 +362,13 @@
         "change": -16.57,
         "change_percent": -7.51,
         "name": "Adobe Inc."
+      },
+      {
+        "symbol": "MSFT",
+        "price": 441.6,
+        "change": -35.28,
+        "change_percent": -7.4,
+        "name": "Microsoft Corporation"
       },
       {
         "symbol": "TMO",
@@ -310,11 +399,32 @@
         "name": "Comcast Corporation"
       },
       {
+        "symbol": "AMZN",
+        "price": 249.89,
+        "change": -9.54,
+        "change_percent": -3.68,
+        "name": "Amazon.com, Inc."
+      },
+      {
+        "symbol": "AAPL",
+        "price": 341.43,
+        "change": -12.62,
+        "change_percent": -3.56,
+        "name": "Apple Inc."
+      },
+      {
         "symbol": "AVGO",
         "price": 322.66,
         "change": 10.62,
         "change_percent": 3.4,
         "name": "Broadcom Inc."
+      },
+      {
+        "symbol": "NVDA",
+        "price": 125.57,
+        "change": -4.29,
+        "change_percent": -3.3,
+        "name": "NVIDIA Corporation"
       },
       {
         "symbol": "AMD",
@@ -389,7 +499,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-10T21:24:25.955770",
+    "timestamp": "2026-12-10T21:24:27.182536",
     "items": [
       {
         "symbol": "SPX",
@@ -423,14 +533,14 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7049.75,
-        "change": -2.95,
+        "price": 7049.25,
+        "change": -2.96,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 25999.75,
-        "change": -3.29,
+        "price": 25994.0,
+        "change": -3.31,
         "type": "future"
       },
       {
@@ -441,8 +551,8 @@
       },
       {
         "symbol": "RTY=F",
-        "price": 2654.7,
-        "change": -3.07,
+        "price": 2654.4,
+        "change": -3.08,
         "type": "future"
       },
       {
@@ -453,7 +563,7 @@
       },
       {
         "symbol": "GC=F",
-        "price": 3714.4,
+        "price": 3714.3,
         "change": -2.3,
         "type": "future"
       },
@@ -471,8 +581,8 @@
       },
       {
         "symbol": "PA=F",
-        "price": 900.5,
-        "change": -2.49,
+        "price": 900.0,
+        "change": -2.54,
         "type": "future"
       },
       {
@@ -848,7 +958,7 @@
     "changePercent": -3.25,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Thu 10 Dec: 25,980.12, down -3.25% -- BEARISH. price below SMA20, RSI 46.7 neutral-bearish, strong -3.25% selloff. Counter: MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-10T16:24:35.139228"
+    "timestamp": "2026-12-10T16:24:36.713979"
   },
   "sticky": {
     "cnbc": [
@@ -994,22 +1104,22 @@
     },
     {
       "symbol": "NQ=F",
-      "price": 25999.75,
-      "change": -884.5,
+      "price": 25998.75,
+      "change": -885.5,
       "change_percent": -3.29,
       "name": "Nasdaq 100 Dec 26"
     },
     {
       "symbol": "YM=F",
-      "price": 49157.0,
-      "change": -1636.0,
+      "price": 49155.0,
+      "change": -1638.0,
       "change_percent": -3.22,
       "name": "Mini Dow Jones Indus.-$5 Dec 26"
     },
     {
       "symbol": "RTY=F",
-      "price": 2654.8,
-      "change": -84.0,
+      "price": 2654.7,
+      "change": -84.1,
       "change_percent": -3.07,
       "name": "E-mini Russell 2000 Index Futur"
     },
@@ -1031,7 +1141,7 @@
       "symbol": "SI=F",
       "price": 43.71,
       "change": -1.76,
-      "change_percent": -3.86,
+      "change_percent": -3.88,
       "name": "Silver Mar 27"
     },
     {

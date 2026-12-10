@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T18:16:13.127566",
+  "timestamp": "2026-12-10T18:17:39.262802",
   "summary": "Key topics today:\n- - Grafana introduces open-weight models for Observability (r/HackerNews, 101 pts)\n- - Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco (r/HackerNews, 101 pts)\n- - DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO (r/HackerNews, 101 pts)\n- - Show HN: Cekura \u2013 Benchmarking emotional intelligence in voice AI (r/HackerNews, 101 pts)\n- - GitLab pushes a prompt injection to every instance (r/HackerNews, 1 pts)",
   "signals": [
     {
@@ -28,14 +28,6 @@
     },
     {
       "type": "buy",
-      "asset": "VKTX",
-      "price": 40.39,
-      "change": 30.67,
-      "category": "stock",
-      "text": "VKTX +30.7% momentum @ $40.39"
-    },
-    {
-      "type": "buy",
       "asset": "^VIX",
       "price": 26.23,
       "change": 26.53,
@@ -49,6 +41,14 @@
       "change": -22.18,
       "category": "stock",
       "text": "BIRK -22.2% drop @ $25.01"
+    },
+    {
+      "type": "buy",
+      "asset": "AMC",
+      "price": 3.78,
+      "change": 14.89,
+      "category": "stock",
+      "text": "AMC +14.9% momentum @ $3.78"
     }
   ],
   "reddit": [
@@ -136,7 +136,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-10T23:16:04.294343",
+    "timestamp": "2026-12-10T23:17:31.000249",
     "prices": [
       {
         "name": "Bittensor",
@@ -438,15 +438,8 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-10T23:15:40.648301",
+    "timestamp": "2026-12-10T23:17:07.901387",
     "trending": [
-      {
-        "symbol": "VKTX",
-        "price": 40.39,
-        "change": 9.48,
-        "change_percent": 30.67,
-        "name": "Viking Therapeutics, Inc."
-      },
       {
         "symbol": "^VIX",
         "price": 26.23,
@@ -511,13 +504,6 @@
         "name": "NASDAQ Composite"
       },
       {
-        "symbol": "VOO",
-        "price": 646.73,
-        "change": -19.15,
-        "change_percent": -2.88,
-        "name": "Vanguard S&P 500 ETF"
-      },
-      {
         "symbol": "SPY",
         "price": 703.5,
         "change": -20.86,
@@ -525,11 +511,25 @@
         "name": "State Street SPDR S&P 500 ETF T"
       },
       {
+        "symbol": "VOO",
+        "price": 646.73,
+        "change": -19.15,
+        "change_percent": -2.88,
+        "name": "Vanguard S&P 500 ETF"
+      },
+      {
         "symbol": "COST",
         "price": 1066.32,
         "change": -19.54,
         "change_percent": -1.8,
         "name": "Costco Wholesale Corporation"
+      },
+      {
+        "symbol": "GME",
+        "price": 25.23,
+        "change": -0.18,
+        "change_percent": -0.71,
+        "name": "GameStop Corporation"
       }
     ],
     "meme_momentum": [
@@ -960,7 +960,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-10T23:16:00.561232",
+    "timestamp": "2026-12-10T23:17:27.627076",
     "items": [
       {
         "symbol": "SPX",
@@ -994,32 +994,32 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7042.25,
-        "change": -3.06,
+        "price": 7051.5,
+        "change": -2.93,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 25926.25,
-        "change": -3.56,
+        "price": 25987.75,
+        "change": -3.33,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 49169.0,
-        "change": -3.2,
+        "price": 49199.0,
+        "change": -3.14,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2649.1,
-        "change": -3.28,
+        "price": 2652.2,
+        "change": -3.16,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 81.17,
-        "change": -1.02,
+        "price": 81.26,
+        "change": -0.91,
         "type": "future"
       },
       {
@@ -1030,14 +1030,14 @@
       },
       {
         "symbol": "SI=F",
-        "price": 43.4,
-        "change": -4.55,
+        "price": 43.37,
+        "change": -4.61,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1288.5,
-        "change": -4.95,
+        "price": 1289.1,
+        "change": -4.91,
         "type": "future"
       },
       {
@@ -1049,43 +1049,43 @@
       {
         "symbol": "NG=F",
         "price": 4.03,
-        "change": 10.36,
+        "change": 10.42,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 144.76,
-        "change": -2.06,
+        "price": 144.73,
+        "change": -2.07,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 47157,
-        "change": -6.04,
+        "price": 47152,
+        "change": -6.03,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1452.13,
-        "change": -3.47,
+        "price": 1452.52,
+        "change": -3.45,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 58.1,
-        "change": -6.24,
+        "price": 58.11,
+        "change": -6.17,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
         "price": 7.21,
-        "change": -3.96,
+        "change": -3.98,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
         "price": 5.59,
-        "change": -2.73,
+        "change": -2.71,
         "type": "crypto"
       },
       {
@@ -1284,16 +1284,6 @@
       "author": ""
     },
     {
-      "title": "The Huawei Pura X Max goes global: the Galaxy Z Fold 8 and the iPhone Duo should feel the heat",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15cXhKUzNiWklYU0RyWlhEVEhCZFhCN3ZkcFc0bE5SSHdpU2kwaTRBVHBxZEE0S0FiUTBwMUFRc0t1Mk4xcHVUYnNwRWtKX3R1OVdvRkVhYnladjA3T2dyb1E5QXFvbVUzS1FSemNFRFlEUU03QXliek44blRRNGs?oc=5",
-      "source": "PhoneArena",
-      "category": "business",
-      "published": "Thu, 10 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "Hands-on: iPhone Duo features every owner should know about [Video]",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdFJ6UVhMSFcxaU05enE1Rk1CMnlsM0xibDR0MTB5Z1p5dmlvYVktOWNKNG5iNTI5ZkdySlFFTTEycmxlRXF4NGxCaF9SeURSQ1RKOWhwb2lHSTVTZFp2ejEtRnd2djN6cGFpUkJiQ2tOaEExMW1Zb1p3UXczS2lRakdKTzd4Vkd4MHlsOGVybllYWUduQ0t5cnlWcW8?oc=5",
       "source": "9to5Mac",
@@ -1304,9 +1294,19 @@
       "author": ""
     },
     {
-      "title": "Amazon Plans \u2018Slew\u2019 of Mobile Devices for Alexa Agent Starting in 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGFYcTlCNzVYZnoxU2ZiQTRiemlHclRMRENhOXRHc2dkNWdlN25GNU5HT0RfOHN0aG41cDZ6Rzl6TTJHU3JlNEVWMS1pUkpERWhUUm1nM1NvZENNN1hfR21EdzNqV3hhekk5UG5YamhmTmZUUXJwRG1aUl9nNEl5LXhVQnZISVowRmhKc0ZpQmIyRGdWSmhsMVVTa29oTkdNZHdjbVBsRWVZOXh0RUV4VmNaOUREMmVOQzUw?oc=5",
-      "source": "Bloomberg",
+      "title": "Wordle today: The answer and hints for December 10, 2026",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yWFJZRGQ0TzRqZUtDMGZ5TXJNSGtCUWRfb3RrZld2NWZpaVRra2piLVptZmp4OWxfaUVGbHcxUmJIa2hOU2RzMVNvNmZuMDdOODRVWUZNcXVYaDhWVWM4WThHNHVxQXRxdHNPUzVxUUxtR2RwUWhDSXF2MA?oc=5",
+      "source": "Mashable",
+      "category": "business",
+      "published": "Thu, 10 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "The Huawei Pura X Max goes global: the Galaxy Z Fold 8 and the iPhone Duo should feel the heat",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15cXhKUzNiWklYU0RyWlhEVEhCZFhCN3ZkcFc0bE5SSHdpU2kwaTRBVHBxZEE0S0FiUTBwMUFRc0t1Mk4xcHVUYnNwRWtKX3R1OVdvRkVhYnladjA3T2dyb1E5QXFvbVUzS1FSemNFRFlEUU03QXliek44blRRNGs?oc=5",
+      "source": "PhoneArena",
       "category": "business",
       "published": "Thu, 10 Dec 2026 ",
       "description": "",
@@ -1540,7 +1540,7 @@
     "changePercent": -3.25,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Thu 10 Dec: 25,980.12, down -3.25% -- BEARISH. price below SMA20, RSI 46.7 neutral-bearish, strong -3.25% selloff. Counter: MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-10T18:16:10.902797"
+    "timestamp": "2026-12-10T18:17:37.454750"
   },
   "sticky": {
     "cnbc": [
@@ -1679,37 +1679,37 @@
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7041.25,
-      "change": -223.0,
-      "change_percent": -3.07,
+      "price": 7051.5,
+      "change": -212.75,
+      "change_percent": -2.93,
       "name": "E-Mini S&P 500 Dec 26"
     },
     {
       "symbol": "NQ=F",
-      "price": 25920.5,
-      "change": -963.75,
-      "change_percent": -3.58,
+      "price": 25978.25,
+      "change": -906.0,
+      "change_percent": -3.37,
       "name": "Nasdaq 100 Dec 26"
     },
     {
       "symbol": "YM=F",
-      "price": 49159.0,
-      "change": -1634.0,
-      "change_percent": -3.22,
+      "price": 49199.0,
+      "change": -1594.0,
+      "change_percent": -3.14,
       "name": "Mini Dow Jones Indus.-$5 Dec 26"
     },
     {
       "symbol": "RTY=F",
-      "price": 2649.2,
-      "change": -89.6,
-      "change_percent": -3.27,
+      "price": 2652.1,
+      "change": -86.7,
+      "change_percent": -3.17,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 81.17,
-      "change": -0.84,
-      "change_percent": -1.02,
+      "price": 81.29,
+      "change": -0.72,
+      "change_percent": -0.88,
       "name": "Crude Oil Jan 27"
     },
     {
@@ -1721,16 +1721,16 @@
     },
     {
       "symbol": "SI=F",
-      "price": 43.4,
-      "change": -2.07,
-      "change_percent": -4.56,
+      "price": 43.37,
+      "change": -2.1,
+      "change_percent": -4.61,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1288.4,
-      "change": -67.2,
-      "change_percent": -4.96,
+      "price": 1289.1,
+      "change": -66.5,
+      "change_percent": -4.91,
       "name": "Platinum Jan 27"
     },
     {
@@ -1744,7 +1744,7 @@
       "symbol": "NG=F",
       "price": 4.03,
       "change": 0.38,
-      "change_percent": 10.33,
+      "change_percent": 10.42,
       "name": "Natural Gas Jan 27"
     }
   ],

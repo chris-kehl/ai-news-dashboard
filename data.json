@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T17:16:21.668244",
+  "timestamp": "2026-12-11T17:25:25.634995",
   "summary": "Key topics today:\n- - OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task (r/HackerNews, 301 pts)\n- - Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning (r/HackerNews, 201 pts)\n- - OpenFace \u2013 A permanent archive for open-source AI models (r/HackerNews, 201 pts)\n- - GPT-6.3 Astra (r/HackerNews, 101 pts)\n- - Dario Amodei wants to destroy open LLMs through the TRACE Act? (r/HackerNews, 101 pts)",
   "signals": [
     {
@@ -20,14 +20,6 @@
     },
     {
       "type": "sell",
-      "asset": "RH",
-      "price": 64.46,
-      "change": -28.29,
-      "category": "stock",
-      "text": "RH -28.3% drop @ $64.46"
-    },
-    {
-      "type": "sell",
       "asset": "GME",
       "price": 20.8,
       "change": -17.88,
@@ -36,11 +28,19 @@
     },
     {
       "type": "sell",
-      "asset": "GME",
-      "price": 20.8,
-      "change": -17.88,
+      "asset": "PFG",
+      "price": 89.64,
+      "change": -16.59,
       "category": "stock",
-      "text": "GME -17.9% drop @ $20.80"
+      "text": "PFG -16.6% drop @ $89.64"
+    },
+    {
+      "type": "sell",
+      "asset": "IREN",
+      "price": 12.06,
+      "change": -15.61,
+      "category": "stock",
+      "text": "IREN -15.6% drop @ $12.06"
     },
     {
       "type": "watch",
@@ -109,14 +109,6 @@
       "created": ""
     },
     {
-      "title": "Tensordyne is making AI more efficient using logarithms",
-      "subreddit": "HackerNews",
-      "score": 101,
-      "comments": 0,
-      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-      "created": ""
-    },
-    {
       "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
       "subreddit": "HackerNews",
       "score": 1,
@@ -131,12 +123,20 @@
       "comments": 0,
       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "created": ""
+    },
+    {
+      "title": "Portable Markdown \u2013 A PDF Alternative",
+      "subreddit": "HackerNews",
+      "score": 1,
+      "comments": 0,
+      "url": "https://portablemarkdown.com",
+      "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-11T22:16:10.506718",
+    "timestamp": "2026-12-11T22:24:59.857244",
     "prices": [
       {
         "name": "Bittensor",
@@ -381,20 +381,20 @@
       "description": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
     },
     {
+      "title": "LIVE:  Officials give update on deadly shooting at Milwaukee Islamic center",
+      "url": "https://abcnews.com/video/41463246/",
+      "source": "Abc News",
+      "category": "abc_news",
+      "published": "Fri, 11 Dec 2026 ",
+      "description": "24/7 coverage of breaking news and live events"
+    },
+    {
       "title": "1 dead, 1 injured in Milwaukee Islamic center shooting: Officials",
       "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
       "source": "Abc News",
       "category": "abc_news",
       "published": "Fri, 11 Dec 2026 ",
       "description": "The shooting occurred at the Milwaukee Islamic Dawah Center on Friday."
-    },
-    {
-      "title": "LIVE:  ABC News Live",
-      "url": "https://abcnews.com/video/41463246/",
-      "source": "Abc News",
-      "category": "abc_news",
-      "published": "Fri, 11 Dec 2026 ",
-      "description": "24/7 coverage of breaking news and live events"
     },
     {
       "title": "Senate easily advances government funding in key test vote",
@@ -438,22 +438,8 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-11T22:15:43.370877",
+    "timestamp": "2026-12-11T22:24:34.976563",
     "trending": [
-      {
-        "symbol": "RH",
-        "price": 64.46,
-        "change": -25.43,
-        "change_percent": -28.29,
-        "name": "RH"
-      },
-      {
-        "symbol": "GME",
-        "price": 20.8,
-        "change": -4.53,
-        "change_percent": -17.88,
-        "name": "GameStop Corporation"
-      },
       {
         "symbol": "PFG",
         "price": 89.64,
@@ -490,11 +476,18 @@
         "name": "Huntington Bancshares Incorpora"
       },
       {
-        "symbol": "UAL",
-        "price": 113.19,
-        "change": 6.87,
-        "change_percent": 6.46,
-        "name": "United Airlines Holdings, Inc."
+        "symbol": "XOM",
+        "price": 152.54,
+        "change": -10.77,
+        "change_percent": -6.59,
+        "name": "ExxonMobil Holdings Corporation"
+      },
+      {
+        "symbol": "CVX",
+        "price": 198.47,
+        "change": -13.9,
+        "change_percent": -6.55,
+        "name": "Chevron Corporation"
       },
       {
         "symbol": "CL=F",
@@ -511,11 +504,18 @@
         "name": "Meta Platforms, Inc."
       },
       {
-        "symbol": "DAL",
-        "price": 85.58,
-        "change": 3.44,
-        "change_percent": 4.19,
-        "name": "Delta Air Lines, Inc."
+        "symbol": "SPCX",
+        "price": 144.76,
+        "change": 6.78,
+        "change_percent": 4.91,
+        "name": "Space Exploration Technologies "
+      },
+      {
+        "symbol": "SHOP",
+        "price": 161.28,
+        "change": 7.2,
+        "change_percent": 4.67,
+        "name": "Shopify Inc."
       },
       {
         "symbol": "NFLX",
@@ -974,7 +974,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-11T22:16:06.134611",
+    "timestamp": "2026-12-11T22:24:56.178334",
     "items": [
       {
         "symbol": "SPX",
@@ -1068,50 +1068,50 @@
       },
       {
         "symbol": "TAO",
-        "price": 144.97,
-        "change": -0.25,
+        "price": 145.02,
+        "change": -0.42,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 46571,
-        "change": -1.66,
+        "price": 46648,
+        "change": -1.6,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1439.22,
-        "change": -1.45,
+        "price": 1440.26,
+        "change": -1.49,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 56.83,
-        "change": -3.31,
+        "price": 56.96,
+        "change": -3.3,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
         "price": 7.16,
-        "change": -1.32,
+        "change": -1.59,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
         "price": 5.64,
-        "change": 0.14,
+        "change": 0.03,
         "type": "crypto"
-      },
-      {
-        "symbol": "RH",
-        "price": 64.46,
-        "change": -28.29,
-        "type": "mover"
       },
       {
         "symbol": "GME",
         "price": 20.8,
         "change": -17.88,
+        "type": "mover"
+      },
+      {
+        "symbol": "PFG",
+        "price": 89.64,
+        "change": -16.59,
         "type": "mover"
       },
       {
@@ -1133,9 +1133,9 @@
         "type": "mover"
       },
       {
-        "symbol": "UAL",
-        "price": 113.19,
-        "change": 6.46,
+        "symbol": "HBAN",
+        "price": 12.64,
+        "change": -9.84,
         "type": "mover"
       },
       {
@@ -1151,15 +1151,15 @@
         "type": "mover"
       },
       {
-        "symbol": "PLTR",
-        "price": 179.83,
-        "change": -4.55,
+        "symbol": "SPCX",
+        "price": 144.76,
+        "change": 4.91,
         "type": "mover"
       },
       {
-        "symbol": "DAL",
-        "price": 85.58,
-        "change": 4.19,
+        "symbol": "SHOP",
+        "price": 161.28,
+        "change": 4.67,
         "type": "mover"
       }
     ]
@@ -1206,16 +1206,6 @@
       "author": ""
     },
     {
-      "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next.",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bTBON3JMTlZuZk5KUzUyQTdvYkxHQTcyLTY2cVZmVzRiLWdkYWF6QnlIUWYwSE5aeUNKZV84MVhsb3BZa1Q3MVJBQnZ4ZHVwbDNrQ29VckxMeDI4RjdIaEpmWVRaT2FQRUdnWkdmMzdDNjQz?oc=5",
-      "source": "Barron's",
-      "category": "business",
-      "published": "Fri, 11 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
       "source": "Reuters",
@@ -1236,27 +1226,27 @@
       "author": ""
     },
     {
-      "title": "Nissan to invest $1.4B in US plants for next-gen SUVs and hybrids",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXlzOExlNUdKMG1qX1Q3RWpySEdGR245OUUyRGJKRjhScG4wLUhwSEd2ai1XM1Y1X3NsZWk0ZGczV3QwU0x1Mzd2cldxSVhrWV9sOER2WGVEc25hVmJBSGhScGRxNmtKZXpuckhpeGdUZ1pkQXA0VnpQNDNybEZyMF9jbXA4UThmb1doekZqWdIBlAFBVV95cUxQTzNZdTJ6blJ2THhaT2ZfS2E3SGM5bWtyTFpkVzB1MGR4MkUxSXVOWHFuSUdCUjVmeUs3RFpkWVRJb1pEZjVHdmlDaWRUYjk5bk5wbjdNbldZaW1Tem9wc3psME1EbGNfMVlHWG5qNFlwU3RoWDlkOUVmS3AwLWd6cURsWGM5djhYN0s2WDNXNUlKVHU3?oc=5",
-      "source": "Fox Business",
-      "category": "business",
-      "published": "Fri, 11 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    }
-  ],
-  "tech_business": [
-    {
-      "title": "Google says you need these updates to use Android Auto redesign, no widgets yet",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSHNzQnZUd3pRVXg0c2tadzNFS0VJSjdJa2Mzd1J3am9nRUlaM0g5a0xObGRQbVhoLTVJam9ES2RqMWh2NC1fLVlkVFcwaW0zMmtfcm50dTd5Q0h6ODBUcUtxRlJBS3ZRYzRPSERtVHd4SC1fbTBCZGROR2M3MHIyNElhdw?oc=5",
-      "source": "9to5Google",
+      "title": "Israel Replaces Netanyahu. Why Oil Prices, Exxon and Chevron Stocks, Are Slumping.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LVzlJcjN6d2JCZDN4TGxBdFVGNDVmUlZ4WXlZb0dKbElYTEhxQjNOT2pKNV93RWRFVUg2andkLTFnTFF5UGNwU080RndWa3d1WW1Wd3YtS0dGRkZseDR0cld6MW5GMzdwY1k1SE1LVEhzWmxTLWFXSzlMWjA?oc=5",
+      "source": "Barron's",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
     },
+    {
+      "title": "New York City takes aim at how Amazon delivers your packages. Will other cities follow?",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZndfUm1BQ1ZWa3FTMjhPLWdqVjVIWDFkOWpPV3RYcTZZa042VV96ZUdNRTN2TWVlS25DRXBRV1ZwaDFPM2V5YVZIUUVQdFJ4UjVieUppY1JGaDlEa0NmZk45S2VNcG1CWlZxNjJMWV9EQ2cwbzFRczlrakd2Qy13MlhLZEpGTnRiQ0FwZFZZS0FSbXY0?oc=5",
+      "source": "CBS News",
+      "category": "business",
+      "published": "Thu, 10 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    }
+  ],
+  "tech_business": [
     {
       "title": "This is Microsoft\u2019s new Windows 11 wallpaper",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVUVTVy1TNmRTb0Z4ZG95NGFtcVJuMU5idG85SFo2WTlESTlBVFZIemhsZ3VnNEFlTzc2ZUtHUnhNVGRJQklpckFSb05RUkFVWGhGTWxtVUtRZVQ4ZU5Fc2hKc3FqU3c4emN3UXNnLUg1cE96cjloUU1EbnE?oc=5",
@@ -1321,6 +1311,16 @@
       "title": "Google Intelligent Eyewear Review: Meta's First Formidable Rival",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWVqT0VIR3VqTmZlZ3pWX1J4VTVESDlYbnZKZ1FGMExhWFE4N0FrQld5ZktLTEJLZWg1OXktVl9Ld0ZLQWxhOGdVdVNHVlpzdF9XWTJ0MTdHOEZZZ2JmdWFkZ0VhWmU4QXh3TkNxNEdlcTVjRXU1c1Zoc0xCRDVmRDVZWDJHZTVCbkJNend5aGp4MFZINmhZbTVJN0I0RGZOTXc?oc=5",
       "source": "Gizmodo",
+      "category": "business",
+      "published": "Thu, 10 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Galaxy Z Fold 9 getting a bigger battery in a thinner design, report",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONzd2Z0lfWXFVd1A4TnotTXMwLWlSY2tpYi1qektkMUFQcHhXLW9QdjJEUzBQcEo0RE5FQmYxQ05OR1JPdlMzUTVQbW1zNnhMbHh1NWRHNVJlMng5dzhVVUEzOUNWb0l2QVZ4WFlsLUxkTXBmVUpQeEhxbGk5T19qM284OUJKODJYUWhiWGNUWllCV2F6QUNLR1lBNWFDMWNkSWVHcQ?oc=5",
+      "source": "9to5Google",
       "category": "business",
       "published": "Thu, 10 Dec 2026 ",
       "description": "",
@@ -1444,100 +1444,100 @@
   ],
   "github": [
     {
+      "name": "morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                ",
+      "stars": 496620,
+      "language": "TypeScript",
+      "url": "https://github.com/morluto/rea",
+      "updated": "2026-12-11T22:23:53Z"
+    },
+    {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude ",
-      "stars": 321307,
+      "stars": 321326,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "updated": "2026-12-11T21:14:23Z"
+      "updated": "2026-12-11T22:23:28Z"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 270666,
+      "stars": 270678,
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated": "2026-12-11T21:13:24Z"
-    },
-    {
-      "name": "anomalyco/opencode",
-      "description": "The open source coding agent.",
-      "stars": 232512,
-      "language": "TypeScript",
-      "url": "https://github.com/anomalyco/opencode",
-      "updated": "2026-12-11T21:15:36Z"
+      "updated": "2026-12-11T22:00:50Z"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our ",
-      "stars": 219427,
+      "stars": 219441,
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated": "2026-12-11T21:15:47Z"
+      "updated": "2026-12-11T22:21:14Z"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 209258,
+      "stars": 209301,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated": "2026-12-11T21:16:12Z"
+      "updated": "2026-12-11T22:24:04Z"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with yo",
-      "stars": 188450,
+      "stars": 188451,
       "language": "Python",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "updated": "2026-12-11T19:35:26Z"
+      "updated": "2026-12-11T22:16:44Z"
     },
     {
-      "name": "github/gitignore",
-      "description": "A collection of useful .gitignore templates",
-      "stars": 176505,
-      "language": "Unknown",
-      "url": "https://github.com/github/gitignore",
-      "updated": "2026-12-11T21:10:14Z"
+      "name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile an",
+      "stars": 175662,
+      "language": "TypeScript",
+      "url": "https://github.com/stablyai/orca",
+      "updated": "2026-12-11T22:24:05Z"
     },
     {
       "name": "huggingface/transformers",
       "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal",
-      "stars": 169796,
+      "stars": 169797,
       "language": "Python",
       "url": "https://github.com/huggingface/transformers",
-      "updated": "2026-12-11T20:59:50Z"
+      "updated": "2026-12-11T21:49:27Z"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, ",
-      "stars": 162858,
+      "stars": 162860,
       "language": "Python",
       "url": "https://github.com/langgenius/dify",
-      "updated": "2026-12-11T20:35:27Z"
+      "updated": "2026-12-11T22:14:26Z"
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude C",
-      "stars": 159877,
+      "stars": 159889,
       "language": "Python",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "updated": "2026-12-11T21:16:04Z"
+      "updated": "2026-12-11T22:21:05Z"
     },
     {
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it",
-      "stars": 125410,
+      "stars": 125424,
       "language": "Rust",
       "url": "https://github.com/pbakaus/impeccable",
-      "updated": "2026-12-11T21:15:08Z"
+      "updated": "2026-12-11T22:19:33Z"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CL",
-      "stars": 119610,
+      "stars": 119621,
       "language": "Python",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "updated": "2026-12-11T21:15:45Z"
+      "updated": "2026-12-11T22:24:35Z"
     }
   ],
   "nasdaq_data": {
@@ -1546,7 +1546,7 @@
     "changePercent": 1.28,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Fri 11 Dec: 26,312.85, up +1.28% -- BULLISH. RSI 59.1 building, MACD bullish, strong +1.28% move. Counter: price below SMA20. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-11T17:16:18.298699"
+    "timestamp": "2026-12-11T17:25:23.235308"
   },
   "sticky": {
     "cnbc": [
@@ -1563,6 +1563,13 @@
         "source": "CNBC",
         "published": "2026-12-11T21:42:31",
         "description": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know."
+      },
+      {
+        "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+        "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+        "source": "CNBC",
+        "published": "2026-12-11T21:43:24",
+        "description": "The agency first cleared Foundayo for weight management in April."
       },
       {
         "title": "Daylight saving push jeopardizes government funding deal",
@@ -1598,13 +1605,6 @@
         "source": "CNBC",
         "published": "2026-12-11T19:00:01",
         "description": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users."
-      },
-      {
-        "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-        "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-        "source": "CNBC",
-        "published": "2026-12-11T19:52:02",
-        "description": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas."
       }
     ],
     "yahoo_finance": [],
@@ -1632,13 +1632,6 @@
         "description": "Wendy's gets the meme stock treatment after Reddit's WallStreetBets calls for a rescue&nbsp;&nbsp;Yahoo! Finance Canada"
       },
       {
-        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-05-14T07:00:00",
-        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
-      },
-      {
         "title": "WallStreetBets Creator Loses Trademark Dispute With Reddit - Legal 500",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRURpWE5aMFA5TUItam41MWVnNkpQbTFucnNLUUgwM0VsSWZwRUprMndHWXVLRm5zcjRVdldlVTA0WmlXYzdOOHlEWHF2c29PM204VWZJV0FkSmpTMmlOVzBVR202cTNyY2ZDUVVuNm5fUVgxeGJja1RZcHhWenVtdlQ2MG5RdldWZUlFZ3VvVHhtR3dPLVd0a245MlQ4eUZGbTVHZ1hUUjVBYW9pQXFFNFhkOTFTTzNqZy1xLTY3SXFXd1NmVkQwTFhwMzU?oc=5",
         "source": "r/wallstreetbets",
@@ -1646,11 +1639,32 @@
         "description": "WallStreetBets Creator Loses Trademark Dispute With Reddit&nbsp;&nbsp;Legal 500"
       },
       {
+        "title": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge - Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3NjUWZkMTlycTBlQl9XOGl2cGFFR2E2Wnh5OG9icVV5RnRIVmNZSXNRMEZWZ0tKZjhMeVlLTUZOeFpyV3hRS2tzMEFLR0NpSUF5eTBlWlFqYlpOYkdMV1RFakNWRHE4NkU0bGtyVExrWVFCMVZHNjRqdWhndmxfaTVxazBaWGZteDdNa3BwdHlxbW1NSWE5QUhmTGJBZlA5d2FuTUxpWUNmTE9DOUFLa0dSTXpTcEVtX280?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-05-02T07:00:00",
+        "description": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge&nbsp;&nbsp;Business Insider"
+      },
+      {
         "title": "Wall Street Is Betting on a 19% S&P 500 Rally in 2027\u2014Even as the Fed Signals More Rate Hikes - Latin Times",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTEFzak1ucU9QWHotbFF5QlV3a0dzXzhRNVV3a2FOUkhpMXNSNWdfcEh2Y3l6ZzcwNEFqYUZZY3JXdWRVMWpodVFSWlNjZTJONFR2NEJxc1lpUkg5enFBeXhMaE5sUjV1T2swUG5uVG9pS05DMlQ3MFRIeTJRWHVDQ1V4ZHZuX3dZdGc?oc=5",
         "source": "r/wallstreetbets",
         "published": "2026-12-10T15:25:04",
         "description": "Wall Street Is Betting on a 19% S&P 500 Rally in 2027\u2014Even as the Fed Signals More Rate Hikes&nbsp;&nbsp;Latin Times"
+      },
+      {
+        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-05-14T07:00:00",
+        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
+      },
+      {
+        "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQ1JoX0VmOWhhZ3l5YVRuNWtZZFd0bzc3SGhlc1d6RjlNN1EySnJKTC1Wc1BYbS1CRkIwUmh0Zzhrc1pfUlBQT0R1ZDY0RXJDQjAweWdmMHhUdXBXeEktbGNUdnNDZ19BZENLVlJQQQ?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-11-07T08:00:00",
+        "description": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers&nbsp;&nbsp;Gayety"
       },
       {
         "title": "Wall Street Bets Rallying Markets Will Absorb Every Market Blow - Bloomberg",
@@ -1665,20 +1679,6 @@
         "source": "r/wallstreetbets",
         "published": "2026-12-08T11:36:47",
         "description": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; AMD, Micron Technology to Advance&nbsp;&nbsp;marketscreener.com"
-      },
-      {
-        "title": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge - Business Insider",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3NjUWZkMTlycTBlQl9XOGl2cGFFR2E2Wnh5OG9icVV5RnRIVmNZSXNRMEZWZ0tKZjhMeVlLTUZOeFpyV3hRS2tzMEFLR0NpSUF5eTBlWlFqYlpOYkdMV1RFakNWRHE4NkU0bGtyVExrWVFCMVZHNjRqdWhndmxfaTVxazBaWGZteDdNa3BwdHlxbW1NSWE5QUhmTGJBZlA5d2FuTUxpWUNmTE9DOUFLa0dSTXpTcEVtX280?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-05-02T07:00:00",
-        "description": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge&nbsp;&nbsp;Business Insider"
-      },
-      {
-        "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQ1JoX0VmOWhhZ3l5YVRuNWtZZFd0bzc3SGhlc1d6RjlNN1EySnJKTC1Wc1BYbS1CRkIwUmh0Zzhrc1pfUlBQT0R1ZDY0RXJDQjAweWdmMHhUdXBXeEktbGNUdnNDZ19BZENLVlJQQQ?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-11-07T08:00:00",
-        "description": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers&nbsp;&nbsp;Gayety"
       }
     ]
   },

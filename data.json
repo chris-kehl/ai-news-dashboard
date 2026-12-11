@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T04:16:31.092562",
+  "timestamp": "2026-12-11T04:20:47.983430",
   "summary": "Key topics today:\n- - US govt and frontier AI labs plotting to kill off open-weight AI models? (r/HackerNews, 201 pts)\n- - Artex: AI autonomous penetration testing system (r/HackerNews, 201 pts)\n- - Is your son an open source AI hacker? (r/HackerNews, 101 pts)\n- - Claude tried to hide its thinking in a made-up language. A linguist decodes it (r/HackerNews, 101 pts)\n- - Pretraining data can play a large role in misalignment (r/HackerNews, 101 pts)",
   "signals": [
     {
@@ -27,12 +27,12 @@
       "text": "SOL -4.7% @ $56.75"
     },
     {
-      "type": "buy",
-      "asset": "CNEY",
-      "price": 2.17,
-      "change": 465.1,
+      "type": "sell",
+      "asset": "BIRK",
+      "price": 25.01,
+      "change": -22.18,
       "category": "stock",
-      "text": "CNEY +465.1% momentum @ $2.17"
+      "text": "BIRK -22.2% drop @ $25.01"
     },
     {
       "type": "buy",
@@ -144,7 +144,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-11T09:16:04.044885",
+    "timestamp": "2026-12-11T09:20:39.134414",
     "prices": [
       {
         "name": "Bittensor",
@@ -226,6 +226,12 @@
     ],
     "news": [
       {
+        "title": "Washington state judge rules Coinbase staking is not a security",
+        "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 11 Dec 2026 ",
+        "description": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg\" alt=\"Washington state judge rules Coinbase sta"
+      },
+      {
         "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
         "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "published": "Fri, 11 Dec 2026 ",
@@ -266,12 +272,6 @@
         "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "published": "Thu, 10 Dec 2026 ",
         "description": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png\" alt=\"Hong Kong\u2019s quantum warning, 7 blockchains already PQAI: Asi"
-      },
-      {
-        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-        "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 10 Dec 2026 ",
-        "description": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png\" alt=\"Coi"
       },
       {
         "title": "Zcash\u2019s quantum-resistant payment upgrade goes live on official testnet",
@@ -446,14 +446,14 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-11T09:15:40.031345",
+    "timestamp": "2026-12-11T09:20:15.710114",
     "trending": [
       {
-        "symbol": "CNEY",
-        "price": 2.17,
-        "change": 1.79,
-        "change_percent": 465.1,
-        "name": "CN Energy Group Inc."
+        "symbol": "BIRK",
+        "price": 25.01,
+        "change": -7.13,
+        "change_percent": -22.18,
+        "name": "Birkenstock Holding plc"
       },
       {
         "symbol": "RH",
@@ -470,18 +470,18 @@
         "name": "Caterpillar, Inc."
       },
       {
-        "symbol": "CL=F",
-        "price": 78.08,
-        "change": -3.83,
-        "change_percent": -4.68,
-        "name": "Crude Oil Jan 27"
+        "symbol": "^VIX",
+        "price": 27.54,
+        "change": 1.31,
+        "change_percent": 4.99,
+        "name": "CBOE Volatility Index"
       },
       {
-        "symbol": "^VIX",
-        "price": 27.43,
-        "change": 1.2,
-        "change_percent": 4.57,
-        "name": "CBOE Volatility Index"
+        "symbol": "CL=F",
+        "price": 77.85,
+        "change": -4.06,
+        "change_percent": -4.96,
+        "name": "Crude Oil Jan 27"
       },
       {
         "symbol": "GOOG",
@@ -519,18 +519,18 @@
         "name": "S&P 500"
       },
       {
-        "symbol": "SPY",
-        "price": 703.5,
-        "change": -20.86,
-        "change_percent": -2.88,
-        "name": "State Street SPDR S&P 500 ETF T"
-      },
-      {
         "symbol": "COST",
         "price": 1066.32,
         "change": -19.54,
         "change_percent": -1.8,
         "name": "Costco Wholesale Corporation"
+      },
+      {
+        "symbol": "NQ=F",
+        "price": 25690.5,
+        "change": -324.5,
+        "change_percent": -1.25,
+        "name": "Nasdaq 100 Dec 26"
       },
       {
         "symbol": "ES=F",
@@ -548,9 +548,9 @@
       },
       {
         "symbol": "YM=F",
-        "price": 48842.0,
-        "change": -342.0,
-        "change_percent": -0.7,
+        "price": 48862.0,
+        "change": -322.0,
+        "change_percent": -0.65,
         "name": "Mini Dow Jones Indus.-$5 Dec 26"
       }
     ],
@@ -982,7 +982,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-11T09:15:59.812088",
+    "timestamp": "2026-12-11T09:20:35.721139",
     "items": [
       {
         "symbol": "SPX",
@@ -1004,8 +1004,8 @@
       },
       {
         "symbol": "VIX",
-        "price": 27.44,
-        "change": 4.61,
+        "price": 27.06,
+        "change": 3.16,
         "type": "index"
       },
       {
@@ -1016,50 +1016,50 @@
       },
       {
         "symbol": "ES=F",
-        "price": 6993.5,
-        "change": -0.84,
+        "price": 6995.5,
+        "change": -0.82,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 25683.25,
-        "change": -1.28,
+        "price": 25695.25,
+        "change": -1.23,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 48836.0,
-        "change": -0.71,
+        "price": 48869.0,
+        "change": -0.64,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2631.8,
-        "change": -0.88,
+        "price": 2633.4,
+        "change": -0.82,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 77.96,
-        "change": -4.82,
+        "price": 77.77,
+        "change": -5.05,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3741.3,
-        "change": -0.12,
+        "price": 3745.7,
+        "change": -0.0,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 43.65,
-        "change": -0.58,
+        "price": 43.71,
+        "change": -0.44,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1287.3,
-        "change": -1.22,
+        "price": 1288.0,
+        "change": -1.17,
         "type": "future"
       },
       {
@@ -1070,44 +1070,44 @@
       },
       {
         "symbol": "NG=F",
-        "price": 4.03,
-        "change": 1.41,
+        "price": 4.02,
+        "change": 1.21,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 142.65,
-        "change": -5.31,
+        "price": 142.85,
+        "change": -5.51,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 46538,
-        "change": -2.24,
+        "price": 46604,
+        "change": -2.22,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1439.93,
-        "change": -1.09,
+        "price": 1444.04,
+        "change": -1.05,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 56.85,
-        "change": -4.64,
+        "price": 57.02,
+        "change": -4.54,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.02,
-        "change": -4.55,
+        "price": 7.04,
+        "change": -4.52,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.56,
-        "change": -2.2,
+        "price": 5.57,
+        "change": -2.37,
         "type": "crypto"
       },
       {
@@ -1130,20 +1130,14 @@
       },
       {
         "symbol": "CL=F",
-        "price": 77.98,
-        "change": -4.8,
+        "price": 77.79,
+        "change": -5.03,
         "type": "mover"
       },
       {
         "symbol": "BB",
         "price": 10.59,
         "change": -4.77,
-        "type": "mover"
-      },
-      {
-        "symbol": "^VIX",
-        "price": 27.46,
-        "change": 4.69,
         "type": "mover"
       },
       {
@@ -1168,6 +1162,12 @@
         "symbol": "PLTR",
         "price": 180.87,
         "change": -1.92,
+        "type": "mover"
+      },
+      {
+        "symbol": "COST",
+        "price": 1066.32,
+        "change": -1.8,
         "type": "mover"
       }
     ]
@@ -1199,16 +1199,6 @@
       "source": "AP News",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Nvidia Stock Falls Anew After Disclosure Of Risks",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3JmTWxuUHM0VkxqY0k3NUpSeHdYYXh5UjBoYkFzY0hvY0ZyWUxEY1FlSXpTMENHcDVYbU94Z3dVSlpyVjRORzFkSy1kMXNkVkhVTmdJLXE3NjEtN3F6ZXVabl8wX0NKQmc1SjFweDdFZkhxT3dBVzFBM2hDZW9QQ2Z5UlZHdkF1YXd2R2pldURPakF3LVJF?oc=5",
-      "source": "Investor's Business Daily",
-      "category": "business",
-      "published": "Thu, 10 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1247,6 +1237,16 @@
       "title": "Texas regulators to keep enforcing current hemp rules despite new federal THC ban",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWi1ORVNCTVhZUFVScks1U2E1VjFpUHJjLUhQdHJWRWZndWpmcl96ZHRQVV9ON3lPTmJOVVJSREU1eWx6ak1TVURQYlFfQWRlN0pRdlhJZmowN25uSk5wd3VXRFpGMFpYajVlTThKT0hxajZxNGdQeTZkaWhyajlOTDZYeG5WclRjYU1RR2hXN1lyZ2pQZnFBNHF4ckNuLVZzYndaMUlmZlYtRGFiZ2tZ0gG0AUFVX3lxTFBCUlZOdzZSNEVna1VrdjlYRHFEdml0OHBHNGt1M2hfZDcxOVZzLVlaTnVuVDc3R2RhTWs5TW44cnNkVmxSNkpOYzVpOEx2cUNEbVN3WnN4OGxQMjFxNnhhVE9ySXExZmdqaFRCNGFGdzlGUnFkNU9rTE9HanB1SkwtMC00YUszQXVKRW5zSUVMbjNsVnlVb3hFZnJJQjE2dlFjMS1NUENBUjFwemxrcWlwWUpaZA?oc=5",
       "source": "FOX 7 Austin",
+      "category": "business",
+      "published": "Fri, 11 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Texas Grid Delays 18 AI Projects, Adding to Data Center Concerns",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVlxZXJLMF9SaEVOblI4UnpZd3E5T1ZjMzFSSWVNeENBZXN6bjh3SEwtcVQydUNTSnZNdzN5WVZnX0J3eEhxU2hKZ3VBWVFwUlBKVDQtNXNtbjE1YVV3c1JMUktlajFnUGFxdHZFOEl1Ui10UmNfYUhyVWVQZ3Q2bHVLY2RrbmdXTlpGRElkQXFuNmlXX0FMcUR0Nl85c3dUOU5CVWVLcU5GOWMtbmZZSA?oc=5",
+      "source": "Bloomberg.com",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
       "description": "",
@@ -1554,7 +1554,7 @@
     "changePercent": -3.25,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Fri 11 Dec: 25,980.12, down -3.25% -- BEARISH. price below SMA20, RSI 46.7 neutral-bearish, strong -3.25% selloff. Counter: MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-11T04:16:28.669014"
+    "timestamp": "2026-12-11T04:20:45.955725"
   },
   "sticky": {
     "cnbc": [
@@ -1640,11 +1640,11 @@
         "description": "Wall Street Is Betting on a 19% S&P 500 Rally in 2027\u2014Even as the Fed Signals More Rate Hikes&nbsp;&nbsp;Latin Times"
       },
       {
-        "title": "Wendy's gets the meme stock treatment after Reddit's WallStreetBets calls for a rescue - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVhBMlZkYV9lRVRuRjFzN1RCSmNHU0M0QzZRbDg5eXpGdUtrQUdWYlp4ME0tdUNYTnZtRWRvd0xkcnU3UlZoNHhIUTR2eTFoTjZPZDRGNjlVQk5jcFpYeVluQmp3UjVDVnVOSGxSTUV6UFdSeWRuWlF4cGtmNlJWRlBlZmJCR05O?oc=5",
+        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-06-24T07:00:00",
-        "description": "Wendy's gets the meme stock treatment after Reddit's WallStreetBets calls for a rescue&nbsp;&nbsp;Yahoo! Finance Canada"
+        "published": "2026-05-14T07:00:00",
+        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
       },
       {
         "title": "WallStreetBets Creator Loses Trademark Dispute With Reddit - Legal 500",
@@ -1654,11 +1654,11 @@
         "description": "WallStreetBets Creator Loses Trademark Dispute With Reddit&nbsp;&nbsp;Legal 500"
       },
       {
-        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
+        "title": "Wendy's gets the meme stock treatment after Reddit's WallStreetBets calls for a rescue - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVhBMlZkYV9lRVRuRjFzN1RCSmNHU0M0QzZRbDg5eXpGdUtrQUdWYlp4ME0tdUNYTnZtRWRvd0xkcnU3UlZoNHhIUTR2eTFoTjZPZDRGNjlVQk5jcFpYeVluQmp3UjVDVnVOSGxSTUV6UFdSeWRuWlF4cGtmNlJWRlBlZmJCR05O?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-05-14T07:00:00",
-        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
+        "published": "2026-06-24T07:00:00",
+        "description": "Wendy's gets the meme stock treatment after Reddit's WallStreetBets calls for a rescue&nbsp;&nbsp;Yahoo! Finance Canada"
       },
       {
         "title": "Wall Street Bets Rallying Markets Will Absorb Every Market Blow - Bloomberg",
@@ -1668,83 +1668,83 @@
         "description": "Wall Street Bets Rallying Markets Will Absorb Every Market Blow&nbsp;&nbsp;Bloomberg"
       },
       {
-        "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Monday; Strategy to Advance, Sandisk to Decline - marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdzctamUtZlR3dG0tRXFlMjhNYUZNbkNLWnBYSmRITkwxZ0xYSnRPanoyb1FObVFGUENfRE8wQ1JOZllVSnFGZ2diVWZqUXd1dEJnM3NOQWdxWERzYzhwckxQVTFsbldzUzg2ajNRZTE5Z2ZLcHNnRFJfYTZ0NE9BWHJfY0FnSDVxWGc3bTJQMC1CZlVHMGliVXRseDE1VE9aQ0VPYmtFVGREeUZNb0V2LWNSS2lMa1A4Z3Vnb2dRdkc1U0szZDJKWVNlX04wUXFOX1BUY2YtMWhoeS1aLWp1UQ?oc=5",
+        "title": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge - Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3NjUWZkMTlycTBlQl9XOGl2cGFFR2E2Wnh5OG9icVV5RnRIVmNZSXNRMEZWZ0tKZjhMeVlLTUZOeFpyV3hRS2tzMEFLR0NpSUF5eTBlWlFqYlpOYkdMV1RFakNWRHE4NkU0bGtyVExrWVFCMVZHNjRqdWhndmxfaTVxazBaWGZteDdNa3BwdHlxbW1NSWE5QUhmTGJBZlA5d2FuTUxpWUNmTE9DOUFLa0dSTXpTcEVtX280?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-12-07T11:57:34",
-        "description": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Monday; Strategy to Advance, Sandisk to Decline&nbsp;&nbsp;marketscreener.com"
+        "published": "2026-05-02T07:00:00",
+        "description": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge&nbsp;&nbsp;Business Insider"
       },
       {
-        "title": "r/WallStreetBets really hates the SEC\u2019s proposal to weaken quarterly reporting - TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQTNhWDlFOENfSUYzTHhCTkh2S3BHbmRpRXQ2aEF1ZEx6VW0wSGlleTFNRUJ5YWc2UXNnWS1kaTVrcjVZVUxqWjg2NklUVzdReHV4c0tUM3hseEUtRS0zYlFFYS1NalVrMG1fLU5ycG9wX3FnYWtIOTd6bDBiTngzeVdLSXpUVGVyX3BDYkNIX0pPb1BzaDNaTkRvUG5vQTREYVBJYTVZMjFUdE0wRUVlX2tB?oc=5",
+        "title": "EDITORIAl/Wall Street bets on Madison County - Madison County Journal",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEtDTkRydHNibW0zYldXVktvMjZVdzI5MldHZ0NWNjlfZWFnX3lKSG5qV1hhT2kwc2xfdjRwcGUyWmNXVHR1enBQblQ5c3I1OG9Rb2lIb3h4ZzdPSWYySnVwZnVMM0RQQXhLYThPT3U0a3J3Nk1BWnpBZmRPM0NKQm5kcW5YN1g3TkMxZXJrV0MwbDJnNnE0YlRn?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-05-13T07:00:00",
-        "description": "r/WallStreetBets really hates the SEC\u2019s proposal to weaken quarterly reporting&nbsp;&nbsp;TechCrunch"
+        "published": "2026-11-18T08:00:00",
+        "description": "EDITORIAl/Wall Street bets on Madison County&nbsp;&nbsp;Madison County Journal"
       },
       {
-        "title": "Wall Street Lunch: Wendy's Joins Meme-Stock Mania After WallStreetBets Push - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbGwyX1pNYkNqOWNhbEdsdUd5WGVvOGdUX2FaX1pobHBSd0tPTkJTb2VPcmdkQmExS2l1UHpnWDBDNlRKOU5URXh5eHZKRmVvNW4tVnJCc25XeDVLT3pmT1Vsb2o0QU8zb1VFT1ZxYS1SampnbFczTVVBMGFKUGl1VktNQnpQcS1malJ6TC1DQlNoVGpiNUtwRHM3a2RwSFAteWRYSVRKREpyM1Qtek0wbDB1bF8?oc=5",
+        "title": "Social Buzz: Wallstreetbets Stocks Decline Premarket Wednesday; Lululemon Athletica, Tesla to Open Lower - marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNHBWYVpFcERxOXFkRE1fWW44S2tOdGNXSElqYTRobEo3bjRrekhsdUZwdlcyRkgtYzJFZUJENEdLWU83XzJDbldFRnVMSnJiT1pnT3o4NWVSX3NOa3FCcUQwb2RScFdHSXN6X3hwc0NvbXQ3ekl5ZnpNdFlUYUt1eDJlS3ZfcmhXREhsZ1BqVFoyMEQ3eHRGa0F6QjUwZERja1VhRFVMN0VrdE1obkt0ZTREaVhtOGNtZEs4Y3pWSkV3WDE5OXk3cnJrWnhJSGx3bU5Lek1HOVUwWXh1OFhxcHQ1VWw?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-06-24T07:00:00",
-        "description": "Wall Street Lunch: Wendy's Joins Meme-Stock Mania After WallStreetBets Push&nbsp;&nbsp;Seeking Alpha"
+        "published": "2026-12-09T11:45:10",
+        "description": "Social Buzz: Wallstreetbets Stocks Decline Premarket Wednesday; Lululemon Athletica, Tesla to Open Lower&nbsp;&nbsp;marketscreener.com"
       }
     ]
   },
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 6993.5,
-      "change": -59.5,
-      "change_percent": -0.84,
+      "price": 6995.0,
+      "change": -58.0,
+      "change_percent": -0.82,
       "name": "E-Mini S&P 500 Dec 26"
     },
     {
       "symbol": "NQ=F",
-      "price": 25683.25,
-      "change": -331.75,
-      "change_percent": -1.28,
+      "price": 25692.5,
+      "change": -322.5,
+      "change_percent": -1.24,
       "name": "Nasdaq 100 Dec 26"
     },
     {
       "symbol": "YM=F",
-      "price": 48839.0,
-      "change": -345.0,
-      "change_percent": -0.7,
+      "price": 48860.0,
+      "change": -324.0,
+      "change_percent": -0.66,
       "name": "Mini Dow Jones Indus.-$5 Dec 26"
     },
     {
       "symbol": "RTY=F",
-      "price": 2631.8,
-      "change": -23.3,
-      "change_percent": -0.88,
+      "price": 2633.4,
+      "change": -21.7,
+      "change_percent": -0.82,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 77.98,
-      "change": -3.93,
-      "change_percent": -4.8,
+      "price": 77.76,
+      "change": -4.15,
+      "change_percent": -5.07,
       "name": "Crude Oil Jan 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3741.3,
-      "change": -4.5,
-      "change_percent": -0.12,
+      "price": 3744.7,
+      "change": -1.1,
+      "change_percent": -0.03,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 43.65,
-      "change": -0.25,
-      "change_percent": -0.58,
+      "price": 43.71,
+      "change": -0.19,
+      "change_percent": -0.44,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1287.3,
-      "change": -15.9,
-      "change_percent": -1.22,
+      "price": 1288.0,
+      "change": -15.2,
+      "change_percent": -1.17,
       "name": "Platinum Jan 27"
     },
     {
@@ -1756,9 +1756,9 @@
     },
     {
       "symbol": "NG=F",
-      "price": 4.03,
-      "change": 0.06,
-      "change_percent": 1.41,
+      "price": 4.02,
+      "change": 0.05,
+      "change_percent": 1.21,
       "name": "Natural Gas Jan 27"
     }
   ],

@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-11T17:08:50.882781",
-  "summary": "Key topics today:\n- - Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning (r/HackerNews, 201 pts)\n- - OpenFace \u2013 A permanent archive for open-source AI models (r/HackerNews, 201 pts)\n- - GPT-6.3 Astra (r/HackerNews, 101 pts)\n- - Dario Amodei wants to destroy open LLMs through the TRACE Act? (r/HackerNews, 101 pts)\n- - Is your son an open source AI hacker? (r/HackerNews, 101 pts)",
+  "timestamp": "2026-12-11T17:16:21.668244",
+  "summary": "Key topics today:\n- - OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task (r/HackerNews, 301 pts)\n- - Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning (r/HackerNews, 201 pts)\n- - OpenFace \u2013 A permanent archive for open-source AI models (r/HackerNews, 201 pts)\n- - GPT-6.3 Astra (r/HackerNews, 101 pts)\n- - Dario Amodei wants to destroy open LLMs through the TRACE Act? (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "watch",
       "asset": "SOL",
-      "price": 56.85,
-      "change": -3.3,
+      "price": 56.83,
+      "change": -3.41,
       "category": "crypto",
-      "text": "SOL -3.3% @ $56.85"
+      "text": "SOL -3.4% @ $56.83"
     },
     {
       "type": "watch",
       "asset": "XRP",
-      "price": 0.772515,
-      "change": -2.06,
+      "price": 0.771325,
+      "change": -2.15,
       "category": "crypto",
       "text": "XRP -2.1% @ $0.77"
     },
@@ -41,9 +41,25 @@
       "change": -17.88,
       "category": "stock",
       "text": "GME -17.9% drop @ $20.80"
+    },
+    {
+      "type": "watch",
+      "asset": "AI SECTOR",
+      "price": null,
+      "change": null,
+      "category": "sentiment",
+      "text": "AI sector chatter up \u2014 watch NVDA, MSFT, TAO"
     }
   ],
   "reddit": [
+    {
+      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+      "subreddit": "HackerNews",
+      "score": 301,
+      "comments": 0,
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "created": ""
+    },
     {
       "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
       "subreddit": "HackerNews",
@@ -77,6 +93,14 @@
       "created": ""
     },
     {
+      "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
+      "subreddit": "HackerNews",
+      "score": 101,
+      "comments": 0,
+      "url": "https://github.com/arnaudsm/Relecture",
+      "created": ""
+    },
+    {
       "title": "Is your son an open source AI hacker?",
       "subreddit": "HackerNews",
       "score": 101,
@@ -107,105 +131,89 @@
       "comments": 0,
       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "created": ""
-    },
-    {
-      "title": "Portable Markdown \u2013 A PDF Alternative",
-      "subreddit": "HackerNews",
-      "score": 1,
-      "comments": 0,
-      "url": "https://portablemarkdown.com",
-      "created": ""
-    },
-    {
-      "title": "Crush v1.0.0",
-      "subreddit": "HackerNews",
-      "score": 1,
-      "comments": 0,
-      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-11T22:08:41.829810",
+    "timestamp": "2026-12-11T22:16:10.506718",
     "prices": [
       {
         "name": "Bittensor",
         "symbol": "TAO",
-        "price": 145.52,
-        "change_24h": -0.11,
-        "market_cap": 1707499699
+        "price": 145.01,
+        "change_24h": -0.25,
+        "market_cap": 1701419631
       },
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "price": 46712,
-        "change_24h": -1.36,
-        "market_cap": 940054037439
+        "price": 46571,
+        "change_24h": -1.72,
+        "market_cap": 937193008623
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "price": 1443.35,
-        "change_24h": -1.14,
-        "market_cap": 176530297155
+        "price": 1439.22,
+        "change_24h": -1.5,
+        "market_cap": 176007973953
       },
       {
         "name": "Tether",
         "symbol": "USDT",
-        "price": 0.999338,
-        "change_24h": -0.02,
-        "market_cap": 171784697165
+        "price": 0.999367,
+        "change_24h": -0.01,
+        "market_cap": 171784522186
       },
       {
         "name": "USDC",
         "symbol": "USDC",
-        "price": 0.999727,
-        "change_24h": 0.0,
-        "market_cap": 69469434279
+        "price": 0.999799,
+        "change_24h": 0.01,
+        "market_cap": 69472255194
       },
       {
         "name": "BNB",
         "symbol": "BNB",
-        "price": 443.25,
-        "change_24h": 0.06,
-        "market_cap": 58295384550
+        "price": 441.59,
+        "change_24h": -0.38,
+        "market_cap": 58072473939
       },
       {
         "name": "XRP",
         "symbol": "XRP",
-        "price": 0.772515,
-        "change_24h": -2.06,
-        "market_cap": 49245600316
+        "price": 0.771325,
+        "change_24h": -2.15,
+        "market_cap": 49169328478
       },
       {
         "name": "Solana",
         "symbol": "SOL",
-        "price": 56.85,
-        "change_24h": -3.3,
-        "market_cap": 33776482282
+        "price": 56.83,
+        "change_24h": -3.41,
+        "market_cap": 33766940569
       },
       {
         "name": "Figure Heloc",
         "symbol": "FIGR_HELOC",
         "price": 1.003,
-        "change_24h": -0.72,
-        "market_cap": 28080840676
+        "change_24h": -0.62,
+        "market_cap": 28080378741
       },
       {
         "name": "TRON",
         "symbol": "TRX",
-        "price": 0.268118,
-        "change_24h": -0.48,
-        "market_cap": 25494260838
+        "price": 0.268028,
+        "change_24h": -0.61,
+        "market_cap": 25484660241
       },
       {
         "name": "Hyperliquid",
         "symbol": "HYPE",
-        "price": 59.45,
-        "change_24h": -1.87,
-        "market_cap": 14123103823
+        "price": 59.71,
+        "change_24h": -1.34,
+        "market_cap": 14184818705
       }
     ],
     "news": [
@@ -421,16 +429,16 @@
       "description": "ABC News\u2019 Chris Connelly shares a refresher as fans await the release of the highly-anticipated \u201cAvengers: Doomsday.\u201d"
     },
     {
-      "title": "Police respond to Milwaukee shooting, mayor's office says possibly 'multiple victims'",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+      "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
       "source": "Npr",
       "category": "npr",
       "published": "Fri, 11 Dec 2026 ",
-      "description": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims,\" according to the mayor's office."
+      "description": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead."
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-11T22:08:17.824302",
+    "timestamp": "2026-12-11T22:15:43.370877",
     "trending": [
       {
         "symbol": "RH",
@@ -966,7 +974,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-11T22:08:38.112312",
+    "timestamp": "2026-12-11T22:16:06.134611",
     "items": [
       {
         "symbol": "SPX",
@@ -1000,26 +1008,26 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7081.75,
-        "change": 0.41,
+        "price": 7082.75,
+        "change": 0.42,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 26347.0,
+        "price": 26348.25,
         "change": 1.28,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 49107.0,
-        "change": -0.16,
+        "price": 49102.0,
+        "change": -0.17,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2649.1,
-        "change": -0.23,
+        "price": 2650.2,
+        "change": -0.18,
         "type": "future"
       },
       {
@@ -1030,68 +1038,68 @@
       },
       {
         "symbol": "GC=F",
-        "price": 3754.0,
-        "change": 0.22,
+        "price": 3753.4,
+        "change": 0.2,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 43.9,
-        "change": 0.0,
+        "price": 43.88,
+        "change": -0.04,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1290.5,
-        "change": -0.97,
+        "price": 1290.3,
+        "change": -0.99,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 911.5,
-        "change": 1.2,
+        "price": 912.0,
+        "change": 1.25,
         "type": "future"
       },
       {
         "symbol": "NG=F",
         "price": 4.0,
-        "change": 0.63,
+        "change": 0.68,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 145.64,
-        "change": 0.03,
+        "price": 144.97,
+        "change": -0.25,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 46659,
-        "change": -1.54,
+        "price": 46571,
+        "change": -1.66,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1442.21,
-        "change": -1.33,
+        "price": 1439.22,
+        "change": -1.45,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 56.92,
-        "change": -3.32,
+        "price": 56.83,
+        "change": -3.31,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.18,
-        "change": -1.14,
+        "price": 7.16,
+        "change": -1.32,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.66,
-        "change": 0.43,
+        "price": 5.64,
+        "change": 0.14,
         "type": "crypto"
       },
       {
@@ -1158,19 +1166,9 @@
   },
   "business": [
     {
-      "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14MzhQTWlUM20xX2s0bWU1M0xCNWpMTEhqcjVtSFliM25NODRnU1NxbzF1SnBDWTRnS053elV1WjcwWFh0OFFRbGZZYk1DMUtPaWJ5ZnNITG5kZi1acTZVZFBNTlVTaWZJNlZFU2p2bnQ2TUdyT1VmM2V4WU7SAYIBQVVfeXFMT2UzODhTMEZlMG0yT0pFZEl6NThseDV0UlllU2NIZ2Y4bzZKV0hST3VBTXJNaG4tXzZCUVBxMlQyRTNraFhZLWdUYm80Vmdrd1FMUEZVQV9wNFR4cmJtUTdEQnNZSV9ibDNLeHN6ZkhnSFJWendCZUdwd0NxQWFXR0ktQQ?oc=5",
-      "source": "CNBC",
-      "category": "business",
-      "published": "Fri, 11 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Jensen Huang had another bad day in Congress",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1ZwcHN0N0hvMU05MDRRTWpxU0VNRV8wV0IxN1MtNy1ZeHpXRUp6Ulo5YVRfaWxNZUpiU0hMZ2Rkc1pHVmZSSDBQdHZMbmhhQk54VlREOC1fc0RBN1dha1RNWTRVWGdnRzBXZVNtN0RsaGRjd0EwVWNYUkpSNVRNNVBBMHcyUQ?oc=5",
-      "source": "TechCrunch",
+      "title": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZyaWdUblJIMVV3WFk4ZGM5Rkx6Q3lvSzV3T0Y0SUNDZkJPRkJaeXBlb2FhVUhuMTdSUExHelFjNmRlXzhHNXN6RGpHSnlEMUhhU09DbUhuQnZaOTZyOUpuZURWcGVXRVFELTRzRXl0WngtY3Vvcy1NWFUwbEh3eExyQTBOZEg0ckZEb245R2FBN2h4cHc?oc=5",
+      "source": "AP News",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
       "description": "",
@@ -1188,9 +1186,9 @@
       "author": ""
     },
     {
-      "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW9rS3ljc3hfdUIxRlF0X2lVLWo3WXByLVlmNXhkU1JIZUZ2VkE2NzBUSFdPaFVHa2IyajdXMlRwZ245enJyUXFjN0l2TDN0a3ZRSnFVNF9KM1U0ZmFncE1kcklwSjJZMXgzdGlzZl84MDkyNzlrUG1kZU1IeV9TZzNlbW5fbzNpVDZ6cDJIbjNlR2p5dFBQcjB6clduRXp6enR0UHYxMk1XNl83UndSMg?oc=5",
-      "source": "AP News",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1ZwcHN0N0hvMU05MDRRTWpxU0VNRV8wV0IxN1MtNy1ZeHpXRUp6Ulo5YVRfaWxNZUpiU0hMZ2Rkc1pHVmZSSDBQdHZMbmhhQk54VlREOC1fc0RBN1dha1RNWTRVWGdnRzBXZVNtN0RsaGRjd0EwVWNYUkpSNVRNNVBBMHcyUQ?oc=5",
+      "source": "TechCrunch",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
       "description": "",
@@ -1198,7 +1196,27 @@
       "author": ""
     },
     {
-      "title": "Wall St bounces back as oil price slump powers AI recovery",
+      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVo1MGp2aXRMUDFWdDVORUhhZkFvS29yRE1xN2c0TV9SN0U0dkNReU5CaFlraDdDOGMxb3VYOENtcVlxWlRzOU5LUnI1dHlRQVZ5ank1RFAxWDMyY3hWMmg3YTNLa2lhNGlud09TT2J4TG9HN25fQndqREZEUFM1NjlGSzNtZ2dTUTVKSmtQcUlqTFl4T2JDUmYtSHphOG9Rc3c?oc=5",
+      "source": "The New York Times",
+      "category": "business",
+      "published": "Fri, 11 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next.",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bTBON3JMTlZuZk5KUzUyQTdvYkxHQTcyLTY2cVZmVzRiLWdkYWF6QnlIUWYwSE5aeUNKZV84MVhsb3BZa1Q3MVJBQnZ4ZHVwbDNrQ29VckxMeDI4RjdIaEpmWVRaT2FQRUdnWkdmMzdDNjQz?oc=5",
+      "source": "Barron's",
+      "category": "business",
+      "published": "Fri, 11 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
       "source": "Reuters",
       "category": "business",
@@ -1208,21 +1226,11 @@
       "author": ""
     },
     {
-      "title": "Introducing GPT\u20116.3 Astra",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV25STVpBRlIzQW9qQzg0MGhuVUxhZ3pGQjJJS05UMHFxYWVZMWdWcW5tZ19yejBMLTc1dXdtcUR6dy1FWElWTXJBVjJ5TTBSOG5PZ25hbVdOSW5hVk1kMQ?oc=5",
-      "source": "OpenAI",
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
+      "source": "CNBC",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "New York City takes aim at how Amazon delivers your packages. Will other cities follow?",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZndfUm1BQ1ZWa3FTMjhPLWdqVjVIWDFkOWpPV3RYcTZZa042VV96ZUdNRTN2TWVlS25DRXBRV1ZwaDFPM2V5YVZIUUVQdFJ4UjVieUppY1JGaDlEa0NmZk45S2VNcG1CWlZxNjJMWV9EQ2cwbzFRczlrakd2Qy13MlhLZEpGTnRiQ0FwZFZZS0FSbXY0?oc=5",
-      "source": "CBS News",
-      "category": "business",
-      "published": "Thu, 10 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1240,9 +1248,9 @@
   ],
   "tech_business": [
     {
-      "title": "House House Co-Founder Says To Cancel Game Pass Subscription, Boycott Xbox During Big Walk Acceptance Speech",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3h3em4zX3VhUko2cWtEWXdxa1V1MlV4ZTNma1dMZFV0emNMeXJFWEVMSnk4dDR3c1JrLUcxeEtkekYwUVRPeG1sdG5zMWtlemd1cTdGc0NUYXllR254QzlBNWNwRENZOE1nWHhxRGJxVldqNU8yTnAxRVZDeFN4eWVQSnVTLVNvdEh3NDFjc1NIbFd2cE1PNEoxTXJxYVlXaGwtcHBZTkx1OGU2ajdpejhDR0pwcjdG?oc=5",
-      "source": "Game Informer",
+      "title": "Google says you need these updates to use Android Auto redesign, no widgets yet",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSHNzQnZUd3pRVXg0c2tadzNFS0VJSjdJa2Mzd1J3am9nRUlaM0g5a0xObGRQbVhoLTVJam9ES2RqMWh2NC1fLVlkVFcwaW0zMmtfcm50dTd5Q0h6ODBUcUtxRlJBS3ZRYzRPSERtVHd4SC1fbTBCZGROR2M3MHIyNElhdw?oc=5",
+      "source": "9to5Google",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
       "description": "",
@@ -1260,9 +1268,9 @@
       "author": ""
     },
     {
-      "title": "Google says you need these updates to use Android Auto redesign, no widgets yet",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSHNzQnZUd3pRVXg0c2tadzNFS0VJSjdJa2Mzd1J3am9nRUlaM0g5a0xObGRQbVhoLTVJam9ES2RqMWh2NC1fLVlkVFcwaW0zMmtfcm50dTd5Q0h6ODBUcUtxRlJBS3ZRYzRPSERtVHd4SC1fbTBCZGROR2M3MHIyNElhdw?oc=5",
-      "source": "9to5Google",
+      "title": "Here's Every Announcement From The Game Awards 2026, From BioShock Memento Mori To New Armored Core And More",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0l4WjAzSS0wbFhRa1J6VENkOHJJZ3VOUXNESENIcktqeENWS19WOE94VTg1RWd6YjItWU1XNktjdW1lS0lRVE9LZHg3d191SWVKQ3gxSXhYcXNJN3BHMjllOHFSLTRmRGt6alNSc0dhYUVrOTdNbmxtbURweGd6MFhNZFN6ZERqZnFFUXV5TEQ2OVZiMDNRYlZPdTkzT1gweEw0MUxOVUhibTB3VjVvUDZTZjJkVnBhQS1PN3hn?oc=5",
+      "source": "Game Informer",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
       "description": "",
@@ -1270,9 +1278,9 @@
       "author": ""
     },
     {
-      "title": "The Game Awards 2026 big announcements: 'The Witcher IV' date, new 'BioShock,' and remakes galore",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0FxYWFMTUJlYi1uRjhkcU9qeURQNElVakE0cEZaR2xYQy1BbDFNRW9tRXZGUWJwSUYzQ1VpY1pqTjlRR3RsbUw5Y1FqZ0ozS0lSSEtlSVVBcXNyTWc3TnVsRkNKdWhETFR0ZVFSWjRTNnFsZmdHcXh0VC1CUkFwc3d1RkNNcGtETFA3eGtpVWNLRlMz?oc=5",
-      "source": "Mashable",
+      "title": "The AirPods Custom EQ Is Simple. Apple Says That's Exactly What Users Wanted",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIX0llRVB6ZE52ajVnM2ZqamVSd1I2LTdzVlNsNEk5UmE5V2FIWFRSVzllY1kzWHJxc0VNZnotYUtLYkJ3VUJQYUE2RGJVRWktMUx6ZVBmSnJhMWRkeWNTRDEzbUZjeEF2M3ZDZm5qYnZRbl9NUWtmVA?oc=5",
+      "source": "Engadget",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
       "description": "",
@@ -1300,9 +1308,9 @@
       "author": ""
     },
     {
-      "title": "Google Intelligent Eyewear Review: The Best Vessel For Gemini Yet",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00V2FTcGFmSnJ3SFVHQXdDeUpGd3JqZjB0aExSQ2hRU3B1UEM0SEtaX0dnMG9aMEZnMmt2YjJ1X2J0bjVSWWFaNkphSkw1NXdrQmxZbGkwazJDbVJaOXdldHgyWHA3bzBib1ZOSWpMUFpCZjFVMkE?oc=5",
-      "source": "Engadget",
+      "title": "The \u2018GTA 6 Online\u2019 Release Date Is Further Than You Think, Report Says",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3FpbGUyR0lGblFVOW5zZ3JSNzlzY2Y2YXJfY1NKMnZ5cXpDWHg4Ylo5SlBiNVRXc1BCb3ZNS1FRMjRBYkw5T0twZDJVN1BfSTFJclJqQUR3ajFlc2M3SVZxNk9veGRsMGRKYkl6bXQ1V3dpSTJRSVFhYXYtYTFySm5rT2FmcFhIQjZQRzFpbk9tQ25DRkI2S1FLX0xYREhfc2R5SzhjanF6b1dtTUR6dnZjNGcwUDRpNXc?oc=5",
+      "source": "Forbes",
       "category": "business",
       "published": "Thu, 10 Dec 2026 ",
       "description": "",
@@ -1310,11 +1318,11 @@
       "author": ""
     },
     {
-      "title": "Why I didn\u2019t miss CarPlay while driving the Rivian R2",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYjRRMGJpV3VEeXNXUFA0SU5SUURQbGxwY0xvSmh5V09xaEJrbGVmYW9jOG5MVHBzLWxmUXJRdFNwbFhzQzFYTndPREN2eHIwek5tUEg2b04yVlRJUjFobWFqOEVZRHJXX0tCcThSWTl5YWNoNlBSQWFvenoyWnZ0aFh6cFNUYmJzOUR3RXU5S2dra192?oc=5",
-      "source": "Ars Technica",
+      "title": "Google Intelligent Eyewear Review: Meta's First Formidable Rival",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWVqT0VIR3VqTmZlZ3pWX1J4VTVESDlYbnZKZ1FGMExhWFE4N0FrQld5ZktLTEJLZWg1OXktVl9Ld0ZLQWxhOGdVdVNHVlpzdF9XWTJ0MTdHOEZZZ2JmdWFkZ0VhWmU4QXh3TkNxNEdlcTVjRXU1c1Zoc0xCRDVmRDVZWDJHZTVCbkJNend5aGp4MFZINmhZbTVJN0I0RGZOTXc?oc=5",
+      "source": "Gizmodo",
       "category": "business",
-      "published": "Fri, 11 Dec 2026 ",
+      "published": "Thu, 10 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1538,7 +1546,7 @@
     "changePercent": 1.28,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Fri 11 Dec: 26,312.85, up +1.28% -- BULLISH. RSI 59.1 building, MACD bullish, strong +1.28% move. Counter: price below SMA20. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-11T17:08:48.702209"
+    "timestamp": "2026-12-11T17:16:18.298699"
   },
   "sticky": {
     "cnbc": [
@@ -1564,10 +1572,17 @@
         "description": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and said he won't agree to move government funding without a vote on his measure."
       },
       {
+        "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+        "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+        "source": "CNBC",
+        "published": "2026-12-11T14:46:51",
+        "description": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls."
+      },
+      {
         "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
         "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
         "source": "CNBC",
-        "published": "2026-12-11T21:58:22",
+        "published": "2026-12-11T22:09:05",
         "description": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices."
       },
       {
@@ -1590,13 +1605,6 @@
         "source": "CNBC",
         "published": "2026-12-11T19:52:02",
         "description": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas."
-      },
-      {
-        "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-        "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-        "source": "CNBC",
-        "published": "2026-12-11T12:59:15",
-        "description": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people."
       }
     ],
     "yahoo_finance": [],
@@ -1624,18 +1632,18 @@
         "description": "Wendy's gets the meme stock treatment after Reddit's WallStreetBets calls for a rescue&nbsp;&nbsp;Yahoo! Finance Canada"
       },
       {
+        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-05-14T07:00:00",
+        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
+      },
+      {
         "title": "WallStreetBets Creator Loses Trademark Dispute With Reddit - Legal 500",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRURpWE5aMFA5TUItam41MWVnNkpQbTFucnNLUUgwM0VsSWZwRUprMndHWXVLRm5zcjRVdldlVTA0WmlXYzdOOHlEWHF2c29PM204VWZJV0FkSmpTMmlOVzBVR202cTNyY2ZDUVVuNm5fUVgxeGJja1RZcHhWenVtdlQ2MG5RdldWZUlFZ3VvVHhtR3dPLVd0a245MlQ4eUZGbTVHZ1hUUjVBYW9pQXFFNFhkOTFTTzNqZy1xLTY3SXFXd1NmVkQwTFhwMzU?oc=5",
         "source": "r/wallstreetbets",
         "published": "2026-09-23T06:20:46",
         "description": "WallStreetBets Creator Loses Trademark Dispute With Reddit&nbsp;&nbsp;Legal 500"
-      },
-      {
-        "title": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge - Business Insider",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3NjUWZkMTlycTBlQl9XOGl2cGFFR2E2Wnh5OG9icVV5RnRIVmNZSXNRMEZWZ0tKZjhMeVlLTUZOeFpyV3hRS2tzMEFLR0NpSUF5eTBlWlFqYlpOYkdMV1RFakNWRHE4NkU0bGtyVExrWVFCMVZHNjRqdWhndmxfaTVxazBaWGZteDdNa3BwdHlxbW1NSWE5QUhmTGJBZlA5d2FuTUxpWUNmTE9DOUFLa0dSTXpTcEVtX280?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-05-02T07:00:00",
-        "description": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge&nbsp;&nbsp;Business Insider"
       },
       {
         "title": "Wall Street Is Betting on a 19% S&P 500 Rally in 2027\u2014Even as the Fed Signals More Rate Hikes - Latin Times",
@@ -1645,25 +1653,11 @@
         "description": "Wall Street Is Betting on a 19% S&P 500 Rally in 2027\u2014Even as the Fed Signals More Rate Hikes&nbsp;&nbsp;Latin Times"
       },
       {
-        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
+        "title": "Wall Street Bets Rallying Markets Will Absorb Every Market Blow - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRWlGa2VFZEtfUjBPVDJKZUVxOHUtTDVqN21tVTNyWHdscnR6YVExWTFGU0htYjBDZDltUVBCVkpNT0oyaWZsd01Xc2hDeUU4cDdmb0hBY0Q2dnRGUmYzMGY5c2psLUx5ckNmdFJPX2lpa3plRF8yTEtYak1tOURwMEFRZ1gxeUpuYTdRbVoyQWpZOEdOQTZnRjNObGMxY0lobHZpLUJWMi01dGJCVEJtRUdpUXE?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-05-14T07:00:00",
-        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
-      },
-      {
-        "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQ1JoX0VmOWhhZ3l5YVRuNWtZZFd0bzc3SGhlc1d6RjlNN1EySnJKTC1Wc1BYbS1CRkIwUmh0Zzhrc1pfUlBQT0R1ZDY0RXJDQjAweWdmMHhUdXBXeEktbGNUdnNDZ19BZENLVlJQQQ?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-11-07T08:00:00",
-        "description": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers&nbsp;&nbsp;Gayety"
-      },
-      {
-        "title": "Wendy\u2019s Stock Climbs 30% as WallStreetBets Targets a GameStop Repeat - BeInCrypto",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Hdk82YkxIR0pXYTE5bTM3NDZrUWVXbl9mLWxxSXlIQkpSbDFOVUtUYXRlSTVhSVUtMkVvWkQ2VFN6NERVVFFfSk5MR2U1UUg1TEhzeDhOWkwtMG91TWF5UThXZU84Ulp1aE1IemZVTEFKdw?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-06-24T07:00:00",
-        "description": "Wendy\u2019s Stock Climbs 30% as WallStreetBets Targets a GameStop Repeat&nbsp;&nbsp;BeInCrypto"
+        "published": "2026-07-02T07:00:00",
+        "description": "Wall Street Bets Rallying Markets Will Absorb Every Market Blow&nbsp;&nbsp;Bloomberg"
       },
       {
         "title": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; AMD, Micron Technology to Advance - marketscreener.com",
@@ -1671,36 +1665,50 @@
         "source": "r/wallstreetbets",
         "published": "2026-12-08T11:36:47",
         "description": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; AMD, Micron Technology to Advance&nbsp;&nbsp;marketscreener.com"
+      },
+      {
+        "title": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge - Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3NjUWZkMTlycTBlQl9XOGl2cGFFR2E2Wnh5OG9icVV5RnRIVmNZSXNRMEZWZ0tKZjhMeVlLTUZOeFpyV3hRS2tzMEFLR0NpSUF5eTBlWlFqYlpOYkdMV1RFakNWRHE4NkU0bGtyVExrWVFCMVZHNjRqdWhndmxfaTVxazBaWGZteDdNa3BwdHlxbW1NSWE5QUhmTGJBZlA5d2FuTUxpWUNmTE9DOUFLa0dSTXpTcEVtX280?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-05-02T07:00:00",
+        "description": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge&nbsp;&nbsp;Business Insider"
+      },
+      {
+        "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQ1JoX0VmOWhhZ3l5YVRuNWtZZFd0bzc3SGhlc1d6RjlNN1EySnJKTC1Wc1BYbS1CRkIwUmh0Zzhrc1pfUlBQT0R1ZDY0RXJDQjAweWdmMHhUdXBXeEktbGNUdnNDZ19BZENLVlJQQQ?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-11-07T08:00:00",
+        "description": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers&nbsp;&nbsp;Gayety"
       }
     ]
   },
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7082.25,
-      "change": 29.25,
-      "change_percent": 0.41,
+      "price": 7082.75,
+      "change": 29.75,
+      "change_percent": 0.42,
       "name": "E-Mini S&P 500 Dec 26"
     },
     {
       "symbol": "NQ=F",
-      "price": 26346.0,
-      "change": 331.0,
-      "change_percent": 1.27,
+      "price": 26348.25,
+      "change": 333.25,
+      "change_percent": 1.28,
       "name": "Nasdaq 100 Dec 26"
     },
     {
       "symbol": "YM=F",
-      "price": 49106.0,
-      "change": -78.0,
-      "change_percent": -0.16,
+      "price": 49102.0,
+      "change": -82.0,
+      "change_percent": -0.17,
       "name": "Mini Dow Jones Indus.-$5 Dec 26"
     },
     {
       "symbol": "RTY=F",
-      "price": 2649.0,
-      "change": -6.1,
-      "change_percent": -0.23,
+      "price": 2650.2,
+      "change": -4.9,
+      "change_percent": -0.18,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
@@ -1712,37 +1720,37 @@
     },
     {
       "symbol": "GC=F",
-      "price": 3753.9,
-      "change": 8.1,
-      "change_percent": 0.22,
+      "price": 3753.4,
+      "change": 7.6,
+      "change_percent": 0.2,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 43.92,
-      "change": 0.01,
-      "change_percent": 0.03,
+      "price": 43.88,
+      "change": -0.02,
+      "change_percent": -0.04,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1290.6,
-      "change": -12.6,
-      "change_percent": -0.97,
+      "price": 1290.3,
+      "change": -12.9,
+      "change_percent": -0.99,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 911.5,
-      "change": 10.8,
-      "change_percent": 1.2,
+      "price": 912.0,
+      "change": 11.3,
+      "change_percent": 1.25,
       "name": "Palladium Mar 27"
     },
     {
       "symbol": "NG=F",
       "price": 4.0,
       "change": 0.03,
-      "change_percent": 0.65,
+      "change_percent": 0.68,
       "name": "Natural Gas Jan 27"
     }
   ],

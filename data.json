@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T15:01:21.680662",
+  "timestamp": "2026-12-12T15:10:54.144551",
   "summary": "Key topics today:\n- - Search smuggling: AI rigs its research to prove its point (r/HackerNews, 101 pts)\n- - GPT-6.3 Astra (r/HackerNews, 101 pts)\n- - The abc conjecture [pdf] (r/HackerNews, 1 pts)\n- - TableTop-Beamer: Atmospheric projection mapping for tabletop board games (r/HackerNews, 1 pts)\n- - MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more (r/HackerNews, 1 pts)",
   "signals": [
     {
@@ -36,19 +36,19 @@
     },
     {
       "type": "sell",
-      "asset": "PFG",
-      "price": 89.64,
-      "change": -16.59,
-      "category": "stock",
-      "text": "PFG -16.6% drop @ $89.64"
-    },
-    {
-      "type": "sell",
       "asset": "MSTR",
       "price": 60.16,
       "change": -14.18,
       "category": "stock",
       "text": "MSTR -14.2% drop @ $60.16"
+    },
+    {
+      "type": "sell",
+      "asset": "BLNK",
+      "price": 5.38,
+      "change": -13.78,
+      "category": "stock",
+      "text": "BLNK -13.8% drop @ $5.38"
     }
   ],
   "reddit": [
@@ -109,19 +109,11 @@
       "created": ""
     },
     {
-      "title": "QEMU is wasting your time",
+      "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
       "subreddit": "HackerNews",
       "score": 1,
       "comments": 0,
-      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-      "created": ""
-    },
-    {
-      "title": "I looked at 767 YC startups",
-      "subreddit": "HackerNews",
-      "score": 1,
-      "comments": 0,
-      "url": "https://chrystianschutz.com/blog/yc-767-startups/",
+      "url": "https://github.com/victorcarrico/oiapeda",
       "created": ""
     },
     {
@@ -131,12 +123,20 @@
       "comments": 0,
       "url": "https://github.com/dadanobel/ptolemy",
       "created": ""
+    },
+    {
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "subreddit": "HackerNews",
+      "score": 1,
+      "comments": 0,
+      "url": "https://github.com/plainprince/pwb",
+      "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-12T20:01:11.570955",
+    "timestamp": "2026-12-12T20:10:26.407751",
     "prices": [
       {
         "name": "Bittensor",
@@ -438,21 +438,21 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-12T20:00:43.241703",
+    "timestamp": "2026-12-12T20:10:00.926178",
     "trending": [
-      {
-        "symbol": "PFG",
-        "price": 89.64,
-        "change": -17.83,
-        "change_percent": -16.59,
-        "name": "Principal Financial Group Inc"
-      },
       {
         "symbol": "BLNK",
         "price": 5.38,
         "change": -0.86,
         "change_percent": -13.78,
         "name": "Blink Charging Co."
+      },
+      {
+        "symbol": "MPT",
+        "price": 1.77,
+        "change": -0.11,
+        "change_percent": -5.85,
+        "name": "Medical Properties Trust, Inc."
       },
       {
         "symbol": "SHOP",
@@ -469,17 +469,24 @@
         "name": "Jabil Inc."
       },
       {
-        "symbol": "VFIAX",
-        "price": 653.54,
-        "change": -17.68,
-        "change_percent": -2.63,
-        "name": "Vanguard 500 Index Fd Admiral S"
+        "symbol": "KO",
+        "price": 94.18,
+        "change": -1.9,
+        "change_percent": -1.98,
+        "name": "Coca-Cola Company (The)"
+      },
+      {
+        "symbol": "BRK-A",
+        "price": 841420.0,
+        "change": -16897.0,
+        "change_percent": -1.97,
+        "name": "Berkshire Hathaway Inc."
       },
       {
         "symbol": "BTC-USD",
-        "price": 47760.22,
-        "change": 829.77,
-        "change_percent": 1.77,
+        "price": 47758.59,
+        "change": 828.14,
+        "change_percent": 1.76,
         "name": "Bitcoin USD"
       },
       {
@@ -491,30 +498,23 @@
       },
       {
         "symbol": "ETH-USD",
-        "price": 1463.12,
-        "change": 14.49,
-        "change_percent": 1.0,
+        "price": 1463.56,
+        "change": 14.93,
+        "change_percent": 1.03,
         "name": "Ethereum USD"
-      },
-      {
-        "symbol": "DOGE-USD",
-        "price": 0.05,
-        "change": 0.0,
-        "change_percent": 0.94,
-        "name": "Dogecoin USD"
       },
       {
         "symbol": "XRP-USD",
         "price": 0.78,
         "change": 0.01,
-        "change_percent": 0.91,
+        "change_percent": 0.9,
         "name": "XRP USD"
       },
       {
         "symbol": "SOL-USD",
-        "price": 57.63,
-        "change": 0.36,
-        "change_percent": 0.62,
+        "price": 57.55,
+        "change": 0.28,
+        "change_percent": 0.48,
         "name": "Solana USD"
       },
       {
@@ -974,7 +974,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-12T20:01:07.343623",
+    "timestamp": "2026-12-12T20:10:22.651974",
     "items": [
       {
         "symbol": "SPX",
@@ -1068,38 +1068,38 @@
       },
       {
         "symbol": "TAO",
-        "price": 148.31,
-        "change": 2.4,
+        "price": 148.06,
+        "change": 2.19,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 47787,
-        "change": 2.47,
+        "price": 47756,
+        "change": 2.53,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1463.91,
-        "change": 1.57,
+        "price": 1463.23,
+        "change": 1.67,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 57.65,
-        "change": 2.71,
+        "price": 57.58,
+        "change": 2.77,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
         "price": 7.18,
-        "change": 0.55,
+        "change": 0.52,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
         "price": 5.74,
-        "change": 1.73,
+        "change": 1.68,
         "type": "crypto"
       },
       {
@@ -1139,9 +1139,15 @@
         "type": "mover"
       },
       {
+        "symbol": "BRK-A",
+        "price": 841420.0,
+        "change": -1.97,
+        "type": "mover"
+      },
+      {
         "symbol": "BTC-USD",
-        "price": 47761.89,
-        "change": 1.77,
+        "price": 47731.3,
+        "change": 1.71,
         "type": "mover"
       },
       {
@@ -1155,26 +1161,10 @@
         "price": 7.77,
         "change": -1.4,
         "type": "mover"
-      },
-      {
-        "symbol": "ETH-USD",
-        "price": 1463.3,
-        "change": 1.01,
-        "type": "mover"
       }
     ]
   },
   "business": [
-    {
-      "title": "Why the SpaceX-Tesla merger fell apart",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZleGgtX3daTjR4NFdLME5pbWU2LVhZMmRsdXZ2c19Scm1qQWRUUnhHRzBmeld0SnJEUV9hd1N2X3BlZnZyRS1zb1V6a0thU0J5SjBubV96R3RLWWhEQUxKOVljWF9WVFBCMFozMEJFQkZYTnlicXQyb3ItSHVaQ0htaURnQQ?oc=5",
-      "source": "The Verge",
-      "category": "business",
-      "published": "Sat, 12 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
     {
       "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\"",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVGFaMlJlNU9Kd1ktSDIzQlJpZ0g0aHdaYldncnh6b1B6OGVkZzU3NXJTLXNpWkFtU1hCM3pTMWx4U1h5M2lyR2RwRWlOc3ZjYzV5T0lhdmlNblJzZ1NfajRBTFA4TFNubTNHWEo4RFZtUUNSSTRDejhTbXFLR2ZuWWNBZjdZNUhlb1BRZ09RS2JxNm51Q0U3c0xJWHhHanNrOHpHNnJPWS1ESXNnS25Ndl96UUNLcUxoYVpCTi1XYm0tb0RlVWtyU1NQZjdjNkhLdG1jcThGSjBnVWtOZzdpbVU2S1JpaWs?oc=5",
@@ -1186,9 +1176,9 @@
       "author": ""
     },
     {
-      "title": "Indiana ATC says it will not enforce federal hemp ban",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNYmI2VzlDWDNsem1fczE2cEFLUUh1SzkteXptWHBxNEI2T1dvUmFhRlBXdGxLUlJKSnF2TzRYRWcxNkdDRDhQUDJRSkhXZmFhajc4SW5yRmFTU0VlVFBTdjdrOXRzbndxS1I2TGtNdGo1RUZXN1ctQWtWSzlQcDBpb1FNdzlzN1NfaV9EbFQ0VGh1N0hNWWZQSTl5SXhfVFcxTjFUQXJ5TFNfOU12WmE0WEpHT1kwdEM5R1hBQllYdXJrMkZCMFUtNDBZNURyYzk3ZVlZR0lJWXpUdHZoVTRPeWlCQ1JOb1pRdFNMaGJWSW5FdlZUenc4V29IOUtodEg5NGZMOXhfYzl1NlozOUkxUEZoX0Zmc1VWT2s4Rw?oc=5",
-      "source": "WTHR",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZleGgtX3daTjR4NFdLME5pbWU2LVhZMmRsdXZ2c19Scm1qQWRUUnhHRzBmeld0SnJEUV9hd1N2X3BlZnZyRS1zb1V6a0thU0J5SjBubV96R3RLWWhEQUxKOVljWF9WVFBCMFozMEJFQkZYTnlicXQyb3ItSHVaQ0htaURnQQ?oc=5",
+      "source": "The Verge",
       "category": "business",
       "published": "Sat, 12 Dec 2026 ",
       "description": "",
@@ -1206,9 +1196,9 @@
       "author": ""
     },
     {
-      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mQlBKMFp1ZldQOWxSVjh3eWdENEZEejdjczh1NkhJMGRWZVZNc2pDdXlYS0lWMXBLN2hIUGFYMEl3MTJEajVqMm1GSVhmZUEyWWxILTFiakxaTmN4T1pRVVhFYlhMZ0pMN0VLMTJUTE9CdnRDcHFkRWh30gF_QVVfeXFMTlRiRXhqUnNDNWV2RldBS3F2WnkwejJmRi1kQXR5bzBzRGxnNGt6V3ZLZHE4LWFxRWpSNDlyYVd1Y09pZEowdF9haGhRRDF2Sml1WTVrTlFJYlNQVGF4WFpkRGJ2dVo2S1k4RjZjTldlU1ZxbUtqUFJrd19xZDhIUQ?oc=5",
-      "source": "CNBC",
+      "title": "Indiana ATC says it will not enforce federal hemp ban",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNYmI2VzlDWDNsem1fczE2cEFLUUh1SzkteXptWHBxNEI2T1dvUmFhRlBXdGxLUlJKSnF2TzRYRWcxNkdDRDhQUDJRSkhXZmFhajc4SW5yRmFTU0VlVFBTdjdrOXRzbndxS1I2TGtNdGo1RUZXN1ctQWtWSzlQcDBpb1FNdzlzN1NfaV9EbFQ0VGh1N0hNWWZQSTl5SXhfVFcxTjFUQXJ5TFNfOU12WmE0WEpHT1kwdEM5R1hBQllYdXJrMkZCMFUtNDBZNURyYzk3ZVlZR0lJWXpUdHZoVTRPeWlCQ1JOb1pRdFNMaGJWSW5FdlZUenc4V29IOUtodEg5NGZMOXhfYzl1NlozOUkxUEZoX0Zmc1VWT2s4Rw?oc=5",
+      "source": "WTHR",
       "category": "business",
       "published": "Sat, 12 Dec 2026 ",
       "description": "",
@@ -1216,9 +1206,9 @@
       "author": ""
     },
     {
-      "title": "'Just terrifying': Customers are furious about cyber incident locking down Principal retirement accounts",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSVBEWXV1NGdHUmhvWXcxQlhSbFdTeE9KWUNhTE1VZ3RjelhiMlNJbFIwWnJVMGtJOUhLNlJRUTBZYmtwejljcGN4UnpKZWZlUVQxQkk1N0dzNUJtWFEycVVZbDNlOFBTaDYzRUxLaU9YZkRuWmIyV1hMOTlGa282S1RTRHFMVjdmeERSUjdPZ25vVVc5bFR6V2ZuOWxOYTFWRm0teDVCeTB5QU0wd2c?oc=5",
-      "source": "Business Insider",
+      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mQlBKMFp1ZldQOWxSVjh3eWdENEZEejdjczh1NkhJMGRWZVZNc2pDdXlYS0lWMXBLN2hIUGFYMEl3MTJEajVqMm1GSVhmZUEyWWxILTFiakxaTmN4T1pRVVhFYlhMZ0pMN0VLMTJUTE9CdnRDcHFkRWh30gF_QVVfeXFMTlRiRXhqUnNDNWV2RldBS3F2WnkwejJmRi1kQXR5bzBzRGxnNGt6V3ZLZHE4LWFxRWpSNDlyYVd1Y09pZEowdF9haGhRRDF2Sml1WTVrTlFJYlNQVGF4WFpkRGJ2dVo2S1k4RjZjTldlU1ZxbUtqUFJrd19xZDhIUQ?oc=5",
+      "source": "CNBC",
       "category": "business",
       "published": "Sat, 12 Dec 2026 ",
       "description": "",
@@ -1236,11 +1226,21 @@
       "author": ""
     },
     {
-      "title": "Natalie Harp emailed Fed board demanding it bend to Trump. One director\u2019s response was brutal",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEdRYWoxS3h2eWlRSWtIWG5zOHlMS1huX091M1p1ckxTc0hMUmpScGkxQklsWHdYc0JuQ04xV0JrVVhKcFpQR01JdVdfbkJHQmhVVlR4cU1PZG5fTlgzWEpvZjVIalB6TzNEbXI5UDJUQUltbHYtdnNuQU9sUW1Eem80SzR4Ql9yRFVEZDlsSFIwRlZnaEMxYkJ5dG5KMVFwQ20zRUdWOHhtNVU3NER2eXVmSQ?oc=5",
-      "source": "The Independent",
+      "title": "'Just terrifying': Customers are furious about cyber incident locking down Principal retirement accounts",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSVBEWXV1NGdHUmhvWXcxQlhSbFdTeE9KWUNhTE1VZ3RjelhiMlNJbFIwWnJVMGtJOUhLNlJRUTBZYmtwejljcGN4UnpKZWZlUVQxQkk1N0dzNUJtWFEycVVZbDNlOFBTaDYzRUxLaU9YZkRuWmIyV1hMOTlGa282S1RTRHFMVjdmeERSUjdPZ25vVVc5bFR6V2ZuOWxOYTFWRm0teDVCeTB5QU0wd2c?oc=5",
+      "source": "Business Insider",
       "category": "business",
       "published": "Sat, 12 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQelJuaTc0Z3hscFR0ckxVNWhEU3hKSElEU3J3RW02ZHBvbnBXeDMtNmVCLWlmOW9HUkZOYjludm91QWlUUW80ZWs2M01COFNwUUNiWldCb3JyQm5DWmlhM1NIWTVRNzdLVVBVc0RxQWRoOUtUcDFnNVJic01zeUpnN1Nfcm5YMGVtUEx4eVVTUERqNFVBSG0tc3JuTkY?oc=5",
+      "source": "Yahoo Finance",
+      "category": "business",
+      "published": "Fri, 11 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1263,6 +1263,16 @@
       "source": "The New York Times",
       "category": "business",
       "published": "Sat, 12 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "First look: Compact Calling Cards and Nano Banana Remix in Google's Phone app",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBydFFOOGR4QTk1YjYyX3VqZzRDQnhIXzdwS0ZiWUhINXMzMjhwbjFSOGZNbFVIUVUxRG81dnJ6ZGdKS0E1am1rRUcwSUswSk9pYmRVU19FWG8yNHBuRElaeEI5aVFkVXZMR1FyZkktTEZHWHlPNGx0TkZjeWg?oc=5",
+      "source": "Android Authority",
+      "category": "business",
+      "published": "Thu, 10 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1311,16 +1321,6 @@
       "title": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That\u2019s Fine",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQzc4cDhvbmsyQWFjV3FUWXNDd1gxLWVaYW5VYzNDcHYtcDF5SFdrTnBiamFHeVRVa1FSUlZnbUxYV0VZQU42X2h4X29zN01Hd21zclc1TzFWZXRtNENFUEtqOHlBa1NoSm0zR3VXVkZPSk5mS3BrRlRHVTNrNjExRTh1bXE2a0REZ0V5M18xdVhvWTlaenFXenZwa2g?oc=5",
       "source": "Kotaku",
-      "category": "business",
-      "published": "Fri, 11 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "The AirPods Custom EQ Is Simple. Apple Says That's Exactly What Users Wanted",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIX0llRVB6ZE52ajVnM2ZqamVSd1I2LTdzVlNsNEk5UmE5V2FIWFRSVzllY1kzWHJxc0VNZnotYUtLYkJ3VUJQYUE2RGJVRWktMUx6ZVBmSnJhMWRkeWNTRDEzbUZjeEF2M3ZDZm5qYnZRbl9NUWtmVA?oc=5",
-      "source": "Engadget",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
       "description": "",
@@ -1422,34 +1422,34 @@
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude ",
-      "stars": 321722,
+      "stars": 321755,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "updated": "2026-12-12T19:00:16Z"
+      "updated": "2026-12-12T20:09:23Z"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 271019,
+      "stars": 271038,
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated": "2026-12-12T19:00:33Z"
+      "updated": "2026-12-12T19:57:31Z"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our ",
-      "stars": 219717,
+      "stars": 219726,
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated": "2026-12-12T18:53:42Z"
+      "updated": "2026-12-12T20:08:21Z"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 210332,
+      "stars": 210396,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated": "2026-12-12T19:01:05Z"
+      "updated": "2026-12-12T20:10:11Z"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
@@ -1460,60 +1460,60 @@
       "updated": "2026-12-12T18:05:11Z"
     },
     {
+      "name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile an",
+      "stars": 177560,
+      "language": "TypeScript",
+      "url": "https://github.com/stablyai/orca",
+      "updated": "2026-12-12T20:10:12Z"
+    },
+    {
       "name": "huggingface/transformers",
       "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal",
-      "stars": 169749,
+      "stars": 169752,
       "language": "Python",
       "url": "https://github.com/huggingface/transformers",
-      "updated": "2026-12-12T18:10:06Z"
+      "updated": "2026-12-12T20:07:05Z"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, ",
-      "stars": 162905,
+      "stars": 162910,
       "language": "Python",
       "url": "https://github.com/langgenius/dify",
-      "updated": "2026-12-12T19:01:25Z"
+      "updated": "2026-12-12T19:53:42Z"
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude C",
-      "stars": 160202,
+      "stars": 160222,
       "language": "Python",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "updated": "2026-12-12T18:57:59Z"
+      "updated": "2026-12-12T20:09:22Z"
     },
     {
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it",
-      "stars": 125738,
+      "stars": 125753,
       "language": "Rust",
       "url": "https://github.com/pbakaus/impeccable",
-      "updated": "2026-12-12T18:59:16Z"
+      "updated": "2026-12-12T20:04:50Z"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CL",
-      "stars": 119822,
+      "stars": 119837,
       "language": "Python",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "updated": "2026-12-12T18:58:34Z"
+      "updated": "2026-12-12T20:06:16Z"
     },
     {
-      "name": "career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an AT",
-      "stars": 88088,
-      "language": "JavaScript",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "updated": "2026-12-12T18:41:30Z"
-    },
-    {
-      "name": "lobehub/lobehub",
-      "description": "\ud83e\udd2f LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and ge",
-      "stars": 86620,
+      "name": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "stars": 97990,
       "language": "TypeScript",
-      "url": "https://github.com/lobehub/lobehub",
-      "updated": "2026-12-12T19:00:24Z"
+      "url": "https://github.com/pingdotgg/t3code",
+      "updated": "2026-12-12T20:09:29Z"
     }
   ],
   "nasdaq_data": {
@@ -1522,7 +1522,7 @@
     "changePercent": 1.28,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Sat 12 Dec: 26,312.85, up +1.28% -- BULLISH. RSI 59.1 building, MACD bullish, strong +1.28% move. Counter: price below SMA20. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-12T15:01:19.151136"
+    "timestamp": "2026-12-12T15:10:51.857633"
   },
   "sticky": {
     "cnbc": [
@@ -1587,13 +1587,6 @@
     "bloomberg": [],
     "wallstreetbets": [
       {
-        "title": "Social Buzz: Wallstreetbets Stocks Decline Premarket Wednesday; Lululemon Athletica, Tesla to Open Lower - Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR1NmN1Fjc2FmWFVFZXJrcDdDcGNzWjVHY19meWlWdDVBbmFiTmhua2I5R3h3YXVDbUEtVldkMEFCZmdfNUpQU2FzMjZ6RHNCa2EzZkZFQkNpYUptM2dNTk9Ca3ZLNzE1MFlqa1JZV0JuY0RLenBmVmlSYmZ6RGh6elBZMjFRODM0WFcwYWwxLUhnRWFhSHpsUnc3bXV5Umc2YkxQazlmR2NpVHZHQ0lKemtSZk9oc1RlNnV4QzJLRVBQWV9fTUdyN1N1VQ?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-12-09T12:06:58",
-        "description": "Social Buzz: Wallstreetbets Stocks Decline Premarket Wednesday; Lululemon Athletica, Tesla to Open Lower&nbsp;&nbsp;Moomoo"
-      },
-      {
         "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline - marketscreener.com",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUHVueHlObFFkQldVeFV2RnlVd1dBSzBNRjRSQVF6MWtQLVpQZWJxXzRFWmFVYzRDUy0wQ3h5dC0yaVdOMlo5Tk43Yk96QWEzRy1OVW13LU4yZkpHZmM5SzNGOHIyZHhwekpUWXBHbThIOGpUYkxPcG5TbHdndmZ0ZzdBd2VQeXVBM1QyS3BxU3MwdFAtUzZ1YXJSZ2pESDU4TDFSRExJRGJXUXhTcWRkX2VtOVJ4SFVfbW05VjA4QWJsN2JwWGswYWdTcTF2Y3JGejVRS3ZDczRMRVU4MnZpZ2VteXE?oc=5",
         "source": "r/wallstreetbets",
@@ -1601,18 +1594,11 @@
         "description": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline&nbsp;&nbsp;marketscreener.com"
       },
       {
-        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
+        "title": "Social Buzz: Wallstreetbets Stocks Decline Premarket Wednesday; Lululemon Athletica, Tesla to Open Lower - Moomoo",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR1NmN1Fjc2FmWFVFZXJrcDdDcGNzWjVHY19meWlWdDVBbmFiTmhua2I5R3h3YXVDbUEtVldkMEFCZmdfNUpQU2FzMjZ6RHNCa2EzZkZFQkNpYUptM2dNTk9Ca3ZLNzE1MFlqa1JZV0JuY0RLenBmVmlSYmZ6RGh6elBZMjFRODM0WFcwYWwxLUhnRWFhSHpsUnc3bXV5Umc2YkxQazlmR2NpVHZHQ0lKemtSZk9oc1RlNnV4QzJLRVBQWV9fTUdyN1N1VQ?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-05-14T07:00:00",
-        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
-      },
-      {
-        "title": "WallStreetBets Creator Loses Trademark Dispute With Reddit - Legal 500",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRURpWE5aMFA5TUItam41MWVnNkpQbTFucnNLUUgwM0VsSWZwRUprMndHWXVLRm5zcjRVdldlVTA0WmlXYzdOOHlEWHF2c29PM204VWZJV0FkSmpTMmlOVzBVR202cTNyY2ZDUVVuNm5fUVgxeGJja1RZcHhWenVtdlQ2MG5RdldWZUlFZ3VvVHhtR3dPLVd0a245MlQ4eUZGbTVHZ1hUUjVBYW9pQXFFNFhkOTFTTzNqZy1xLTY3SXFXd1NmVkQwTFhwMzU?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-09-23T06:20:46",
-        "description": "WallStreetBets Creator Loses Trademark Dispute With Reddit&nbsp;&nbsp;Legal 500"
+        "published": "2026-12-09T12:06:58",
+        "description": "Social Buzz: Wallstreetbets Stocks Decline Premarket Wednesday; Lululemon Athletica, Tesla to Open Lower&nbsp;&nbsp;Moomoo"
       },
       {
         "title": "Wall Street Is Betting on a 19% S&P 500 Rally in 2027\u2014Even as the Fed Signals More Rate Hikes - Latin Times",
@@ -1622,25 +1608,18 @@
         "description": "Wall Street Is Betting on a 19% S&P 500 Rally in 2027\u2014Even as the Fed Signals More Rate Hikes&nbsp;&nbsp;Latin Times"
       },
       {
-        "title": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge - Business Insider",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3NjUWZkMTlycTBlQl9XOGl2cGFFR2E2Wnh5OG9icVV5RnRIVmNZSXNRMEZWZ0tKZjhMeVlLTUZOeFpyV3hRS2tzMEFLR0NpSUF5eTBlWlFqYlpOYkdMV1RFakNWRHE4NkU0bGtyVExrWVFCMVZHNjRqdWhndmxfaTVxazBaWGZteDdNa3BwdHlxbW1NSWE5QUhmTGJBZlA5d2FuTUxpWUNmTE9DOUFLa0dSTXpTcEVtX280?oc=5",
+        "title": "WallStreetBets Creator Loses Trademark Dispute With Reddit - Legal 500",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRURpWE5aMFA5TUItam41MWVnNkpQbTFucnNLUUgwM0VsSWZwRUprMndHWXVLRm5zcjRVdldlVTA0WmlXYzdOOHlEWHF2c29PM204VWZJV0FkSmpTMmlOVzBVR202cTNyY2ZDUVVuNm5fUVgxeGJja1RZcHhWenVtdlQ2MG5RdldWZUlFZ3VvVHhtR3dPLVd0a245MlQ4eUZGbTVHZ1hUUjVBYW9pQXFFNFhkOTFTTzNqZy1xLTY3SXFXd1NmVkQwTFhwMzU?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-05-02T07:00:00",
-        "description": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge&nbsp;&nbsp;Business Insider"
+        "published": "2026-09-23T06:20:46",
+        "description": "WallStreetBets Creator Loses Trademark Dispute With Reddit&nbsp;&nbsp;Legal 500"
       },
       {
-        "title": "Wall Street Bets Rallying Markets Will Absorb Every Market Blow - Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRWlGa2VFZEtfUjBPVDJKZUVxOHUtTDVqN21tVTNyWHdscnR6YVExWTFGU0htYjBDZDltUVBCVkpNT0oyaWZsd01Xc2hDeUU4cDdmb0hBY0Q2dnRGUmYzMGY5c2psLUx5ckNmdFJPX2lpa3plRF8yTEtYak1tOURwMEFRZ1gxeUpuYTdRbVoyQWpZOEdOQTZnRjNObGMxY0lobHZpLUJWMi01dGJCVEJtRUdpUXE?oc=5",
+        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-07-02T07:00:00",
-        "description": "Wall Street Bets Rallying Markets Will Absorb Every Market Blow&nbsp;&nbsp;Bloomberg"
-      },
-      {
-        "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQ1JoX0VmOWhhZ3l5YVRuNWtZZFd0bzc3SGhlc1d6RjlNN1EySnJKTC1Wc1BYbS1CRkIwUmh0Zzhrc1pfUlBQT0R1ZDY0RXJDQjAweWdmMHhUdXBXeEktbGNUdnNDZ19BZENLVlJQQQ?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-11-07T08:00:00",
-        "description": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers&nbsp;&nbsp;Gayety"
+        "published": "2026-05-14T07:00:00",
+        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
       },
       {
         "title": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; AMD, Micron Technology to Advance - marketscreener.com",
@@ -1650,11 +1629,32 @@
         "description": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; AMD, Micron Technology to Advance&nbsp;&nbsp;marketscreener.com"
       },
       {
-        "title": "Wall Street Bets: Grandstand Limited, Churchill Downs, Bally\u2019s, Genius Sports - CDC Gaming",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWVPNFh1X2tTRWJoSWtZalBfdjJmREU5LUFRME5tX1FUSktad2RSQ3VoNVRXN2Y4ZzJLcURocFZoZDB4Z3dVdXJLY2MzWHVNYU5QM1BWdE85cHNHRDZjTDNRV2NMNkp4VWplVjJaREVKUUh3akJRdkV5UEJPbDZicGV6cHNGWTdBYkpPdWs2WlJ5UVcxQjFEcEIxaw?oc=5",
+        "title": "r/WallStreetBets really hates the SEC\u2019s proposal to weaken quarterly reporting - TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQTNhWDlFOENfSUYzTHhCTkh2S3BHbmRpRXQ2aEF1ZEx6VW0wSGlleTFNRUJ5YWc2UXNnWS1kaTVrcjVZVUxqWjg2NklUVzdReHV4c0tUM3hseEUtRS0zYlFFYS1NalVrMG1fLU5ycG9wX3FnYWtIOTd6bDBiTngzeVdLSXpUVGVyX3BDYkNIX0pPb1BzaDNaTkRvUG5vQTREYVBJYTVZMjFUdE0wRUVlX2tB?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-11-23T15:37:36",
-        "description": "Wall Street Bets: Grandstand Limited, Churchill Downs, Bally\u2019s, Genius Sports&nbsp;&nbsp;CDC Gaming"
+        "published": "2026-05-13T07:00:00",
+        "description": "r/WallStreetBets really hates the SEC\u2019s proposal to weaken quarterly reporting&nbsp;&nbsp;TechCrunch"
+      },
+      {
+        "title": "Wall Street Lunch: Wendy's Joins Meme-Stock Mania After WallStreetBets Push - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbGwyX1pNYkNqOWNhbEdsdUd5WGVvOGdUX2FaX1pobHBSd0tPTkJTb2VPcmdkQmExS2l1UHpnWDBDNlRKOU5URXh5eHZKRmVvNW4tVnJCc25XeDVLT3pmT1Vsb2o0QU8zb1VFT1ZxYS1SampnbFczTVVBMGFKUGl1VktNQnpQcS1malJ6TC1DQlNoVGpiNUtwRHM3a2RwSFAteWRYSVRKREpyM1Qtek0wbDB1bF8?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-06-24T07:00:00",
+        "description": "Wall Street Lunch: Wendy's Joins Meme-Stock Mania After WallStreetBets Push&nbsp;&nbsp;Seeking Alpha"
+      },
+      {
+        "title": "Wall Street Bets Rallying Markets Will Absorb Every Market Blow - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRWlGa2VFZEtfUjBPVDJKZUVxOHUtTDVqN21tVTNyWHdscnR6YVExWTFGU0htYjBDZDltUVBCVkpNT0oyaWZsd01Xc2hDeUU4cDdmb0hBY0Q2dnRGUmYzMGY5c2psLUx5ckNmdFJPX2lpa3plRF8yTEtYak1tOURwMEFRZ1gxeUpuYTdRbVoyQWpZOEdOQTZnRjNObGMxY0lobHZpLUJWMi01dGJCVEJtRUdpUXE?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-07-02T07:00:00",
+        "description": "Wall Street Bets Rallying Markets Will Absorb Every Market Blow&nbsp;&nbsp;Bloomberg"
+      },
+      {
+        "title": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge - Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3NjUWZkMTlycTBlQl9XOGl2cGFFR2E2Wnh5OG9icVV5RnRIVmNZSXNRMEZWZ0tKZjhMeVlLTUZOeFpyV3hRS2tzMEFLR0NpSUF5eTBlWlFqYlpOYkdMV1RFakNWRHE4NkU0bGtyVExrWVFCMVZHNjRqdWhndmxfaTVxazBaWGZteDdNa3BwdHlxbW1NSWE5QUhmTGJBZlA5d2FuTUxpWUNmTE9DOUFLa0dSTXpTcEVtX280?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-05-02T07:00:00",
+        "description": "WallStreetBets moderator reveals why he thinks the Reddit community gives traders a key edge&nbsp;&nbsp;Business Insider"
       }
     ]
   },

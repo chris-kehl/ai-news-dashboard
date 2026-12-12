@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T02:01:17.218006",
+  "timestamp": "2026-12-12T02:07:29.363077",
   "summary": "Key topics today:\n- - GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task (r/HackerNews, 201 pts)\n- - Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning (r/HackerNews, 201 pts)\n- - GPT-6.3 Astra (r/HackerNews, 101 pts)\n- - Show HN: AI Era: an open timeline of artificial intelligence since 1700 (r/HackerNews, 101 pts)\n- - Dario Amodei wants to destroy open LLMs through the TRACE Act? (r/HackerNews, 101 pts)",
   "signals": [
     {
@@ -36,19 +36,19 @@
     },
     {
       "type": "sell",
-      "asset": "IREN",
-      "price": 12.06,
-      "change": -15.61,
-      "category": "stock",
-      "text": "IREN -15.6% drop @ $12.06"
-    },
-    {
-      "type": "sell",
       "asset": "MSTR",
       "price": 60.16,
       "change": -14.18,
       "category": "stock",
       "text": "MSTR -14.2% drop @ $60.16"
+    },
+    {
+      "type": "buy",
+      "asset": "RIVN",
+      "price": 11.98,
+      "change": 10.82,
+      "category": "stock",
+      "text": "RIVN +10.8% momentum @ $11.98"
     },
     {
       "type": "watch",
@@ -144,7 +144,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-12T07:01:05.185099",
+    "timestamp": "2026-12-12T07:07:03.549385",
     "prices": [
       {
         "name": "Bittensor",
@@ -446,21 +446,14 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-12T07:00:40.649471",
+    "timestamp": "2026-12-12T07:06:40.277220",
     "trending": [
       {
-        "symbol": "IREN",
-        "price": 12.06,
-        "change": -2.23,
-        "change_percent": -15.61,
-        "name": "IREN LIMITED"
-      },
-      {
-        "symbol": "NOW",
-        "price": 75.55,
-        "change": -8.43,
-        "change_percent": -10.04,
-        "name": "ServiceNow, Inc."
+        "symbol": "RIVN",
+        "price": 11.98,
+        "change": 1.17,
+        "change_percent": 10.82,
+        "name": "Rivian Automotive, Inc."
       },
       {
         "symbol": "AGLT",
@@ -468,13 +461,6 @@
         "change": 0.7,
         "change_percent": 7.2,
         "name": "Agility Robotics, Inc."
-      },
-      {
-        "symbol": "XOM",
-        "price": 152.54,
-        "change": -10.77,
-        "change_percent": -6.59,
-        "name": "ExxonMobil Holdings Corporation"
       },
       {
         "symbol": "META",
@@ -512,6 +498,13 @@
         "name": "Netflix, Inc."
       },
       {
+        "symbol": ".RUT",
+        "price": 2646.16,
+        "change": -88.7,
+        "change_percent": -3.24,
+        "name": "Russell 2000"
+      },
+      {
         "symbol": ".SPX",
         "price": 7066.17,
         "change": -191.9,
@@ -527,17 +520,17 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47557.31,
-        "change": 622.84,
-        "change_percent": 1.33,
+        "price": 47549.02,
+        "change": 618.57,
+        "change_percent": 1.32,
         "name": "Bitcoin USD"
       },
       {
-        "symbol": ".RUT",
-        "price": 2646.159,
-        "change": -6.87,
-        "change_percent": -0.26,
-        "name": "RUSS 2K"
+        "symbol": "XRP-USD",
+        "price": 0.78,
+        "change": 0.0,
+        "change_percent": 0.52,
+        "name": "XRP USD"
       }
     ],
     "meme_momentum": [
@@ -968,7 +961,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-12T07:01:00.428508",
+    "timestamp": "2026-12-12T07:07:00.055318",
     "items": [
       {
         "symbol": "SPX",
@@ -1062,50 +1055,44 @@
       },
       {
         "symbol": "TAO",
-        "price": 147.82,
-        "change": 3.48,
+        "price": 147.76,
+        "change": 3.54,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 47558,
-        "change": 1.58,
+        "price": 47540,
+        "change": 1.65,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1461.24,
-        "change": 0.92,
+        "price": 1460.68,
+        "change": 1.02,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 57.87,
-        "change": 0.38,
+        "price": 57.88,
+        "change": 0.55,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.28,
-        "change": 3.62,
+        "price": 7.27,
+        "change": 3.74,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
         "price": 5.91,
-        "change": 5.88,
+        "change": 5.98,
         "type": "crypto"
       },
       {
         "symbol": "GME",
         "price": 20.8,
         "change": -17.88,
-        "type": "mover"
-      },
-      {
-        "symbol": "NOW",
-        "price": 75.55,
-        "change": -10.04,
         "type": "mover"
       },
       {
@@ -1155,6 +1142,12 @@
         "price": 3.68,
         "change": 3.08,
         "type": "mover"
+      },
+      {
+        "symbol": "^GSPC",
+        "price": 7066.17,
+        "change": -2.64,
+        "type": "mover"
       }
     ]
   },
@@ -1200,6 +1193,16 @@
       "author": ""
     },
     {
+      "title": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVXYyVUEycTNmZU9pU0YxbkpvS1A0Rkl5LXRzMEFTWE5tMGlDTlFQZ2dFU3ZZVC05NkNmSENkNUJtZTVab2VKZ2NZMkpXRkZGZERTUU1BSnI4M1BueWxTUDhRSFBkX0pTZEdFV1lpZ3pNM1BkNUVvZDBpblNvUEZIZUs5RlhsSXBtT2JRc3p2RDFrLWozOUR6S3pZQmViVC1USDFWLTU5OExqOGYzc2RsQVdfRkNWVzNJVm1mcXlGYVFnSWlf?oc=5",
+      "source": "PBS",
+      "category": "business",
+      "published": "Fri, 11 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
       "title": "Elon Musk Issues Serious \u2018Debt Crisis\u2019 Warning That Could Trigger A Bitcoin Price Boom",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5",
       "source": "Forbes",
@@ -1223,16 +1226,6 @@
       "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next.",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bTBON3JMTlZuZk5KUzUyQTdvYkxHQTcyLTY2cVZmVzRiLWdkYWF6QnlIUWYwSE5aeUNKZV84MVhsb3BZa1Q3MVJBQnZ4ZHVwbDNrQ29VckxMeDI4RjdIaEpmWVRaT2FQRUdnWkdmMzdDNjQz?oc=5",
       "source": "Barron's",
-      "category": "business",
-      "published": "Fri, 11 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "A government hemp ban takes effect today. Here's what it means for THC products.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrdlhRMjFiQ2NkcXM3R2tsZXVjejVWaXNlcDVoZUsxUWxjM1paZkpZTGN0QlY0cUVJVEtBVEZjWnNyMjEycVhhTUN1TTRnaHpvaUthaXc2SkRyLUdlcTgtTmZ0WU45YllGMVFBdkwxWHBMSGJfTERiU3lB?oc=5",
-      "source": "CBS News",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
       "description": "",
@@ -1292,9 +1285,9 @@
       "author": ""
     },
     {
-      "title": "iPhone Air 3 Reportedly Missing From Apple's 2028 Roadmap",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WbjRJc2xiYjZuWDZDaHA4SXNYU2p4SWZMU0p5NnBFY2J5ZGlRZ2VtRGc2RUJMQzhoUWtpU084cnV3Si00OUJGb05rbnNGdXMyenllTjRWeXRWclBud3FpcnZnd291a2hwRUJDNlVVSy1qMHVUVHpzOWVfU3M?oc=5",
-      "source": "MacRumors",
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTHVwRWpQSE53VTZOczI5MWJIYm1wU2tER0hNc1Azck1wSFN5bWNhb2VxN2M5cUlKUWxOYnVKTW1GbmVGcVBBdnRfY3lHVUFuLUkyNHBwSEk2bk5mdnNYekZ0TGxXamRqb2drSjR0d09RN1pleU5Ud1hfMWlXcklocDVUdmVhbmpDODZwZS1QQldnXzk0ckFnLWIzM0QzZUNxRmJPZ0NURm0yTGRBbU9IVnh2UEZIakJwNjRsMTYtelFkMEQtSjVoLUFxWVk0YXR2RURBbWVldHk?oc=5",
+      "source": "The Register",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
       "description": "",
@@ -1302,9 +1295,9 @@
       "author": ""
     },
     {
-      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTHVwRWpQSE53VTZOczI5MWJIYm1wU2tER0hNc1Azck1wSFN5bWNhb2VxN2M5cUlKUWxOYnVKTW1GbmVGcVBBdnRfY3lHVUFuLUkyNHBwSEk2bk5mdnNYekZ0TGxXamRqb2drSjR0d09RN1pleU5Ud1hfMWlXcklocDVUdmVhbmpDODZwZS1QQldnXzk0ckFnLWIzM0QzZUNxRmJPZ0NURm0yTGRBbU9IVnh2UEZIakJwNjRsMTYtelFkMEQtSjVoLUFxWVk0YXR2RURBbWVldHk?oc=5",
-      "source": "The Register",
+      "title": "iPhone Air 3 Reportedly Missing From Apple's 2028 Roadmap",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WbjRJc2xiYjZuWDZDaHA4SXNYU2p4SWZMU0p5NnBFY2J5ZGlRZ2VtRGc2RUJMQzhoUWtpU084cnV3Si00OUJGb05rbnNGdXMyenllTjRWeXRWclBud3FpcnZnd291a2hwRUJDNlVVSy1qMHVUVHpzOWVfU3M?oc=5",
+      "source": "MacRumors",
       "category": "business",
       "published": "Fri, 11 Dec 2026 ",
       "description": "",
@@ -1432,98 +1425,98 @@
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude ",
-      "stars": 321444,
+      "stars": 321468,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "updated": "2026-12-12T05:53:51Z"
+      "updated": "2026-12-12T06:59:40Z"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 270758,
+      "stars": 270775,
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated": "2026-12-12T05:59:51Z"
+      "updated": "2026-12-12T07:05:25Z"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our ",
-      "stars": 219542,
+      "stars": 219551,
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated": "2026-12-12T05:57:11Z"
+      "updated": "2026-12-12T06:55:11Z"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 209622,
+      "stars": 209654,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated": "2026-12-12T06:00:11Z"
+      "updated": "2026-12-12T07:06:17Z"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with yo",
-      "stars": 188465,
+      "stars": 188466,
       "language": "Python",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "updated": "2026-12-12T05:15:29Z"
-    },
-    {
-      "name": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile an",
-      "stars": 176254,
-      "language": "TypeScript",
-      "url": "https://github.com/stablyai/orca",
-      "updated": "2026-12-12T06:01:07Z"
+      "updated": "2026-12-12T06:55:05Z"
     },
     {
       "name": "huggingface/transformers",
       "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal",
-      "stars": 169733,
+      "stars": 169737,
       "language": "Python",
       "url": "https://github.com/huggingface/transformers",
-      "updated": "2026-12-12T05:34:55Z"
+      "updated": "2026-12-12T06:55:49Z"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, ",
-      "stars": 162877,
+      "stars": 162879,
       "language": "Python",
       "url": "https://github.com/langgenius/dify",
-      "updated": "2026-12-12T05:58:43Z"
+      "updated": "2026-12-12T07:06:38Z"
+    },
+    {
+      "name": "farion1231/cc-switch",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: c",
+      "stars": 160612,
+      "language": "Rust",
+      "url": "https://github.com/farion1231/cc-switch",
+      "updated": "2026-12-12T07:05:36Z"
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude C",
-      "stars": 159989,
+      "stars": 160001,
       "language": "Python",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "updated": "2026-12-12T05:57:20Z"
+      "updated": "2026-12-12T07:01:25Z"
     },
     {
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it",
-      "stars": 125524,
+      "stars": 125538,
       "language": "Rust",
       "url": "https://github.com/pbakaus/impeccable",
-      "updated": "2026-12-12T05:57:37Z"
+      "updated": "2026-12-12T06:59:31Z"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CL",
-      "stars": 119681,
+      "stars": 119684,
       "language": "Python",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "updated": "2026-12-12T05:59:51Z"
+      "updated": "2026-12-12T07:04:39Z"
     },
     {
-      "name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints,",
-      "stars": 93076,
+      "name": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "stars": 97357,
       "language": "TypeScript",
-      "url": "https://github.com/koala73/worldmonitor",
-      "updated": "2026-12-12T06:00:59Z"
+      "url": "https://github.com/pingdotgg/t3code",
+      "updated": "2026-12-12T07:06:26Z"
     }
   ],
   "nasdaq_data": {
@@ -1532,7 +1525,7 @@
     "changePercent": 1.28,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Sat 12 Dec: 26,312.85, up +1.28% -- BULLISH. RSI 59.1 building, MACD bullish, strong +1.28% move. Counter: price below SMA20. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-12T02:01:12.199480"
+    "timestamp": "2026-12-12T02:07:27.286651"
   },
   "sticky": {
     "cnbc": [

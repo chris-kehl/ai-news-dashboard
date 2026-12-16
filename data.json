@@ -1,22 +1,22 @@
 {
-  "timestamp": "2026-12-16T04:23:53.659767",
+  "timestamp": "2026-12-16T04:50:29.247830",
   "summary": "Key topics today:\n- - The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB (r/HackerNews, 301 pts)\n- - Show HN: LocalGPT \u2013 a ChatGPT-style iOS/Android app for your own LLM server (r/HackerNews, 201 pts)\n- - Can AI models think creatively? Scientists fed them fake universes to find out (r/HackerNews, 201 pts)\n- - AI attack tools are making margin calls on tech debt (r/HackerNews, 101 pts)\n- - Way faster lossless compression with LLMs (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "buy",
       "asset": "HYPE",
-      "price": 63.83,
-      "change": 6.11,
+      "price": 63.52,
+      "change": 5.33,
       "category": "crypto",
-      "text": "HYPE +6.1% breakout @ $63.83"
+      "text": "HYPE +5.3% breakout @ $63.52"
     },
     {
       "type": "watch",
-      "asset": "TAO",
-      "price": 151.04,
-      "change": 3.7,
+      "asset": "BTC",
+      "price": 43833,
+      "change": -2.22,
       "category": "crypto",
-      "text": "TAO +3.7% @ $151.04"
+      "text": "BTC -2.2% @ $43,833.00"
     },
     {
       "type": "sell",
@@ -28,19 +28,19 @@
     },
     {
       "type": "buy",
-      "asset": "LAES",
-      "price": 3.97,
-      "change": 17.8,
+      "asset": "VWS.CO",
+      "price": 168.05,
+      "change": 7.31,
       "category": "stock",
-      "text": "LAES +17.8% momentum @ $3.97"
+      "text": "VWS.CO +7.3% momentum @ $168.05"
     },
     {
       "type": "watch",
-      "asset": "TSLA",
-      "price": 362.57,
-      "change": 3.84,
+      "asset": "STM",
+      "price": 39.57,
+      "change": -4.17,
       "category": "stock",
-      "text": "TSLA +3.8% @ $362.57"
+      "text": "STM -4.2% @ $39.57"
     },
     {
       "type": "watch",
@@ -109,14 +109,6 @@
       "created": ""
     },
     {
-      "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "subreddit": "HackerNews",
-      "score": 101,
-      "comments": 0,
-      "url": "https://github.com/cleett/amda",
-      "created": ""
-    },
-    {
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "subreddit": "HackerNews",
       "score": 1,
@@ -131,89 +123,97 @@
       "comments": 0,
       "url": "https://github.com/lostfnm/hotd0g",
       "created": ""
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "subreddit": "HackerNews",
+      "score": 1,
+      "comments": 0,
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-16T09:06:40.691406",
+    "timestamp": "2026-12-16T09:48:21.808953",
     "prices": [
       {
         "name": "Bittensor",
         "symbol": "TAO",
-        "price": 151.04,
-        "change_24h": 3.7,
-        "market_cap": 1772150040
+        "price": 149.78,
+        "change_24h": 1.65,
+        "market_cap": 1757346349
       },
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "price": 44144,
-        "change_24h": -1.09,
-        "market_cap": 888366705045
+        "price": 43833,
+        "change_24h": -2.22,
+        "market_cap": 882087410577
       },
       {
         "name": "Tether",
         "symbol": "USDT",
-        "price": 0.998959,
-        "change_24h": -0.03,
-        "market_cap": 171714316155
+        "price": 0.999096,
+        "change_24h": -0.02,
+        "market_cap": 171737889049
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "price": 1376.57,
-        "change_24h": 0.39,
-        "market_cap": 168366399165
+        "price": 1365.91,
+        "change_24h": -0.46,
+        "market_cap": 167068248130
       },
       {
         "name": "USDC",
         "symbol": "USDC",
-        "price": 0.9995,
+        "price": 0.999573,
         "change_24h": -0.01,
-        "market_cap": 69085483733
+        "market_cap": 69088452397
       },
       {
         "name": "BNB",
         "symbol": "BNB",
-        "price": 428.32,
-        "change_24h": 1.02,
-        "market_cap": 56327721188
+        "price": 426.8,
+        "change_24h": 0.49,
+        "market_cap": 56127841557
       },
       {
         "name": "XRP",
         "symbol": "XRP",
-        "price": 0.739036,
-        "change_24h": -0.11,
-        "market_cap": 47111016531
+        "price": 0.735623,
+        "change_24h": -0.79,
+        "market_cap": 46895572308
       },
       {
         "name": "Solana",
         "symbol": "SOL",
-        "price": 55.45,
-        "change_24h": -0.28,
-        "market_cap": 33024801794
+        "price": 55.19,
+        "change_24h": -0.84,
+        "market_cap": 32876435144
       },
       {
         "name": "Figure Heloc",
         "symbol": "FIGR_HELOC",
         "price": 1.005,
-        "change_24h": 0.22,
-        "market_cap": 28275681342
+        "change_24h": 0.21,
+        "market_cap": 28271761567
       },
       {
         "name": "TRON",
         "symbol": "TRX",
-        "price": 0.282265,
-        "change_24h": 1.77,
-        "market_cap": 26840767242
+        "price": 0.281417,
+        "change_24h": 1.4,
+        "market_cap": 26758779350
       },
       {
         "name": "Hyperliquid",
         "symbol": "HYPE",
-        "price": 63.83,
-        "change_24h": 6.11,
-        "market_cap": 15162261906
+        "price": 63.52,
+        "change_24h": 5.33,
+        "market_cap": 15088470742
       }
     ],
     "news": [
@@ -429,16 +429,16 @@
       "description": "Hanna Battah shares the buzziest stories of the day in \u201cGMA\u201d Pop News."
     },
     {
-      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
       "source": "Npr",
       "category": "npr",
       "published": "Wed, 16 Dec 2026 ",
-      "description": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war."
+      "description": "<img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6075970' />"
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-16T09:06:11.878309",
+    "timestamp": "2026-12-16T09:47:55.348811",
     "trending": [
       {
         "symbol": "BZAI",
@@ -448,11 +448,18 @@
         "name": "Blaize Holdings, Inc."
       },
       {
-        "symbol": "LAES",
-        "price": 3.97,
-        "change": 0.6,
-        "change_percent": 17.8,
-        "name": "SEALSQ Corp"
+        "symbol": "VWS.CO",
+        "price": 168.05,
+        "change": 11.45,
+        "change_percent": 7.31,
+        "name": "Vestas Wind Systems A/S"
+      },
+      {
+        "symbol": "STM",
+        "price": 39.57,
+        "change": -1.72,
+        "change_percent": -4.17,
+        "name": "STMicroelectronics N.V."
       },
       {
         "symbol": "CBRS",
@@ -497,13 +504,6 @@
         "name": "DJIA"
       },
       {
-        "symbol": "SPCX",
-        "price": 146.95,
-        "change": 2.19,
-        "change_percent": 1.51,
-        "name": "Space Exploration Technologies "
-      },
-      {
         "symbol": ".SPX",
         "price": 6893.46,
         "change": -91.12,
@@ -518,18 +518,18 @@
         "name": "Anthropic, PBC"
       },
       {
+        "symbol": "BB",
+        "price": 10.66,
+        "change": 0.11,
+        "change_percent": 1.04,
+        "name": "BlackBerry Limited"
+      },
+      {
         "symbol": "PFE",
         "price": 27.96,
         "change": 0.14,
         "change_percent": 0.5,
         "name": "Pfizer, Inc."
-      },
-      {
-        "symbol": "GIS",
-        "price": 31.42,
-        "change": -0.12,
-        "change_percent": -0.38,
-        "name": "General Mills, Inc."
       },
       {
         "symbol": "BYND",
@@ -974,7 +974,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-16T09:06:36.071262",
+    "timestamp": "2026-12-16T09:48:18.032210",
     "items": [
       {
         "symbol": "SPX",
@@ -996,110 +996,110 @@
       },
       {
         "symbol": "VIX",
-        "price": 24.35,
-        "change": -4.13,
+        "price": 24.27,
+        "change": -4.45,
         "type": "index"
       },
       {
         "symbol": "RUT",
-        "price": 2585.552,
-        "change": -1.34,
+        "price": 0.0,
+        "change": 0.0,
         "type": "index"
       },
       {
         "symbol": "ES=F",
-        "price": 7005.5,
-        "change": 1.54,
+        "price": 7016.75,
+        "change": 1.71,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 26285.5,
-        "change": 2.09,
+        "price": 26333.75,
+        "change": 2.27,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 48303.0,
-        "change": 1.14,
+        "price": 48358.0,
+        "change": 1.26,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2616.4,
-        "change": 1.07,
+        "price": 2619.8,
+        "change": 1.21,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 76.46,
-        "change": 0.5,
+        "price": 76.25,
+        "change": 0.22,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3685.2,
-        "change": -1.42,
+        "price": 3680.3,
+        "change": -1.55,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 42.19,
-        "change": -1.73,
+        "price": 42.12,
+        "change": -1.89,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1275.9,
-        "change": -2.27,
+        "price": 1266.8,
+        "change": -2.97,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 878.0,
-        "change": -0.97,
+        "price": 874.0,
+        "change": -1.42,
         "type": "future"
       },
       {
         "symbol": "NG=F",
-        "price": 3.94,
-        "change": 2.21,
+        "price": 3.93,
+        "change": 2.05,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 151.04,
-        "change": 3.65,
+        "price": 149.78,
+        "change": 1.67,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 44144,
-        "change": -1.09,
+        "price": 43831,
+        "change": -2.22,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1376.57,
-        "change": 0.39,
+        "price": 1365.74,
+        "change": -0.46,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 55.45,
-        "change": -0.28,
+        "price": 55.2,
+        "change": -0.84,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 6.96,
-        "change": 1.66,
+        "price": 6.94,
+        "change": 0.97,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.6,
-        "change": 2.12,
+        "price": 5.59,
+        "change": 1.42,
         "type": "crypto"
       },
       {
@@ -1109,9 +1109,9 @@
         "type": "mover"
       },
       {
-        "symbol": "LAES",
-        "price": 3.97,
-        "change": 17.8,
+        "symbol": "STM",
+        "price": 39.57,
+        "change": -4.17,
         "type": "mover"
       },
       {
@@ -1145,6 +1145,12 @@
         "type": "mover"
       },
       {
+        "symbol": "ABSI",
+        "price": 10.28,
+        "change": -2.37,
+        "type": "mover"
+      },
+      {
         "symbol": "PLTR",
         "price": 175.89,
         "change": -2.19,
@@ -1154,12 +1160,6 @@
         "symbol": "AMC",
         "price": 3.74,
         "change": 1.63,
-        "type": "mover"
-      },
-      {
-        "symbol": "ANT",
-        "price": 123.21,
-        "change": 1.29,
         "type": "mover"
       }
     ]
@@ -1186,7 +1186,7 @@
       "author": ""
     },
     {
-      "title": "Asian stocks struggle as worries over AI, US rates sap sentiment",
+      "title": "World stocks wobble as Santa rally hopes fade",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
       "source": "Reuters",
       "category": "business",
@@ -1201,16 +1201,6 @@
       "source": "MarketWatch",
       "category": "business",
       "published": "Tue, 15 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Journalist has \u2018no intention\u2019 of drawing from $20M trust left to her by Warren Buffett",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYk9qbkF0X0JWZTVLdGxaOUxQRGt0LTYyY2o5VXVaYl9fQldlbVYycEJHa243ZEh5VFhib2QtSE4wcDhJM1oxWE9WNFVTNHYwbHFFYVNuUl95a3hDdnFoQWhuSVZmZmZ2RlJlUFdnZmtSWmxQX29Fb0wxRTFrbXNYaFotQ0FSamNqNkM4MXhGSHZIejdxbUY1c2p1NzBqVFBfcGZuTA?oc=5",
-      "source": "The Independent",
-      "category": "business",
-      "published": "Wed, 16 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1244,6 +1234,16 @@
       "description": "",
       "score": 0,
       "author": ""
+    },
+    {
+      "title": "FDA approves blood test that can look for cancer in healthy people. Here's what to know.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5reXRSdGQ3OWxZb3VDN3BLaWtVcmZhdUhxTi1LY2hUNG02WnJQOWFFUHhuVjVkMXA3TGdlanJoeno3ckZQVU56eThyelNrRVNQRU9BaFAwMXFkU2c1UGI1MlY1N3FEYkFkS2lzcDNSblZDTnozbGNsWVJiR1Q4eVk?oc=5",
+      "source": "CBS News",
+      "category": "business",
+      "published": "Wed, 16 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
     }
   ],
   "tech_business": [
@@ -1251,6 +1251,16 @@
       "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3FxVWtUTXlVOGF3N0xDYXEwZXlQU3dMa003R3A3eU03Z3pQTUZ2aXZMZS00N093RGxWRTdBNDNHbktwLXl2Z0J1SXVvcHRYQkpnX0VRRnZuS29ZUWNkLXhEY3dtQ1VzbElJTDVJZ1NQZjRSVzJxbzNGUnZqTWhpSGlZM0NqbG0zZWQwbzVR?oc=5",
       "source": "9to5Mac",
+      "category": "business",
+      "published": "Tue, 15 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "OpenAI Skydive further upends digital attention economy",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLXBGaFV2RzVxblRuYV83cjVMeUNTYmwtVVlTcWszVk5IS2RYdEQ4MjluYTgtSDR2VEdWX0NEalhIRnN3bVpDLXZKTmNlamoxWGdPTl80dTlUMDFtSTdEaUVsSVVRb01GYjFOZzFJMk4zaVlvZF8wRkRRckJqSl9CTi1tMXJSNVhBb0taSzRYdndfQ2sxUnR0Q3VIazFSc3NZQnMwalBHWXU?oc=5",
+      "source": "Yahoo Finance",
       "category": "business",
       "published": "Tue, 15 Dec 2026 ",
       "description": "",
@@ -1268,21 +1278,21 @@
       "author": ""
     },
     {
-      "title": "OpenAI Skydive further upends digital attention economy",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLXBGaFV2RzVxblRuYV83cjVMeUNTYmwtVVlTcWszVk5IS2RYdEQ4MjluYTgtSDR2VEdWX0NEalhIRnN3bVpDLXZKTmNlamoxWGdPTl80dTlUMDFtSTdEaUVsSVVRb01GYjFOZzFJMk4zaVlvZF8wRkRRckJqSl9CTi1tMXJSNVhBb0taSzRYdndfQ2sxUnR0Q3VIazFSc3NZQnMwalBHWXU?oc=5",
-      "source": "Yahoo Finance",
-      "category": "business",
-      "published": "Tue, 15 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "Sky blue is the future of LG\u2019s RGB LED TVs",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGem1MblJPbzcxaU9ibThLeE1XSUY0cklCd1BkVko1V1FXWGczc3JuZ1MzSVlwemVIZlFFUjVrckc0cDBhR01rb2gxZ3lKbVV0aFFwZmFFN2wxanhZQ1VIOTlYMHNSZGVQWkJvZW14S1o5UDRuQVI5dXFqRWEwQQ?oc=5",
       "source": "The Verge",
       "category": "business",
       "published": "Wed, 16 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Even AI agents get distracted by video games, study finds",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5",
+      "source": "The Guardian",
+      "category": "business",
+      "published": "Tue, 15 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1298,9 +1308,9 @@
       "author": ""
     },
     {
-      "title": "The Motorola Razr Flex Could Be Much Cheaper Than iPhone Duo",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IS1k5dllzOUx0Vk14SjNNUFEyTlJPbThicjBVa1NzTl9QWWE4WUFxeFptWkVESDdSbTlNMGtNTHN5YnR2M2pabTlIVTBsYlpLMWR5eU84NXNiZHlFakxfSDFJaXFvUQ?oc=5",
-      "source": "Gizmodo",
+      "title": "Motorola's Razr Flex 2027 goes head-to-head with the iPhone Duo in leaked photos",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbXE3V1p2QUszYjdqcWRaalhLM19CWFN2MnNMSWtCRkZ2cWd0dS12MENnUVdoQlBqVmhDYTRxNmplN2UyaHdkMHFRVTdHYkw1dEE3U3NSMkZFbjhEU0dHSm90Qno0ejRfZDloVlJjdzB1cnNhSkZBM0FlREZRMWxUMU9CZmFEUGhabW5xYWhlMA?oc=5",
+      "source": "Android Authority",
       "category": "business",
       "published": "Tue, 15 Dec 2026 ",
       "description": "",
@@ -1311,16 +1321,6 @@
       "title": "AI Pendants Just Won\u2019t Quit",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wMjRkTlJFSmtZTFlORXJsazlBTGVVR1BScmpsQm54MHNLUlc5TkxxbVJkWnlQZVJNVS13dmJPazF1V0g2YmJ0NGZjcENQVmtJSE1sZklIS2xGUEhoRHRjb1I1blpLamRGeHpMVUpmUQ?oc=5",
       "source": "Gizmodo",
-      "category": "business",
-      "published": "Tue, 15 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Even AI agents get distracted by video games, study finds",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5",
-      "source": "The Guardian",
       "category": "business",
       "published": "Tue, 15 Dec 2026 ",
       "description": "",
@@ -1423,6 +1423,14 @@
       "source": "Defense News",
       "published": "Tue, 15 Dec 2026 ",
       "description": "Automatic registration into the U.S. military draft pool is scheduled by law to begin on Friday for eligible men \u2014 but details of the rollout of the process remain unclear.",
+      "relevance_score": 1
+    },
+    {
+      "title": "Mapping the growing threats facing mosques across the US",
+      "url": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "Wed, 16 Dec 2026 ",
+      "description": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
       "relevance_score": 1
     },
     {
@@ -1538,7 +1546,7 @@
     "changePercent": -1.37,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Wed 16 Dec: 25,728.48, down -1.37% -- BEARISH. price below SMA20, RSI 43.0 neutral-bearish, strong -1.37% selloff. Counter: MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-16T04:23:51.287104"
+    "timestamp": "2026-12-16T04:48:28.816092"
   },
   "sticky": {
     "cnbc": [
@@ -1610,11 +1618,11 @@
         "description": "Wall Street bets on Anthropic widening its AI lead&nbsp;&nbsp;Axios"
       },
       {
-        "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Monday; Oracle to Rise, DTE Energy to Decline - marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUWhYeEVkTzdxeWFoYkY2dnh6aUZDMUtpV0x5cldxNEZWRVBQUEI3LXJhdUV4V09mbmo1QUJabTRTU0ZGSUtaYWJaSm00VmJoSGkwN0xFMGxnTFZOVlJhTWlFS2J6UV82aFZPcVc0NXl2RXd6TzlXNXdMTFhIVzJ4VE1EcFYzYkZWNFVaTUpXMzJMeGg1MVpBVldFazNqUTQwSUpvb25La1oxYnVrbnQydUJWMG02VXRvYWlBdHR0ekZXZ2F5aHVpOWN6S3BPNWxjT0lIZWRud21zUEtBbVE?oc=5",
+        "title": "Social Buzz: Wallstreetbets Stocks Mostly Higher Pre-Bell Tuesday; Oracle, Tesla to Rise - marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObVc1eUpjRGlDNUx6TmNfdHBJS2dScVg4eUVPQVpLS2x1a0puNW1WU0xxS3J4ejJPVy1idFNhaDZsWDJqWkM2QVNJclkyLUdHQXI1Qks5SmUxbDRWR0RuSWlQVVU4dUlFb3drcHE5ckN4SkZ1LVFOWlFudWhETVZJYXdCSjdxdlVXZUJ2MF9VbmRmdTNqUUNmSDBFcUFTRW0zZDRqOWc4R015d3RnRGxRQU5fT0x1aUF3N2ozZ0RHMzNpUW0wcmdDTjVlM1dwYUVzbGFGMA?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-12-14T11:53:42",
-        "description": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Monday; Oracle to Rise, DTE Energy to Decline&nbsp;&nbsp;marketscreener.com"
+        "published": "2026-12-15T11:34:38",
+        "description": "Social Buzz: Wallstreetbets Stocks Mostly Higher Pre-Bell Tuesday; Oracle, Tesla to Rise&nbsp;&nbsp;marketscreener.com"
       },
       {
         "title": "Wallstreetbets\u2019 Favorite Stocks Opened Split, But GameStop Stood Out - Finimize",
@@ -1645,11 +1653,18 @@
         "description": "Social Buzz: Wallstreetbets Stocks Decline Premarket Wednesday; Lululemon Athletica, Tesla to Open Lower&nbsp;&nbsp;Moomoo"
       },
       {
-        "title": "Wells Fargo\u2019s 2027 Playbook: AI Leverage Hits Dot-Com Extremes as Wall Street Bets on Another Bull Market - The Dark Side Of The Boom",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWV6YjBaWkZLd0I3QWkySHNpby1WNG5oSElJQXBJSGJZQU5SYmZDVWtyMkl1NGRRUVJvZE9SaHNud2ZxTUkzcm94ckxrVXBnWlJfSUsyQUNkUjlDcWsxRWU0YWQ0eUYtLWxxMTFWTUFfWk56R3NrVVNOU3ZlRUdzRnJxbll0U2MxNGc?oc=5",
+        "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Monday; Oracle to Rise, DTE Energy to Decline - marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUWhYeEVkTzdxeWFoYkY2dnh6aUZDMUtpV0x5cldxNEZWRVBQUEI3LXJhdUV4V09mbmo1QUJabTRTU0ZGSUtaYWJaSm00VmJoSGkwN0xFMGxnTFZOVlJhTWlFS2J6UV82aFZPcVc0NXl2RXd6TzlXNXdMTFhIVzJ4VE1EcFYzYkZWNFVaTUpXMzJMeGg1MVpBVldFazNqUTQwSUpvb25La1oxYnVrbnQydUJWMG02VXRvYWlBdHR0ekZXZ2F5aHVpOWN6S3BPNWxjT0lIZWRud21zUEtBbVE?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-12-13T05:00:30",
-        "description": "Wells Fargo\u2019s 2027 Playbook: AI Leverage Hits Dot-Com Extremes as Wall Street Bets on Another Bull Market&nbsp;&nbsp;The Dark Side Of The Boom"
+        "published": "2026-12-14T11:53:42",
+        "description": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Monday; Oracle to Rise, DTE Energy to Decline&nbsp;&nbsp;marketscreener.com"
+      },
+      {
+        "title": "WallStreetBets Creator Loses Trademark Dispute With Reddit - Legal 500",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRURpWE5aMFA5TUItam41MWVnNkpQbTFucnNLUUgwM0VsSWZwRUprMndHWXVLRm5zcjRVdldlVTA0WmlXYzdOOHlEWHF2c29PM204VWZJV0FkSmpTMmlOVzBVR202cTNyY2ZDUVVuNm5fUVgxeGJja1RZcHhWenVtdlQ2MG5RdldWZUlFZ3VvVHhtR3dPLVd0a245MlQ4eUZGbTVHZ1hUUjVBYW9pQXFFNFhkOTFTTzNqZy1xLTY3SXFXd1NmVkQwTFhwMzU?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-09-23T06:20:46",
+        "description": "WallStreetBets Creator Loses Trademark Dispute With Reddit&nbsp;&nbsp;Legal 500"
       },
       {
         "title": "Wall Street Bets On Abu Dhabi Finance Week Amid U.S.-Iran War And Saudi Troubles - JPMorgan Chase (NYSE:J - Benzinga",
@@ -1659,90 +1674,83 @@
         "description": "Wall Street Bets On Abu Dhabi Finance Week Amid U.S.-Iran War And Saudi Troubles - JPMorgan Chase (NYSE:J&nbsp;&nbsp;Benzinga"
       },
       {
-        "title": "Social Buzz: Wallstreetbets Stocks Mostly Higher Pre-Bell Tuesday; Oracle, Tesla to Rise - marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObVc1eUpjRGlDNUx6TmNfdHBJS2dScVg4eUVPQVpLS2x1a0puNW1WU0xxS3J4ejJPVy1idFNhaDZsWDJqWkM2QVNJclkyLUdHQXI1Qks5SmUxbDRWR0RuSWlQVVU4dUlFb3drcHE5ckN4SkZ1LVFOWlFudWhETVZJYXdCSjdxdlVXZUJ2MF9VbmRmdTNqUUNmSDBFcUFTRW0zZDRqOWc4R015d3RnRGxRQU5fT0x1aUF3N2ozZ0RHMzNpUW0wcmdDTjVlM1dwYUVzbGFGMA?oc=5",
+        "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-12-15T11:34:38",
-        "description": "Social Buzz: Wallstreetbets Stocks Mostly Higher Pre-Bell Tuesday; Oracle, Tesla to Rise&nbsp;&nbsp;marketscreener.com"
-      },
-      {
-        "title": "WallStreetBets Creator Loses Trademark Dispute With Reddit - Legal 500",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRURpWE5aMFA5TUItam41MWVnNkpQbTFucnNLUUgwM0VsSWZwRUprMndHWXVLRm5zcjRVdldlVTA0WmlXYzdOOHlEWHF2c29PM204VWZJV0FkSmpTMmlOVzBVR202cTNyY2ZDUVVuNm5fUVgxeGJja1RZcHhWenVtdlQ2MG5RdldWZUlFZ3VvVHhtR3dPLVd0a245MlQ4eUZGbTVHZ1hUUjVBYW9pQXFFNFhkOTFTTzNqZy1xLTY3SXFXd1NmVkQwTFhwMzU?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-09-23T06:20:46",
-        "description": "WallStreetBets Creator Loses Trademark Dispute With Reddit&nbsp;&nbsp;Legal 500"
+        "published": "2026-05-14T07:00:00",
+        "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
       }
     ]
   },
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7005.5,
-      "change": 106.5,
-      "change_percent": 1.54,
+      "price": 7017.0,
+      "change": 118.0,
+      "change_percent": 1.71,
       "name": "E-Mini S&P 500 Dec 26"
     },
     {
       "symbol": "NQ=F",
-      "price": 26285.0,
-      "change": 536.5,
-      "change_percent": 2.08,
+      "price": 26338.5,
+      "change": 590.0,
+      "change_percent": 2.29,
       "name": "Nasdaq 100 Dec 26"
     },
     {
       "symbol": "YM=F",
-      "price": 48303.0,
-      "change": 546.0,
-      "change_percent": 1.14,
+      "price": 48358.0,
+      "change": 601.0,
+      "change_percent": 1.26,
       "name": "Mini Dow Jones Indus.-$5 Dec 26"
     },
     {
       "symbol": "RTY=F",
-      "price": 2616.4,
-      "change": 27.8,
-      "change_percent": 1.07,
+      "price": 2619.8,
+      "change": 31.2,
+      "change_percent": 1.21,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 76.46,
-      "change": 0.38,
-      "change_percent": 0.5,
+      "price": 76.19,
+      "change": 0.11,
+      "change_percent": 0.14,
       "name": "Crude Oil Jan 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3685.8,
-      "change": -52.3,
-      "change_percent": -1.4,
+      "price": 3680.6,
+      "change": -57.5,
+      "change_percent": -1.54,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 42.19,
-      "change": -0.74,
-      "change_percent": -1.73,
+      "price": 42.13,
+      "change": -0.81,
+      "change_percent": -1.88,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1275.4,
-      "change": -30.2,
-      "change_percent": -2.31,
+      "price": 1266.8,
+      "change": -38.8,
+      "change_percent": -2.97,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 878.0,
-      "change": -8.6,
-      "change_percent": -0.97,
+      "price": 874.0,
+      "change": -12.6,
+      "change_percent": -1.42,
       "name": "Palladium Mar 27"
     },
     {
       "symbol": "NG=F",
-      "price": 3.94,
+      "price": 3.93,
       "change": 0.08,
-      "change_percent": 2.18,
+      "change_percent": 2.05,
       "name": "Natural Gas Jan 27"
     }
   ],

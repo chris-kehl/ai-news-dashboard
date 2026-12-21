@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-21T09:16:36.593018",
-  "summary": "Key topics today:\n- - To Anthropic: \"Not a great way for paying back what you learned from others\" (r/HackerNews, 101 pts)\n- - Unexpected goal drift during use of an internal model (r/HackerNews, 101 pts)\n- - Yubikey-Agent, Now with Post-Quantum SSH Keys (r/HackerNews, 101 pts)\n- - Mixture-of-Loops Transformer (r/HackerNews, 101 pts)\n- - Goodbye, Anthropic (r/HackerNews, 101 pts)",
+  "timestamp": "2026-12-21T09:26:24.920055",
+  "summary": "Key topics today:\n- - OpenAI Voyager announced (r/HackerNews, 201 pts)\n- - To Anthropic: \"Not a great way for paying back what you learned from others\" (r/HackerNews, 101 pts)\n- - Unexpected goal drift during use of an internal model (r/HackerNews, 101 pts)\n- - Yubikey-Agent, Now with Post-Quantum SSH Keys (r/HackerNews, 101 pts)\n- - Mixture-of-Loops Transformer (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "watch",
@@ -28,14 +28,6 @@
     },
     {
       "type": "buy",
-      "asset": "RGTI",
-      "price": 13.21,
-      "change": 26.78,
-      "category": "stock",
-      "text": "RGTI +26.8% momentum @ $13.21"
-    },
-    {
-      "type": "buy",
       "asset": "ONDS",
       "price": 4.68,
       "change": 25.47,
@@ -51,6 +43,14 @@
       "text": "ANT +18.0% momentum @ $155.07"
     },
     {
+      "type": "buy",
+      "asset": "XE",
+      "price": 9.51,
+      "change": 14.58,
+      "category": "stock",
+      "text": "XE +14.6% momentum @ $9.51"
+    },
+    {
       "type": "watch",
       "asset": "AI SECTOR",
       "price": null,
@@ -60,6 +60,14 @@
     }
   ],
   "reddit": [
+    {
+      "title": "OpenAI Voyager announced",
+      "subreddit": "HackerNews",
+      "score": 201,
+      "comments": 0,
+      "url": "https://openai.com/index/voyager/",
+      "created": ""
+    },
     {
       "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
       "subreddit": "HackerNews",
@@ -131,20 +139,12 @@
       "comments": 0,
       "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
       "created": ""
-    },
-    {
-      "title": "Meta Spies on Muse Conversations",
-      "subreddit": "HackerNews",
-      "score": 1,
-      "comments": 0,
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-21T14:16:26.061903",
+    "timestamp": "2026-12-21T14:25:58.011087",
     "prices": [
       {
         "name": "Bittensor",
@@ -446,15 +446,8 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-21T14:15:47.230939",
+    "timestamp": "2026-12-21T14:25:20.077105",
     "trending": [
-      {
-        "symbol": "RGTI",
-        "price": 13.21,
-        "change": 2.79,
-        "change_percent": 26.78,
-        "name": "Rigetti Computing, Inc."
-      },
       {
         "symbol": "ONDS",
         "price": 4.68,
@@ -519,6 +512,13 @@
         "name": "Alphabet Inc."
       },
       {
+        "symbol": "AMZN",
+        "price": 264.38,
+        "change": 14.09,
+        "change_percent": 5.63,
+        "name": "Amazon.com, Inc."
+      },
+      {
         "symbol": "META",
         "price": 712.46,
         "change": 34.55,
@@ -528,16 +528,16 @@
       {
         "symbol": ".SPX",
         "price": 7301.33,
-        "change": 104.73,
-        "change_percent": 1.46,
+        "change": 327.25,
+        "change_percent": 4.69,
         "name": "S&P 500"
       },
       {
         "symbol": ".DJI",
         "price": 49574.63,
-        "change": 600.84,
-        "change_percent": 1.23,
-        "name": "DJIA"
+        "change": 1658.21,
+        "change_percent": 3.46,
+        "name": "Dow Jones Industrial Average"
       },
       {
         "symbol": "VKTX",
@@ -982,30 +982,12 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-21T14:16:08.839874",
+    "timestamp": "2026-12-21T14:25:41.720876",
     "items": [
       {
-        "symbol": "SPX",
-        "price": 7301.33,
-        "change": 1.46,
-        "type": "index"
-      },
-      {
-        "symbol": "DJI",
-        "price": 49574.63,
-        "change": 1.23,
-        "type": "index"
-      },
-      {
-        "symbol": "NDX",
-        "price": 27826.762,
-        "change": 1.53,
-        "type": "index"
-      },
-      {
         "symbol": "VIX",
-        "price": 17.36,
-        "change": -0.17,
+        "price": 17.33,
+        "change": -0.35,
         "type": "index"
       },
       {
@@ -1016,50 +998,50 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7409.5,
-        "change": 0.51,
+        "price": 7411.0,
+        "change": 0.53,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 28227.0,
-        "change": 0.39,
+        "price": 28231.25,
+        "change": 0.4,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 50206.0,
-        "change": 0.41,
+        "price": 50195.0,
+        "change": 0.38,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2715.0,
-        "change": 0.28,
+        "price": 2714.8,
+        "change": 0.27,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 81.68,
-        "change": 1.23,
+        "price": 81.87,
+        "change": 1.46,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3643.9,
-        "change": -0.92,
+        "price": 3640.4,
+        "change": -1.02,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 42.58,
-        "change": -1.28,
+        "price": 42.55,
+        "change": -1.37,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1319.1,
-        "change": -0.11,
+        "price": 1315.8,
+        "change": -0.36,
         "type": "future"
       },
       {
@@ -1070,44 +1052,44 @@
       },
       {
         "symbol": "NG=F",
-        "price": 3.53,
-        "change": -1.23,
+        "price": 3.51,
+        "change": -1.79,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 166.46,
-        "change": -4.25,
+        "price": 166.83,
+        "change": -3.81,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 44947,
-        "change": -3.26,
+        "price": 45139,
+        "change": -2.88,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1484.36,
-        "change": -3.55,
+        "price": 1488.03,
+        "change": -3.29,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 57.55,
-        "change": -4.63,
+        "price": 57.79,
+        "change": -4.41,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.71,
-        "change": -2.67,
+        "price": 7.74,
+        "change": -2.4,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.76,
-        "change": -4.52,
+        "price": 5.77,
+        "change": -4.14,
         "type": "crypto"
       },
       {
@@ -1174,9 +1156,19 @@
   },
   "business": [
     {
-      "title": "US futures climb following last week\u2019s blistering pace",
+      "title": "World shares advance after US stocks rallied to their best 3-day stretch since April 2025",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5",
       "source": "AP News",
+      "category": "business",
+      "published": "Mon, 21 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFFqbWxoUFdFbV9nRENtWDRVNldlaUJDcml2bDJxYjZCQ3RVZzJZZjVFcnJTZjRucU1WVWVmVUMxTGpmSjg5Q0djeVZXZ0wtU2Iwcl8tckJNZXQ4TTFtZTcwZHRkN0VORk1qZG55aTRHM3BZanBuVE9mTHJ5SFR0UkVyN1lJdw?oc=5",
+      "source": "Axios",
       "category": "business",
       "published": "Mon, 21 Dec 2026 ",
       "description": "",
@@ -1194,9 +1186,9 @@
       "author": ""
     },
     {
-      "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5",
-      "source": "Bloomberg.com",
+      "title": "Stock futures climb on Monday, extending last week's 3-day Wall Street rally: Live updates",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3YnF4aldFRUQ3RzB6V25WQllKckpLclc1RWpxaVFPVEZHVjhueWpWbE45YWpsVjMxTWNpUG5NQjNsZVJtOEV3VVRXVkxPUWxTQWhLWGhoLXAxaVVPaVM5dTBtVWZVb0tWVzVEQ29BYlZUNWF5c3Q0?oc=5",
+      "source": "CNBC",
       "category": "business",
       "published": "Mon, 21 Dec 2026 ",
       "description": "",
@@ -1214,9 +1206,19 @@
       "author": ""
     },
     {
-      "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
-      "source": "Reuters",
+      "title": "Micron: Money Printer With A Floor (MU)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOW9SVi03TVdKS0dOSU9BbTZnMVVpVEJpWllUQ0tHaTVYN1o5UzkxYXR5QzlGeGxKWmM1aXZlVHExRlBXTVBqR05ZN2cyZEpOVGJTVEcyOEI1SUYyQURUYlR4WVZNVEN0cU5hY2FMb2QtOV9HNFNFVGdDUFdPRUU?oc=5",
+      "source": "Seeking Alpha",
+      "category": "business",
+      "published": "Mon, 21 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella takes aim at AI labs\u2019 pricing for cyber defense",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo?oc=5",
+      "source": "AP News",
       "category": "business",
       "published": "Mon, 21 Dec 2026 ",
       "description": "",
@@ -1227,26 +1229,6 @@
       "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc01Db2FIaFltSDM3WFppSktEbVJycER3Q0hiNnFJU3FfbGloTXpscndxcll0TWVmOFRoSjRVTDV4MjB2MmtPVHJURERXWk5IY3JvNlpNTzY0c283TldpQU5yMXJzUlJ0cWRBY29HNTBrMHh5Y2JkeWF0YWdPcXpvSzhUM2k?oc=5",
       "source": "NPR",
-      "category": "business",
-      "published": "Mon, 21 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Baby Spring Mix recalled in multiple states over possible listeria contamination",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZjc2ZmY1bjRnenRuMkhNejlrc2hBbnl2ZFhob085V3dPSDZWN3IxRmNjU3NVSWdTRk1vdHFFWkt2bXljRHJzeG5wcTdQNjRUM19wRVRPMVNPUmMxZ3lDYnlYUU93cEFlZm9ocXJ4WU4yWmd3bk5xTzQ4QWw1Nk1kQ0RPV21jT0dzQ1ZidTd3ZVpfS2k5Y1pV0gGcAUFVX3lxTFBCS3djVHBtMmNNT1pCM01GbHdwejB3NTNUWG42UTJ5OW9Iek5QUEVPSnZEWVhHUTVaV0hnTm5xakJfRDlYMmFWN0l4WlJrczJ0dDhFVjYzWkVEN3FiM2EwWWtaVDF1bFVPSGlhWHMxVUg2cTZvSE9oa2dhZGJxTk5CeXY1dFMyQVA3M2prOWZLWmN3SVFSdURFZnlxag?oc=5",
-      "source": "Fox Business",
-      "category": "business",
-      "published": "Mon, 21 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Micron: Money Printer With A Floor (MU)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOW9SVi03TVdKS0dOSU9BbTZnMVVpVEJpWllUQ0tHaTVYN1o5UzkxYXR5QzlGeGxKWmM1aXZlVHExRlBXTVBqR05ZN2cyZEpOVGJTVEcyOEI1SUYyQURUYlR4WVZNVEN0cU5hY2FMb2QtOV9HNFNFVGdDUFdPRUU?oc=5",
-      "source": "Seeking Alpha",
       "category": "business",
       "published": "Mon, 21 Dec 2026 ",
       "description": "",
@@ -1276,16 +1258,6 @@
       "author": ""
     },
     {
-      "title": "Exclusive: Qualcomm passes on the fix many expected for its next flagship Snapdragon",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcExaVVFzMGx0MEVvdnlKd3NjQ21sWHhjZU5lY2VuNlpSaWdhRUtQZUZJdVpOVmJkRWZJeUhHdTV6ZXBfNEEwaFRDZ09qd0ZHZ3hud185a0NTaXdoQUltMl9TcDlDaHlmcFF3cXJUTEZMRzM1T1NsY212NWc5akNRbjNXcndaZ2xwUFU1S21zZ0pRcjl1MGNQczJOeUdGRWpXdE5YZjFaNFIxY09ZVzdBZHFuM05SRmZvOTNvOVZKN2UyLWRvTWJZ?oc=5",
-      "source": "Notebookcheck",
-      "category": "business",
-      "published": "Mon, 21 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "Honor plans new ARRI imaging features for Magic 10 series",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNW5YWWszeUpBcFJLQjJoMFBZZDNxSkwxV2tLeDdGVW15Q0VBMzYxamZ5ZTFLRmNiZDdBZ0N3d3U5WG0tTUdCVDdSeUFwZWsyajlTaFJYZEdaU2lCbUgtQVFVUkxzN2xUVFlKS2RJTnYxY1pYaTJZcHFCWG1hXzg5VnhfT0lhb1RpR3dLSFh6SUlVQdIBlwFBVV95cUxPQy1TM21XOGJDeUloRjk4bV9ENHB3VUdoQktVd2pDeExGMV9BRUxlWVJWMVczTUh5ZFA1YWpWZGtyODBOamlwMHBCdV85Y2twU1lyLXdtY0JRckdnNVhlcjloQm1yT2k5azMtSlZSdVlXTVVndW5GcFEyS1g4ZmhCYjJuSWJQSmdnX2JqOEJ4X0lCYVpBQ0F3?oc=5",
       "source": "Huawei Central",
@@ -1306,16 +1278,6 @@
       "author": ""
     },
     {
-      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYTdkcHNDRHA4LTBqZXpUaVZWRDZGcXlHcXRoOFV4aTVQbzNsa2FnZ0hQbTF5VXZyR1l6NExhaHhGZC16V1VYdXF5RkVMSXdNdW1PQ1E3UlJqREk1cHU1WTJfOHhOaDRmM1dEVzlQZGkwRTNCOHc3M3pPOW9UcUZtdHlqckVXVUdHUTNQNzlGZVRUQ3NVYndFZzctQnN2MFE5ZDh5RFhiY2NSR0hka1AwVQ?oc=5",
-      "source": "WIRED",
-      "category": "business",
-      "published": "Sun, 20 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "Switched at Birth, They Are Forging an Uneasy Partnership",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWhDZ2oyX2pUeUFnNE13bEtkOUZTM1h0TWw0TWtDR2JBb1hnSVY3MGJYUGNLdFVtdGNVNFFKaV80QzVYRlo1VGZuVm01Mk52Qm1NcUh0NDZaZ1lHNk1rYUJLYm9WcXJFOUx4TDNUQ1hPTDgzQ0ZlZE5XaFJKcDlKQy15U3NoTjBiNC0tZzA4Qjk?oc=5",
       "source": "The New York Times",
@@ -1326,9 +1288,29 @@
       "author": ""
     },
     {
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYTdkcHNDRHA4LTBqZXpUaVZWRDZGcXlHcXRoOFV4aTVQbzNsa2FnZ0hQbTF5VXZyR1l6NExhaHhGZC16V1VYdXF5RkVMSXdNdW1PQ1E3UlJqREk1cHU1WTJfOHhOaDRmM1dEVzlQZGkwRTNCOHc3M3pPOW9UcUZtdHlqckVXVUdHUTNQNzlGZVRUQ3NVYndFZzctQnN2MFE5ZDh5RFhiY2NSR0hka1AwVQ?oc=5",
+      "source": "WIRED",
+      "category": "business",
+      "published": "Sun, 20 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
       "title": "Iran bans GTA VI over drug use, sexual content and 'unconventional relationships'",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRFE2ZW9wcThPMFZzWnlienZwSXBCVGFrcVhTYlgzZFczdVlXM2VMd2VGbE1hNUVjS21obW53NVgtNV9sRnhpQVZ3X3NkdlM3WlNLTDQ2eTRfVk9nNlhDcDdPVXVQVXhaT2FBUnFmMDdPcE5iTjl5VDlYZENLWl93NEFzZU0wanBxelctTTUtcXZIMC1Ma1B2OUdtaC02MFFoQVgyeWV0MHRWQi1HSGxSMFdzOUYwZw?oc=5",
       "source": "KSL News",
+      "category": "business",
+      "published": "Sun, 20 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xcnRONEpROUwzZ1RpeFZKRTk4MmdjX29JSGRuNW9heVBaZ0pkWnFuRmJRUm10Y0pZUGFSYmRKa2kwSFowcloyRGsyWVdmWkF2d1V1U3U2clBfTjFwbEdhdXd3czlrb0dMNkRnc2FGUGR3Mko4cE9CUVg5TQ?oc=5",
+      "source": "Polygon.com",
       "category": "business",
       "published": "Sun, 20 Dec 2026 ",
       "description": "",
@@ -1394,14 +1376,6 @@
       "relevance_score": 4
     },
     {
-      "title": "Football match in Benin halted after swarm of bees invades pitch",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "Mon, 21 Dec 2026 ",
-      "description": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
-      "relevance_score": 4
-    },
-    {
       "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
       "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
       "source": "Al Jazeera",
@@ -1415,6 +1389,14 @@
       "source": "Al Jazeera",
       "published": "Mon, 21 Dec 2026 ",
       "description": "Observers label Eisenkot&#039;s visit a photo op, but the stakes are high amid falling US support for Israel.",
+      "relevance_score": 4
+    },
+    {
+      "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+      "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "Mon, 21 Dec 2026 ",
+      "description": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
       "relevance_score": 4
     },
     {
@@ -1460,100 +1442,100 @@
   ],
   "github": [
     {
-      "name": "openclaw/openclaw",
-      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-      "stars": 396550,
-      "language": "TypeScript",
-      "url": "https://github.com/openclaw/openclaw",
-      "updated": "2026-12-21T13:16:27Z"
-    },
-    {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude ",
-      "stars": 326033,
+      "stars": 326069,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "updated": "2026-12-21T13:15:17Z"
+      "updated": "2026-12-21T14:24:16Z"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 275071,
+      "stars": 275085,
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated": "2026-12-21T13:14:29Z"
+      "updated": "2026-12-21T14:25:14Z"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our ",
-      "stars": 222555,
+      "stars": 222578,
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated": "2026-12-21T13:15:36Z"
+      "updated": "2026-12-21T14:26:02Z"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 217546,
+      "stars": 217578,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated": "2026-12-21T13:13:59Z"
+      "updated": "2026-12-21T14:24:16Z"
     },
     {
-      "name": "n8n-io/n8n",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, ",
-      "stars": 214840,
-      "language": "TypeScript",
-      "url": "https://github.com/n8n-io/n8n",
-      "updated": "2026-12-21T13:16:22Z"
+      "name": "Significant-Gravitas/AutoGPT",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with yo",
+      "stars": 188662,
+      "language": "Python",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "updated": "2026-12-21T14:21:27Z"
     },
     {
-      "name": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile an",
-      "stars": 201165,
-      "language": "TypeScript",
-      "url": "https://github.com/stablyai/orca",
-      "updated": "2026-12-21T13:16:51Z"
+      "name": "huggingface/transformers",
+      "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal",
+      "stars": 170090,
+      "language": "Python",
+      "url": "https://github.com/huggingface/transformers",
+      "updated": "2026-12-21T13:56:50Z"
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude C",
-      "stars": 163435,
+      "stars": 163461,
       "language": "Python",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "updated": "2026-12-21T13:12:22Z"
+      "updated": "2026-12-21T14:23:47Z"
+    },
+    {
+      "name": "langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, ",
+      "stars": 163455,
+      "language": "Python",
+      "url": "https://github.com/langgenius/dify",
+      "updated": "2026-12-21T14:17:12Z"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it",
+      "stars": 129120,
+      "language": "Rust",
+      "url": "https://github.com/pbakaus/impeccable",
+      "updated": "2026-12-21T14:21:18Z"
+    },
+    {
+      "name": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "stars": 123366,
+      "language": "TypeScript",
+      "url": "https://github.com/immich-app/immich",
+      "updated": "2026-12-21T14:25:51Z"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CL",
-      "stars": 122637,
+      "stars": 122650,
       "language": "Python",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "updated": "2026-12-21T13:15:09Z"
+      "updated": "2026-12-21T14:23:22Z"
     },
     {
-      "name": "career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands ",
-      "stars": 89799,
-      "language": "JavaScript",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "updated": "2026-12-21T13:09:23Z"
-    },
-    {
-      "name": "hugohe3/ppt-master",
-      "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts",
-      "stars": 86009,
-      "language": "Python",
-      "url": "https://github.com/hugohe3/ppt-master",
-      "updated": "2026-12-21T13:14:41Z"
-    },
-    {
-      "name": "rohitg00/ai-engineering-from-scratch",
-      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "stars": 83805,
-      "language": "Python",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "updated": "2026-12-21T13:15:54Z"
+      "name": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "stars": 107290,
+      "language": "TypeScript",
+      "url": "https://github.com/pingdotgg/t3code",
+      "updated": "2026-12-21T14:25:36Z"
     }
   ],
   "nasdaq_data": {
@@ -1562,7 +1544,7 @@
     "changePercent": 1.53,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Mon 21 Dec: 27,826.76, up +1.53% -- BULLISH. price above SMA20, RSI 56.0 building, MACD bullish, strong +1.53% move. Counter: none. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-21T09:16:34.239166"
+    "timestamp": "2026-12-21T09:26:22.454453"
   },
   "sticky": {
     "cnbc": [
@@ -1701,58 +1683,58 @@
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7409.5,
-      "change": 37.5,
-      "change_percent": 0.51,
+      "price": 7411.0,
+      "change": 39.0,
+      "change_percent": 0.53,
       "name": "E-Mini S&P 500 Mar 27"
     },
     {
       "symbol": "NQ=F",
-      "price": 28226.25,
-      "change": 108.0,
-      "change_percent": 0.38,
+      "price": 28227.75,
+      "change": 109.5,
+      "change_percent": 0.39,
       "name": "Nasdaq 100 Mar 27"
     },
     {
       "symbol": "YM=F",
-      "price": 50202.0,
-      "change": 199.0,
-      "change_percent": 0.4,
+      "price": 50197.0,
+      "change": 194.0,
+      "change_percent": 0.39,
       "name": "Mini Dow Jones Indus.-$5 Mar 27"
     },
     {
       "symbol": "RTY=F",
-      "price": 2714.9,
-      "change": 7.5,
-      "change_percent": 0.28,
+      "price": 2714.8,
+      "change": 7.4,
+      "change_percent": 0.27,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 81.7,
-      "change": 1.01,
-      "change_percent": 1.25,
+      "price": 81.9,
+      "change": 1.21,
+      "change_percent": 1.5,
       "name": "Crude Oil Feb 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3645.6,
-      "change": -32.3,
-      "change_percent": -0.88,
+      "price": 3640.1,
+      "change": -37.8,
+      "change_percent": -1.03,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 42.61,
-      "change": -0.53,
-      "change_percent": -1.23,
+      "price": 42.54,
+      "change": -0.59,
+      "change_percent": -1.38,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1319.7,
-      "change": -0.9,
-      "change_percent": -0.07,
+      "price": 1315.5,
+      "change": -5.1,
+      "change_percent": -0.39,
       "name": "Platinum Jan 27"
     },
     {
@@ -1764,9 +1746,9 @@
     },
     {
       "symbol": "NG=F",
-      "price": 3.53,
-      "change": -0.04,
-      "change_percent": -1.23,
+      "price": 3.5,
+      "change": -0.07,
+      "change_percent": -1.88,
       "name": "Natural Gas Jan 27"
     }
   ],

@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-20T21:16:33.680932",
-  "summary": "Key topics today:\n- - Anthropic to block Claude from being used to pretrain new AI models (r/HackerNews, 401 pts)\n- - OpenAI halts AI experiment after agents begin pursuing own goals (r/HackerNews, 301 pts)\n- - Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography (r/HackerNews, 201 pts)\n- - Anthropic's developer backlash has officially broken a GitHub record (r/HackerNews, 101 pts)\n- - Mixture-of-Loops Transformer (r/HackerNews, 101 pts)",
+  "timestamp": "2026-12-20T21:22:35.787548",
+  "summary": "Key topics today:\n- - Anthropic to block Claude from being used to pretrain new AI models (r/HackerNews, 401 pts)\n- - OpenAI halts AI experiment after agents begin pursuing own goals (r/HackerNews, 301 pts)\n- - Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography (r/HackerNews, 201 pts)\n- - Goodbye, Anthropic (r/HackerNews, 101 pts)\n- - Anthropic's developer backlash has officially broken a GitHub record (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "watch",
@@ -28,19 +28,19 @@
     },
     {
       "type": "buy",
+      "asset": "ONDS",
+      "price": 4.68,
+      "change": 25.47,
+      "category": "stock",
+      "text": "ONDS +25.5% momentum @ $4.68"
+    },
+    {
+      "type": "buy",
       "asset": "ANT",
       "price": 155.07,
       "change": 18.01,
       "category": "stock",
       "text": "ANT +18.0% momentum @ $155.07"
-    },
-    {
-      "type": "buy",
-      "asset": "NVDA",
-      "price": 141.22,
-      "change": 14.55,
-      "category": "stock",
-      "text": "NVDA +14.6% momentum @ $141.22"
     },
     {
       "type": "watch",
@@ -77,6 +77,14 @@
       "created": ""
     },
     {
+      "title": "Goodbye, Anthropic",
+      "subreddit": "HackerNews",
+      "score": 101,
+      "comments": 0,
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "created": ""
+    },
+    {
       "title": "Anthropic's developer backlash has officially broken a GitHub record",
       "subreddit": "HackerNews",
       "score": 101,
@@ -90,14 +98,6 @@
       "score": 101,
       "comments": 0,
       "url": "https://arxiv.org/abs/2611.34923",
-      "created": ""
-    },
-    {
-      "title": "Goodbye, Anthropic",
-      "subreddit": "HackerNews",
-      "score": 101,
-      "comments": 0,
-      "url": "https://verne.sh/goodbye-anthropic/",
       "created": ""
     },
     {
@@ -136,7 +136,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-21T02:16:23.356808",
+    "timestamp": "2026-12-21T02:22:25.597771",
     "prices": [
       {
         "name": "Bittensor",
@@ -438,7 +438,7 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-21T02:15:45.237681",
+    "timestamp": "2026-12-21T02:21:47.460916",
     "trending": [
       {
         "symbol": "RGTI",
@@ -448,6 +448,13 @@
         "name": "Rigetti Computing, Inc."
       },
       {
+        "symbol": "ONDS",
+        "price": 4.68,
+        "change": 0.95,
+        "change_percent": 25.47,
+        "name": "Ondas Inc"
+      },
+      {
         "symbol": "ANT",
         "price": 155.07,
         "change": 23.67,
@@ -455,11 +462,46 @@
         "name": "Anthropic, PBC"
       },
       {
-        "symbol": "GOOGN",
-        "price": 41.9,
-        "change": 2.1,
-        "change_percent": 5.28,
-        "name": "Alphabet Inc. - Depositary Shar"
+        "symbol": "CRWD",
+        "price": 255.14,
+        "change": 20.01,
+        "change_percent": 8.51,
+        "name": "CrowdStrike Holdings, Inc."
+      },
+      {
+        "symbol": "TSLA",
+        "price": 393.33,
+        "change": 29.77,
+        "change_percent": 8.19,
+        "name": "Tesla, Inc."
+      },
+      {
+        "symbol": "MSFT",
+        "price": 452.15,
+        "change": 29.86,
+        "change_percent": 7.07,
+        "name": "Microsoft Corporation"
+      },
+      {
+        "symbol": "PANW",
+        "price": 487.45,
+        "change": 32.18,
+        "change_percent": 7.07,
+        "name": "Palo Alto Networks, Inc."
+      },
+      {
+        "symbol": "GOOG",
+        "price": 278.61,
+        "change": 16.65,
+        "change_percent": 6.36,
+        "name": "Alphabet Inc."
+      },
+      {
+        "symbol": "META",
+        "price": 712.46,
+        "change": 34.55,
+        "change_percent": 5.1,
+        "name": "Meta Platforms, Inc."
       },
       {
         "symbol": "SPCX",
@@ -470,17 +512,10 @@
       },
       {
         "symbol": "NQ=F",
-        "price": 28100.25,
-        "change": 729.57,
-        "change_percent": 2.67,
+        "price": 28144.75,
+        "change": 774.07,
+        "change_percent": 2.83,
         "name": "Nasdaq 100 Mar 27"
-      },
-      {
-        "symbol": "ES=F",
-        "price": 7367.5,
-        "change": 152.44,
-        "change_percent": 2.11,
-        "name": "E-Mini S&P 500 Mar 27"
       },
       {
         "symbol": ".SPX",
@@ -497,27 +532,6 @@
         "name": "DJIA"
       },
       {
-        "symbol": "^N225",
-        "price": 61071.99,
-        "change": 589.64,
-        "change_percent": 0.97,
-        "name": "Nikkei 225"
-      },
-      {
-        "symbol": "YM=F",
-        "price": 49963.0,
-        "change": 439.0,
-        "change_percent": 0.89,
-        "name": "Mini Dow Jones Indus.-$5 Mar 27"
-      },
-      {
-        "symbol": "WM",
-        "price": 236.37,
-        "change": 2.05,
-        "change_percent": 0.87,
-        "name": "Waste Management, Inc."
-      },
-      {
         "symbol": ".RUT",
         "price": 2687.168,
         "change": 19.3,
@@ -526,24 +540,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 46108.29,
-        "change": -297.25,
-        "change_percent": -0.64,
+        "price": 46145.58,
+        "change": -259.96,
+        "change_percent": -0.56,
         "name": "Bitcoin USD"
-      },
-      {
-        "symbol": "GC=F",
-        "price": 3682.2,
-        "change": 4.3,
-        "change_percent": 0.12,
-        "name": "Gold Feb 27"
-      },
-      {
-        "symbol": "CL=F",
-        "price": 81.28,
-        "change": 0.03,
-        "change_percent": 0.04,
-        "name": "Crude Oil Feb 27"
       }
     ],
     "meme_momentum": [
@@ -974,7 +974,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-21T02:16:06.412533",
+    "timestamp": "2026-12-21T02:22:09.333831",
     "items": [
       {
         "symbol": "SPX",
@@ -1008,98 +1008,98 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7366.75,
-        "change": 2.1,
+        "price": 7373.0,
+        "change": 2.19,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 28097.75,
-        "change": 2.66,
+        "price": 28147.75,
+        "change": 2.84,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 49965.0,
+        "price": 49963.0,
         "change": 0.89,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2704.8,
-        "change": 2.02,
+        "price": 2705.4,
+        "change": 2.05,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 81.27,
-        "change": 0.02,
+        "price": 81.39,
+        "change": 0.17,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3680.9,
-        "change": 0.08,
+        "price": 3679.6,
+        "change": 0.05,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 43.3,
-        "change": 1.3,
+        "price": 43.37,
+        "change": 1.46,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1325.2,
-        "change": 0.31,
+        "price": 1326.6,
+        "change": 0.42,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 932.5,
-        "change": 2.69,
+        "price": 932.0,
+        "change": 2.63,
         "type": "future"
       },
       {
         "symbol": "NG=F",
         "price": 3.52,
-        "change": -1.46,
+        "change": -1.54,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 168.44,
-        "change": -4.32,
+        "price": 169.03,
+        "change": -3.75,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 46087,
-        "change": -1.45,
+        "price": 46123,
+        "change": -1.2,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1516.26,
-        "change": -2.58,
+        "price": 1517.37,
+        "change": -2.36,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 59.02,
-        "change": -1.27,
+        "price": 59.13,
+        "change": -0.97,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.79,
-        "change": -0.63,
+        "price": 7.8,
+        "change": -0.53,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
         "price": 5.93,
-        "change": -1.99,
+        "change": -1.83,
         "type": "crypto"
       },
       {
@@ -1554,7 +1554,7 @@
     "changePercent": 1.53,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Sun 20 Dec: 27,826.76, up +1.53% -- BULLISH. price above SMA20, RSI 56.0 building, MACD bullish, strong +1.53% move. Counter: none. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-20T21:16:31.068852"
+    "timestamp": "2026-12-20T21:22:32.404960"
   },
   "sticky": {
     "cnbc": [
@@ -1626,18 +1626,18 @@
         "description": "Wallstreetbets Favorites Slipped Before Friday\u2019s Open&nbsp;&nbsp;Finimize"
       },
       {
+        "title": "Social Buzz: Wallstreetbets Stocks Mostly Declining Premarket Friday; Micron Technology, Sandisk to Open Lower - marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa2VJdFNqUmh6cHJvbk8xYnlkVmhiclRNdlZXMW5XTV9iUFNuNFg0dzBVWldsd04zVThOYV8xRHZrM19GUHkzOXJGaFZlejdwcHQ0SmpXb0o0a0Z0MTVyeFNlb0JHUnpHRko1WENpbjN5anJjYmd5aXlJdEFndzE2V3phSVh5b1ZsOHNZWkRJMjFPSlNSSHUzTDJiTTFaclM2ejM3eGdUcGJSUWY4S2J5Q0EzWEdwRzFfVU4xWGRIdDdhd1ZMS21Nd0ZBaW5SMTdLSnMwbFAtdFc0ZG1EejNLT2VxQQ?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-12-18T11:46:14",
+        "description": "Social Buzz: Wallstreetbets Stocks Mostly Declining Premarket Friday; Micron Technology, Sandisk to Open Lower&nbsp;&nbsp;marketscreener.com"
+      },
+      {
         "title": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUU1GS3VXWkF5SS1WNDVVeDZZN0pDVk9DOF9ZVnRfcGVLNzV3TDdBTjE0WFRJSzAxTFYtYWhNNFVHN01QOEZubTZJMmJOa1BkTXJZRks4WTM5aEszb2VHVDhNa21GdTR4b3lpa0NxaFpMdUE2djFHb1U4RjRSRF9NeGVWZ0IxXzVQVUVpZ3lzX3N5dWFpU090ZGdmQmtidHg5ZmdYOA?oc=5",
         "source": "r/wallstreetbets",
         "published": "2026-12-20T02:15:00",
         "description": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff&nbsp;&nbsp;Yahoo Finance"
-      },
-      {
-        "title": "Social Buzz: Wallstreetbets Stocks Mostly Higher Pre-Bell; Nvidia, Oracle to Rise, Beyond Meat to Fall - marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaVo4RUpUYnNuYkRPQU14emxqWWlRcV9HMzN2ME1MSzU1Yjc4MUhyMTBSd2tTSjdzUW5yYWJaMC1Ud2xISWRrTlFKbjhBeW84VVVYMFlwb0xvRGdReXBhVHZMUmFyZXpVQXJGampLaW5JVXBpQk9rOWNpU0pxLWVoc0FUVFlMVHNXYjh6QUhfWnozbURrVGpyTjdvZ2t0Y0hDZ2F5djhsRmVld0c3blAwZzYwdGtiTmhqS0ZvLUVPWF9YcmpqOUhhZ05wRHQzZldnWVNBd0JhSmU3ODdKVVlZUU5CVQ?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-12-16T11:38:31",
-        "description": "Social Buzz: Wallstreetbets Stocks Mostly Higher Pre-Bell; Nvidia, Oracle to Rise, Beyond Meat to Fall&nbsp;&nbsp;marketscreener.com"
       },
       {
         "title": "Wall Street bets on Anthropic widening its AI lead - Axios",
@@ -1661,18 +1661,18 @@
         "description": "\u2018This Is Not WallStreetBets\u2019: Chamath Palihapitiya, Trump\u2019s ex-AI Czar David Sacks Warn of AI Debt Crisis as SoftBank Credit Swaps Go \u2018Parabolic\u2019&nbsp;&nbsp;TradingView"
       },
       {
-        "title": "Nvidia surges 12% as Wall Street bets on AI again, but can the rally last? - Ynetnews",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SYkdhVndQTzdMcWpzS2w4OFFjOFJJVWxLSkJXMFRWVERuazhpV1NGcnhleDJ0b0tfTHA4MFd0WTNtSnZFRkZvWGM1RmVnQ1lBcHpYMktlQmJQaHJ4MkNoOGdB?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-12-18T10:24:08",
-        "description": "Nvidia surges 12% as Wall Street bets on AI again, but can the rally last?&nbsp;&nbsp;Ynetnews"
-      },
-      {
         "title": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers - Gayety",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQ1JoX0VmOWhhZ3l5YVRuNWtZZFd0bzc3SGhlc1d6RjlNN1EySnJKTC1Wc1BYbS1CRkIwUmh0Zzhrc1pfUlBQT0R1ZDY0RXJDQjAweWdmMHhUdXBXeEktbGNUdnNDZ19BZENLVlJQQQ?oc=5",
         "source": "r/wallstreetbets",
         "published": "2026-11-07T08:00:00",
         "description": "Grindr CEO George Arison\u2019s WallStreetBets AMA: Key Answers&nbsp;&nbsp;Gayety"
+      },
+      {
+        "title": "Nvidia surges 12% as Wall Street bets on AI again, but can the rally last? - Ynetnews",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SYkdhVndQTzdMcWpzS2w4OFFjOFJJVWxLSkJXMFRWVERuazhpV1NGcnhleDJ0b0tfTHA4MFd0WTNtSnZFRkZvWGM1RmVnQ1lBcHpYMktlQmJQaHJ4MkNoOGdB?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-12-18T10:24:08",
+        "description": "Nvidia surges 12% as Wall Street bets on AI again, but can the rally last?&nbsp;&nbsp;Ynetnews"
       },
       {
         "title": "Wall Street Bets: Digital trends, Churchill Downs, Genting - CDC Gaming",
@@ -1693,58 +1693,58 @@
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7367.25,
-      "change": 152.19,
-      "change_percent": 2.11,
+      "price": 7373.5,
+      "change": 158.44,
+      "change_percent": 2.2,
       "name": "E-Mini S&P 500 Mar 27"
     },
     {
       "symbol": "NQ=F",
-      "price": 28098.75,
-      "change": 728.07,
-      "change_percent": 2.66,
+      "price": 28150.0,
+      "change": 779.32,
+      "change_percent": 2.85,
       "name": "Nasdaq 100 Mar 27"
     },
     {
       "symbol": "YM=F",
-      "price": 49965.0,
-      "change": 441.0,
-      "change_percent": 0.89,
+      "price": 49962.0,
+      "change": 438.0,
+      "change_percent": 0.88,
       "name": "Mini Dow Jones Indus.-$5 Mar 27"
     },
     {
       "symbol": "RTY=F",
-      "price": 2705.1,
-      "change": 53.97,
-      "change_percent": 2.04,
+      "price": 2705.5,
+      "change": 54.37,
+      "change_percent": 2.05,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 81.28,
-      "change": 0.03,
-      "change_percent": 0.04,
+      "price": 81.39,
+      "change": 0.14,
+      "change_percent": 0.17,
       "name": "Crude Oil Feb 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3680.3,
-      "change": 2.4,
-      "change_percent": 0.07,
+      "price": 3679.8,
+      "change": 1.9,
+      "change_percent": 0.05,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 43.3,
-      "change": 0.55,
-      "change_percent": 1.3,
+      "price": 43.37,
+      "change": 0.62,
+      "change_percent": 1.46,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1324.8,
-      "change": 3.7,
-      "change_percent": 0.28,
+      "price": 1326.2,
+      "change": 5.1,
+      "change_percent": 0.39,
       "name": "Platinum Jan 27"
     },
     {
@@ -1758,7 +1758,7 @@
       "symbol": "NG=F",
       "price": 3.52,
       "change": -0.05,
-      "change_percent": -1.48,
+      "change_percent": -1.54,
       "name": "Natural Gas Jan 27"
     }
   ],

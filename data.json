@@ -1,30 +1,38 @@
 {
-  "timestamp": "2026-12-22T02:01:43.624355",
+  "timestamp": "2026-12-22T02:13:28.988950",
   "summary": "Key topics today:\n- - Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you (r/HackerNews, 201 pts)\n- - Upload your agent logs to accelerate open-source LLM research (r/HackerNews, 201 pts)\n- - Nvidia and SpaceXSI Join the Frontier Model Forum (r/HackerNews, 201 pts)\n- - Claude won't finish an XSS audit on my own website without \"Defense Access\" (r/HackerNews, 101 pts)\n- - DeepSeek prices may be causing Anthropic to influence government regulations (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "watch",
-      "asset": "ETH",
-      "price": 1451.1,
-      "change": -4.43,
+      "asset": "HYPE",
+      "price": 63.5,
+      "change": -4.5,
       "category": "crypto",
-      "text": "ETH -4.4% @ $1,451.10"
+      "text": "HYPE -4.5% @ $63.50"
+    },
+    {
+      "type": "watch",
+      "asset": "ETH",
+      "price": 1449.62,
+      "change": -4.45,
+      "category": "crypto",
+      "text": "ETH -4.5% @ $1,449.62"
     },
     {
       "type": "watch",
       "asset": "SOL",
-      "price": 56.67,
-      "change": -4.3,
+      "price": 56.62,
+      "change": -4.23,
       "category": "crypto",
-      "text": "SOL -4.3% @ $56.67"
+      "text": "SOL -4.2% @ $56.62"
     },
     {
-      "type": "watch",
-      "asset": "HYPE",
-      "price": 63.79,
-      "change": -4.29,
-      "category": "crypto",
-      "text": "HYPE -4.3% @ $63.79"
+      "type": "buy",
+      "asset": "CSBR",
+      "price": 13.1,
+      "change": 101.85,
+      "category": "stock",
+      "text": "CSBR +101.8% momentum @ $13.10"
     },
     {
       "type": "buy",
@@ -41,14 +49,6 @@
       "change": -29.64,
       "category": "stock",
       "text": "VKTX -29.6% drop @ $28.03"
-    },
-    {
-      "type": "buy",
-      "asset": "ASTS",
-      "price": 32.83,
-      "change": 26.46,
-      "category": "stock",
-      "text": "ASTS +26.5% momentum @ $32.83"
     },
     {
       "type": "watch",
@@ -144,63 +144,63 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-22T07:01:33.147551",
+    "timestamp": "2026-12-22T07:13:01.850208",
     "prices": [
       {
         "name": "Bittensor",
         "symbol": "TAO",
-        "price": 163.94,
-        "change_24h": -3.58,
-        "market_cap": 1923499273
+        "price": 163.4,
+        "change_24h": -3.84,
+        "market_cap": 1917134148
       },
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "price": 44695,
-        "change_24h": -2.5,
-        "market_cap": 899465435084
+        "price": 44772,
+        "change_24h": -2.23,
+        "market_cap": 901019060003
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "price": 1451.1,
-        "change_24h": -4.43,
-        "market_cap": 177507382635
+        "price": 1449.62,
+        "change_24h": -4.45,
+        "market_cap": 177327100952
       },
       {
         "name": "Tether",
         "symbol": "USDT",
-        "price": 0.999208,
-        "change_24h": -0.04,
-        "market_cap": 170041868587
+        "price": 0.999234,
+        "change_24h": -0.03,
+        "market_cap": 170046343259
       },
       {
         "name": "USDC",
         "symbol": "USDC",
-        "price": 0.999676,
-        "change_24h": -0.01,
-        "market_cap": 69090633392
+        "price": 0.999731,
+        "change_24h": -0.0,
+        "market_cap": 69094415871
       },
       {
         "name": "BNB",
         "symbol": "BNB",
-        "price": 436.15,
-        "change_24h": -2.33,
-        "market_cap": 57356847900
+        "price": 436.79,
+        "change_24h": -2.17,
+        "market_cap": 57441739418
       },
       {
         "name": "XRP",
         "symbol": "XRP",
-        "price": 0.738643,
-        "change_24h": -4.05,
-        "market_cap": 47085991707
+        "price": 0.737801,
+        "change_24h": -4.06,
+        "market_cap": 47032340047
       },
       {
         "name": "Solana",
         "symbol": "SOL",
-        "price": 56.67,
-        "change_24h": -4.3,
-        "market_cap": 33771732361
+        "price": 56.62,
+        "change_24h": -4.23,
+        "market_cap": 33744444876
       },
       {
         "name": "Figure Heloc",
@@ -212,16 +212,16 @@
       {
         "name": "TRON",
         "symbol": "TRX",
-        "price": 0.27729,
-        "change_24h": -0.92,
-        "market_cap": 26370276337
+        "price": 0.277293,
+        "change_24h": -1.04,
+        "market_cap": 26370552338
       },
       {
         "name": "Hyperliquid",
         "symbol": "HYPE",
-        "price": 63.79,
-        "change_24h": -4.29,
-        "market_cap": 15005304713
+        "price": 63.5,
+        "change_24h": -4.5,
+        "market_cap": 14937074655
       }
     ],
     "news": [
@@ -272,6 +272,30 @@
         "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "published": "Mon, 21 Dec 2026 ",
         "description": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png\" alt=\"JPMorgan extends blockchain deposit services to Japanese lenders: R"
+      },
+      {
+        "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
+        "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+        "published": "Tue, 22 Dec 2026 ",
+        "description": "Industry leaders argue speculation is a permanent market fixture simply moving into more mature and sophisticated corners of the crypto market."
+      },
+      {
+        "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+        "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+        "published": "Tue, 22 Dec 2026 ",
+        "description": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet."
+      },
+      {
+        "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+        "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+        "published": "Tue, 22 Dec 2026 ",
+        "description": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop."
+      },
+      {
+        "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+        "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+        "published": "Mon, 21 Dec 2026 ",
+        "description": "The legislation is on its way to President Trump's desk, but it doesn't address popular sports betting, focusing only on death, war, terrorism and assassination."
       }
     ]
   },
@@ -422,8 +446,15 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-22T07:00:43.044533",
+    "timestamp": "2026-12-22T07:12:30.823742",
     "trending": [
+      {
+        "symbol": "CSBR",
+        "price": 13.1,
+        "change": 6.61,
+        "change_percent": 101.85,
+        "name": "Champions Oncology, Inc."
+      },
       {
         "symbol": "XRX",
         "price": 1.07,
@@ -444,6 +475,13 @@
         "change": 6.87,
         "change_percent": 26.46,
         "name": "AST SpaceMobile, Inc."
+      },
+      {
+        "symbol": "HAWK",
+        "price": 23.0,
+        "change": 3.75,
+        "change_percent": 19.48,
+        "name": "HawkEye 360, Inc."
       },
       {
         "symbol": "RIVN",
@@ -467,39 +505,25 @@
         "name": "Roblox Corporation"
       },
       {
-        "symbol": "ELF",
-        "price": 101.29,
-        "change": -10.15,
-        "change_percent": -9.11,
-        "name": "e.l.f. Beauty, Inc."
+        "symbol": "0100.HK",
+        "price": 236.8,
+        "change": 18.0,
+        "change_percent": 8.23,
+        "name": "MINIMAX-W"
       },
       {
-        "symbol": "F",
-        "price": 12.5,
-        "change": 0.89,
-        "change_percent": 7.67,
-        "name": "Ford Motor Company"
+        "symbol": "COCO",
+        "price": 55.22,
+        "change": -4.21,
+        "change_percent": -7.08,
+        "name": "The Vita Coco Company, Inc."
       },
       {
         "symbol": "0175.HK",
-        "price": 14.24,
-        "change": 0.51,
-        "change_percent": 3.71,
+        "price": 14.23,
+        "change": 0.5,
+        "change_percent": 3.64,
         "name": "GEELY AUTO"
-      },
-      {
-        "symbol": "^GDAXI",
-        "price": 25786.97,
-        "change": 611.46,
-        "change_percent": 2.43,
-        "name": "DAX                           P"
-      },
-      {
-        "symbol": "^TWII",
-        "price": 38667.49,
-        "change": -853.2,
-        "change_percent": -2.16,
-        "name": "TSEC CAPITALIZATION WEIGHTED ST"
       },
       {
         "symbol": ".DJI",
@@ -951,7 +975,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-22T07:01:03.642260",
+    "timestamp": "2026-12-22T07:12:51.640238",
     "items": [
       {
         "symbol": "SPX",
@@ -979,98 +1003,98 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7406.75,
-        "change": -0.11,
+        "price": 7398.25,
+        "change": -0.22,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 28005.0,
-        "change": -0.61,
+        "price": 27949.0,
+        "change": -0.81,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 50308.0,
-        "change": 0.2,
+        "price": 50263.0,
+        "change": 0.11,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2715.2,
-        "change": -0.07,
+        "price": 2712.9,
+        "change": -0.15,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 81.48,
-        "change": -0.56,
+        "price": 81.78,
+        "change": -0.2,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3610.5,
-        "change": -0.7,
-        "type": "future"
-      },
-      {
-        "symbol": "SI=F",
-        "price": 41.62,
+        "price": 3609.0,
         "change": -0.74,
         "type": "future"
       },
       {
+        "symbol": "SI=F",
+        "price": 41.49,
+        "change": -1.05,
+        "type": "future"
+      },
+      {
         "symbol": "PL=F",
-        "price": 1305.8,
-        "change": -0.79,
+        "price": 1305.2,
+        "change": -0.84,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 900.0,
-        "change": -0.43,
+        "price": 901.0,
+        "change": -0.32,
         "type": "future"
       },
       {
         "symbol": "NG=F",
-        "price": 3.61,
-        "change": 3.12,
+        "price": 3.62,
+        "change": 3.6,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 163.93,
-        "change": -3.61,
+        "price": 163.4,
+        "change": -3.84,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 44808,
-        "change": -2.27,
+        "price": 44772,
+        "change": -2.23,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1453.34,
-        "change": -4.27,
+        "price": 1449.62,
+        "change": -4.45,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 56.66,
-        "change": -4.27,
+        "price": 56.62,
+        "change": -4.23,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.5,
-        "change": -4.14,
+        "price": 7.49,
+        "change": -4.26,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
         "price": 5.63,
-        "change": -5.25,
+        "change": -5.17,
         "type": "crypto"
       },
       {
@@ -1089,6 +1113,12 @@
         "symbol": "ASTS",
         "price": 32.83,
         "change": 26.46,
+        "type": "mover"
+      },
+      {
+        "symbol": "HAWK",
+        "price": 23.0,
+        "change": 19.48,
         "type": "mover"
       },
       {
@@ -1116,21 +1146,15 @@
         "type": "mover"
       },
       {
+        "symbol": "0100.HK",
+        "price": 235.6,
+        "change": 7.68,
+        "type": "mover"
+      },
+      {
         "symbol": "PLTR",
         "price": 207.04,
         "change": 6.28,
-        "type": "mover"
-      },
-      {
-        "symbol": "GME",
-        "price": 20.32,
-        "change": -4.29,
-        "type": "mover"
-      },
-      {
-        "symbol": "0175.HK",
-        "price": 14.24,
-        "change": 3.71,
         "type": "mover"
       }
     ]
@@ -1140,6 +1164,16 @@
       "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42UnZCbTNOeW5WdkpxN1JpM2RiT3B3MnIxazFHZjhnVFNYc2xjYWlkd2I4eTNRSTY2eDNhM0lOdjVUZ0w2ak1zUzhIV094U1hzU2NsX2k2QzlfWXp3eTBjNVBOMVlLMXIxLVdjLU9sOHJxdldfb0Y5Y3VjdllJUQ?oc=5",
       "source": "The New York Times",
+      "category": "business",
+      "published": "Tue, 22 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbW1TQ1NzNmpqRUR6d2hmdVZIakpHZmVINmdUMzV5dEdLUFM4WHhtTXpQVFZTUE1hVUowQWlSaHdmdDZUcDJjblZsSWVUMDB4MFRFNW1oRFM1QmM?oc=5",
+      "source": "BBC",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1160,16 +1194,6 @@
       "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQajJ1NmV2TzFYdDRlNmRBdllXSGFUVnZiSklrcXI0cm92aEJfcVBqNDVBQWdzUkZtVjRiVWVmUGQzdHdSWVBqd1EtV3RYbmZwWXVVUUI4MXlLSWZIMHlmcktoMnRreWx2T25PSUhOSWVrNHJpazMxVWozSFZRMDdNR0FRLXpUNTBQUHRHV3Z2WjJkbW0xZUJsNTdNUWtfWXpVVlc5SVB2Qm5OTUxjaUE?oc=5",
       "source": "AP News",
-      "category": "business",
-      "published": "Tue, 22 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbW1TQ1NzNmpqRUR6d2hmdVZIakpHZmVINmdUMzV5dEdLUFM4WHhtTXpQVFZTUE1hVUowQWlSaHdmdDZUcDJjblZsSWVUMDB4MFRFNW1oRFM1QmM?oc=5",
-      "source": "BBC",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1207,9 +1231,91 @@
       "author": ""
     },
     {
-      "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5",
-      "source": "Reuters",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFB2MmdtYWotbHpEUHU1V3hwYk1ZQzRnd0F5MXgzYU5nbGZRX2FCVnQ3RVNpTEdHcEoxd210X3FPQlctckpnSlVFMS1HRkx3LWpzQ2ZDMGp4eHRCT2l6VzBaTHNoaGdVdnU4TUpsNmJxb3Rpc1h1ZnlHX2ZYMEhhODhUN1g0VUNyWjFHMFRWb2hUQndYaDY4TWYxUjhJczNDWDhV?oc=5",
+      "source": "Ars Technica",
+      "category": "business",
+      "published": "Tue, 22 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    }
+  ],
+  "tech_business": [
+    {
+      "title": "Samsung\u2019s New Soundbar Floods Your Floor With Sound",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Dc05kZ3oxa1EyMFh0dUZMMlp6RERkY2JzTk5wWGtDN2ZDNWZNUTlGd05zVUlMV040Z1YwTFhoa05IRFk0bldQUFJlU3JFWDNOMGYyUVlrNWhVX2NScVVodUhzQ0I?oc=5",
+      "source": "Gizmodo",
+      "category": "business",
+      "published": "Mon, 21 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "The iPhone Duo Million Folds Test: The Hinge Could Last 32 Years",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGNlVOcFUzc3ZLWVFsZkZwMVRnWjBCZlVObU9yaTdBVFpmWXhaVTMzeGxVSk5NOXFUalBVb2ZscUhUVmxSd0I2bXM1SU9YcVlMMmpYWlNQTzEwYUJxdjVGVmRFVlh3eWVnWkFBTWV0SHo?oc=5",
+      "source": "CNET",
+      "category": "business",
+      "published": "Mon, 21 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Apple's 2026 Product of the Year",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5ZURGVjFtdGUxWVk0SURDcEpZRUVucWw3STZvZFBadjVvWU1qSXJFa2htMEtmR3Y4M1JTZ2VzU0FLR1A3cExuUFR1aUstMUVLMW1RTzhGak14OHhPbUxCN0Nkek9MNm14NUxwTTJVeTVWMGFWRGZr?oc=5",
+      "source": "MacRumors",
+      "category": "business",
+      "published": "Mon, 21 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Card-sized Android phone debuts with 5G connectivity, flip-up camera, and \"latest chipset\"",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUk1nTncwcDRLdUdfUW03UzlOY3d6NXZMLUFyYXR0cWJVdlNqYVpuNHI4V3l2X1dXWGFRLVVSdWE1bTVLOGNpVWxmQUFydUpicGRuRy1uS0hiVHZXeE51dEFsWEtGMUVEbUpENXZ5S3J6WkZHTG1ObnZtUnhnWVFTQmFwYVVjOXEzemVlYWZBUkdGUGJoM3Z2OXN6ZFRJTnBiWVkyQXdSaFZpZFBkc2RFckZxekJfcmFmTTJza1V3OENpSU1QQkpDTWtpcw?oc=5",
+      "source": "Notebookcheck",
+      "category": "business",
+      "published": "Mon, 21 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80aVZQbWNLN1NfbHNPMmhjSFFfVjViR1lLWE5OSVZ4bkRGOFlnU3BIUFhXNmxGa0JacVhhaWxEZ1JydlVKb3l2ZkZMVmNLSFhuZEkxdjR2Zm9LdEpad0JRNnZwRGQ2clc5amZzbA?oc=5",
+      "source": "The Verge",
+      "category": "business",
+      "published": "Mon, 21 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "I spent three months investigating Pangram's false positives, built my own AI detector, and found more than I bargained for",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVBQYVpMcWZiTmFkdW5ma1JpZmpFVDNDT3RVb0pUZEk4SEdLbGJVbXM4enZUMmJGZVdPYkdHYks4UmU4eDgxQklNNDY4dVpqcGdEaGtycmw0a1F3SEEyMEpYd0pqWTBOWWdmSTJzZG9pY3JiYUo0bTBFdmdhZi0yUURabWdfZjg0amVWaTZ0RmZkUk1CUVE5N1JQbnNNZw?oc=5",
+      "source": "XDA",
+      "category": "business",
+      "published": "Mon, 21 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "PC Players Can Grab These Free Steam Games And Holiday Giveaways Before December Ends",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdzFsbGNzcTJvdXVSM1JYdXFkTnhXdGNRd2Y3ckhJdjhPQ0JjVUxlbmxtYlNhek9xek1fRFRoR19Na0g4WWpsb0RzclBzeVQ5UC1qWlFBbnJvamhvQzhtaDhmSzVldEwtaG1uekhYc3NTMjJmdDlFSjV3dDhITDlrN18xM0VST1VPTDBwOVNuNVhDZXYzTjJZbnpaLV8xeGpMc1FqN3RXODhwdF9oakRYWTgxNXFVd3lPY283dFJoOThWUWRyQnd6eGRkYW4wNjVEOVpqRHhB?oc=5",
+      "source": "Forbes",
+      "category": "business",
+      "published": "Tue, 22 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Imran Khan's Top 11 Games of 2026",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IWEljU1RLU3R1bW9tSGlqMUhvdElSNTV4NkVEcWwxcDJYZGV4NUJESzFRTmxhYVhackRRdmo5cVlyOHlGT0JzS0Y0eFpVeFByYWRGVDhZcUlpak02N2dQZkVWclYxRDk5bkxvSTZ4WkU?oc=5",
+      "source": "Giant Bomb",
       "category": "business",
       "published": "Mon, 21 Dec 2026 ",
       "description": "",
@@ -1217,7 +1323,6 @@
       "author": ""
     }
   ],
-  "tech_business": [],
   "defense": [
     {
       "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
@@ -1344,42 +1449,34 @@
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude ",
-      "stars": 326425,
+      "stars": 326454,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "updated": "2026-12-22T06:00:04Z"
+      "updated": "2026-12-22T07:12:27Z"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 275284,
+      "stars": 275310,
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated": "2026-12-22T05:58:45Z"
+      "updated": "2026-12-22T07:09:40Z"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our ",
-      "stars": 222826,
+      "stars": 222842,
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated": "2026-12-22T06:00:02Z"
+      "updated": "2026-12-22T07:12:02Z"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 217901,
+      "stars": 217924,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated": "2026-12-22T06:00:50Z"
-    },
-    {
-      "name": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile an",
-      "stars": 202913,
-      "language": "TypeScript",
-      "url": "https://github.com/stablyai/orca",
-      "updated": "2026-12-22T06:01:40Z"
+      "updated": "2026-12-22T07:10:59Z"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
@@ -1387,55 +1484,63 @@
       "stars": 188668,
       "language": "Python",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "updated": "2026-12-22T04:54:41Z"
+      "updated": "2026-12-22T06:39:55Z"
     },
     {
       "name": "huggingface/transformers",
       "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal",
-      "stars": 170118,
+      "stars": 170123,
       "language": "Python",
       "url": "https://github.com/huggingface/transformers",
-      "updated": "2026-12-22T05:46:32Z"
+      "updated": "2026-12-22T07:06:30Z"
     },
     {
       "name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude C",
-      "stars": 163685,
+      "stars": 163705,
       "language": "Python",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "updated": "2026-12-22T06:00:44Z"
+      "updated": "2026-12-22T07:12:27Z"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, ",
-      "stars": 163500,
+      "stars": 163503,
       "language": "Python",
       "url": "https://github.com/langgenius/dify",
-      "updated": "2026-12-22T05:48:02Z"
+      "updated": "2026-12-22T07:05:31Z"
     },
     {
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it",
-      "stars": 129383,
+      "stars": 129405,
       "language": "Rust",
       "url": "https://github.com/pbakaus/impeccable",
-      "updated": "2026-12-22T05:56:53Z"
+      "updated": "2026-12-22T07:10:28Z"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CL",
-      "stars": 122790,
+      "stars": 122811,
       "language": "Python",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "updated": "2026-12-22T06:00:11Z"
+      "updated": "2026-12-22T07:11:45Z"
     },
     {
       "name": "career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands ",
-      "stars": 89960,
+      "stars": 89970,
       "language": "JavaScript",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "updated": "2026-12-22T06:01:02Z"
+      "updated": "2026-12-22T07:04:03Z"
+    },
+    {
+      "name": "hugohe3/ppt-master",
+      "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts",
+      "stars": 86135,
+      "language": "Python",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "updated": "2026-12-22T07:12:26Z"
     }
   ],
   "nasdaq_data": {
@@ -1444,7 +1549,7 @@
     "changePercent": 0.26,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Tue 22 Dec: 27,897.92, up +0.26% -- BULLISH. price above SMA20, RSI 53.2 building, MACD bullish. Counter: none. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-22T02:01:41.082065"
+    "timestamp": "2026-12-22T02:13:26.446111"
   },
   "sticky": {
     "cnbc": [
@@ -1583,72 +1688,72 @@
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7407.0,
-      "change": -7.75,
-      "change_percent": -0.1,
+      "price": 7398.25,
+      "change": -16.5,
+      "change_percent": -0.22,
       "name": "E-Mini S&P 500 Mar 27"
     },
     {
       "symbol": "NQ=F",
-      "price": 28005.5,
-      "change": -172.0,
-      "change_percent": -0.61,
+      "price": 27945.75,
+      "change": -231.75,
+      "change_percent": -0.82,
       "name": "Nasdaq 100 Mar 27"
     },
     {
       "symbol": "YM=F",
-      "price": 50308.0,
-      "change": 101.0,
-      "change_percent": 0.2,
+      "price": 50261.0,
+      "change": 54.0,
+      "change_percent": 0.11,
       "name": "Mini Dow Jones Indus.-$5 Mar 27"
     },
     {
       "symbol": "RTY=F",
-      "price": 2715.2,
-      "change": -1.9,
-      "change_percent": -0.07,
+      "price": 2712.9,
+      "change": -4.2,
+      "change_percent": -0.15,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 81.48,
-      "change": -0.46,
-      "change_percent": -0.56,
+      "price": 81.79,
+      "change": -0.15,
+      "change_percent": -0.18,
       "name": "Crude Oil Feb 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3610.5,
-      "change": -25.4,
-      "change_percent": -0.7,
+      "price": 3609.0,
+      "change": -26.9,
+      "change_percent": -0.74,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 41.62,
-      "change": -0.3,
-      "change_percent": -0.72,
+      "price": 41.49,
+      "change": -0.43,
+      "change_percent": -1.04,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1305.8,
-      "change": -10.4,
-      "change_percent": -0.79,
+      "price": 1305.2,
+      "change": -11.0,
+      "change_percent": -0.84,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 900.0,
-      "change": -3.9,
-      "change_percent": -0.43,
+      "price": 901.0,
+      "change": -2.9,
+      "change_percent": -0.32,
       "name": "Palladium Mar 27"
     },
     {
       "symbol": "NG=F",
-      "price": 3.61,
-      "change": 0.11,
-      "change_percent": 3.12,
+      "price": 3.62,
+      "change": 0.13,
+      "change_percent": 3.6,
       "name": "Natural Gas Jan 27"
     }
   ],

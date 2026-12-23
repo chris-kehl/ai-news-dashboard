@@ -1,22 +1,22 @@
 {
-  "timestamp": "2026-12-22T21:09:37.693275",
+  "timestamp": "2026-12-22T21:16:28.926594",
   "summary": "Key topics today:\n- - Cloudflare's Responsible AI page stops saying they don't train LLMs on your data (r/HackerNews, 201 pts)\n- - Mistral Discovery: Frontier AI in the hands of scientists (r/HackerNews, 101 pts)\n- - An update on OpenAI's approach to safety cases (r/HackerNews, 101 pts)\n- - Anthropic's Crypto-Notes (r/HackerNews, 101 pts)\n- - My challenge to everyone making TLA+ model checkers (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "watch",
       "asset": "BTC",
-      "price": 47184,
-      "change": 4.88,
+      "price": 46889,
+      "change": 4.19,
       "category": "crypto",
-      "text": "BTC +4.9% @ $47,184.00"
+      "text": "BTC +4.2% @ $46,889.00"
     },
     {
       "type": "watch",
-      "asset": "HYPE",
-      "price": 66.98,
-      "change": 3.67,
+      "asset": "TAO",
+      "price": 160.56,
+      "change": -3.27,
       "category": "crypto",
-      "text": "HYPE +3.7% @ $66.98"
+      "text": "TAO -3.3% @ $160.56"
     },
     {
       "type": "watch",
@@ -27,20 +27,20 @@
       "text": "FIGR_HELOC +3.2% @ $1.03"
     },
     {
+      "type": "sell",
+      "asset": "ZEC-USD",
+      "price": 740.52,
+      "change": -5.53,
+      "category": "stock",
+      "text": "ZEC-USD -5.5% drop @ $740.52"
+    },
+    {
       "type": "buy",
       "asset": "BB",
       "price": 13.39,
       "change": 5.27,
       "category": "stock",
       "text": "BB +5.3% momentum @ $13.39"
-    },
-    {
-      "type": "sell",
-      "asset": "ZEC-USD",
-      "price": 743.1,
-      "change": -5.2,
-      "category": "stock",
-      "text": "ZEC-USD -5.2% drop @ $743.10"
     },
     {
       "type": "sell",
@@ -101,14 +101,6 @@
       "created": ""
     },
     {
-      "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
-      "subreddit": "HackerNews",
-      "score": 101,
-      "comments": 0,
-      "url": "https://tools.imuxuan.com/agent-leak-scan/",
-      "created": ""
-    },
-    {
       "title": "Starship Caught",
       "subreddit": "HackerNews",
       "score": 1,
@@ -139,89 +131,97 @@
       "comments": 0,
       "url": "https://mistral.ai/pricing/",
       "created": ""
+    },
+    {
+      "title": "New York governor vetoes threat to the open web",
+      "subreddit": "HackerNews",
+      "score": 1,
+      "comments": 0,
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-23T02:09:28.755026",
+    "timestamp": "2026-12-23T02:16:19.320706",
     "prices": [
       {
         "name": "Bittensor",
         "symbol": "TAO",
-        "price": 161.71,
-        "change_24h": -2.86,
-        "market_cap": 1897328563
+        "price": 160.56,
+        "change_24h": -3.27,
+        "market_cap": 1884457865
       },
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "price": 47184,
-        "change_24h": 4.88,
-        "market_cap": 949539906916
+        "price": 46889,
+        "change_24h": 4.19,
+        "market_cap": 943619446060
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "price": 1522.44,
-        "change_24h": 2.45,
-        "market_cap": 186234444777
+        "price": 1511.74,
+        "change_24h": 1.77,
+        "market_cap": 184925942286
       },
       {
         "name": "Tether",
         "symbol": "USDT",
-        "price": 0.999032,
+        "price": 0.999031,
         "change_24h": -0.02,
-        "market_cap": 169763013494
+        "market_cap": 169762859533
       },
       {
         "name": "USDC",
         "symbol": "USDC",
-        "price": 0.999537,
+        "price": 0.999525,
         "change_24h": -0.02,
-        "market_cap": 69003536209
+        "market_cap": 68953607335
       },
       {
         "name": "BNB",
         "symbol": "BNB",
-        "price": 453.34,
-        "change_24h": 2.82,
-        "market_cap": 59617993087
+        "price": 450.35,
+        "change_24h": 2.15,
+        "market_cap": 59224248840
       },
       {
         "name": "XRP",
         "symbol": "XRP",
-        "price": 0.767534,
-        "change_24h": 2.14,
-        "market_cap": 48927709868
+        "price": 0.763365,
+        "change_24h": 1.65,
+        "market_cap": 48661961550
       },
       {
         "name": "Solana",
         "symbol": "SOL",
-        "price": 58.92,
-        "change_24h": 2.38,
-        "market_cap": 35142435969
+        "price": 58.42,
+        "change_24h": 1.67,
+        "market_cap": 34845385016
       },
       {
         "name": "Figure Heloc",
         "symbol": "FIGR_HELOC",
         "price": 1.033,
         "change_24h": 3.2,
-        "market_cap": 29579768351
+        "market_cap": 29579801176
       },
       {
         "name": "TRON",
         "symbol": "TRX",
-        "price": 0.283395,
-        "change_24h": 2.31,
-        "market_cap": 26951251369
+        "price": 0.283336,
+        "change_24h": 2.11,
+        "market_cap": 26945585484
       },
       {
         "name": "Hyperliquid",
         "symbol": "HYPE",
-        "price": 66.98,
-        "change_24h": 3.67,
-        "market_cap": 15751755847
+        "price": 66.34,
+        "change_24h": 2.83,
+        "market_cap": 15602573031
       }
     ],
     "news": [
@@ -381,20 +381,20 @@
       "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
     },
     {
+      "title": "LIVE:  Clint Eastwood dies at 96: ABC News Live",
+      "url": "https://abcnews.com/video/41463246/",
+      "source": "Abc News",
+      "category": "abc_news",
+      "published": "Tue, 22 Dec 2026 ",
+      "description": "24/7 coverage of breaking news and live events"
+    },
+    {
       "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
       "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
       "source": "Abc News",
       "category": "abc_news",
       "published": "Tue, 22 Dec 2026 ",
       "description": "Clint Eastwood has died at 96, ABC News confirmed."
-    },
-    {
-      "title": "LIVE:  ABC News Live",
-      "url": "https://abcnews.com/video/41463246/",
-      "source": "Abc News",
-      "category": "abc_news",
-      "published": "Fri, 18 Dec 2026 ",
-      "description": "24/7 coverage of breaking news and live events"
     },
     {
       "title": "'We'll see': Trump noncommittal on signing chip export control bill",
@@ -446,13 +446,13 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-23T02:08:51.746702",
+    "timestamp": "2026-12-23T02:15:42.627098",
     "trending": [
       {
         "symbol": "ZEC-USD",
-        "price": 743.1,
-        "change": -40.8,
-        "change_percent": -5.2,
+        "price": 740.52,
+        "change": -43.38,
+        "change_percent": -5.53,
         "name": "Zcash USD"
       },
       {
@@ -471,9 +471,9 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 46840.85,
-        "change": -1132.66,
-        "change_percent": -2.36,
+        "price": 46877.22,
+        "change": -1096.29,
+        "change_percent": -2.29,
         "name": "Bitcoin USD"
       },
       {
@@ -968,7 +968,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-23T02:09:12.659348",
+    "timestamp": "2026-12-23T02:16:02.908120",
     "items": [
       {
         "symbol": "SPX",
@@ -1002,110 +1002,110 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7375.75,
-        "change": -0.53,
+        "price": 7369.25,
+        "change": -0.61,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 27753.25,
-        "change": -1.51,
+        "price": 27704.25,
+        "change": -1.68,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 50175.0,
-        "change": -0.06,
+        "price": 50171.0,
+        "change": -0.07,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2697.4,
-        "change": -0.73,
+        "price": 2696.2,
+        "change": -0.77,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 84.13,
-        "change": 2.67,
+        "price": 84.15,
+        "change": 2.7,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3614.2,
-        "change": -0.6,
+        "price": 3613.0,
+        "change": -0.63,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 41.69,
-        "change": -0.55,
+        "price": 41.62,
+        "change": -0.73,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1312.0,
-        "change": -0.32,
+        "price": 1309.8,
+        "change": -0.49,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 904.5,
-        "change": 0.07,
+        "price": 904.0,
+        "change": 0.01,
         "type": "future"
       },
       {
         "symbol": "NG=F",
         "price": 3.52,
-        "change": 0.57,
+        "change": 0.46,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 160.75,
-        "change": -3.28,
+        "price": 160.67,
+        "change": -3.21,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 46804,
-        "change": 3.99,
+        "price": 46889,
+        "change": 4.21,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1509.48,
-        "change": 1.63,
+        "price": 1511.74,
+        "change": 1.76,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 58.29,
-        "change": 1.36,
+        "price": 58.42,
+        "change": 1.68,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.65,
-        "change": -0.22,
+        "price": 7.66,
+        "change": -0.08,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.68,
-        "change": -0.47,
+        "price": 5.7,
+        "change": -0.13,
         "type": "crypto"
+      },
+      {
+        "symbol": "ZEC-USD",
+        "price": 740.65,
+        "change": -5.52,
+        "type": "mover"
       },
       {
         "symbol": "BB",
         "price": 13.39,
         "change": 5.27,
-        "type": "mover"
-      },
-      {
-        "symbol": "ZEC-USD",
-        "price": 742.84,
-        "change": -5.24,
         "type": "mover"
       },
       {
@@ -1134,8 +1134,8 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 46850.74,
-        "change": -2.34,
+        "price": 46908.12,
+        "change": -2.22,
         "type": "mover"
       },
       {
@@ -1170,9 +1170,9 @@
       "author": ""
     },
     {
-      "title": "SpaceX to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch live",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1BFVXA4VkoxNUJXcWswdXhwcTNFZ2Y1bUVTbS13djBXd2hZcWZfQjlFZTEyTjBHbjBhVWQ0MVNkVXZqZzA1dUVySVY3RG8tNEtZdk1JSW9WdFJndlRPbHJyT2hlVzVub2NwQU1QM1JoTVAxaGFqcWpqcmhSb2dJQ0hndGdhMXJZZDRhSldldjVkTXBOYTdlU1hKeDFnWjNtV0hLZC1FaDlzaTdHVGJqREUwbGJ3Nk9IVzB3QmppZWpBMHlCVElJSg?oc=5",
-      "source": "Space",
+      "title": "SpaceX scores its first double catch of Starship in Elon Musk\u2019s drive for full rocket reusability",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
+      "source": "AP News",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1190,9 +1190,9 @@
       "author": ""
     },
     {
-      "title": "Universal Basic Capital: Billionaires Giving To \u2018Trump Accounts\u2019 Is Part Of Broader AI Plan",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObXVoekhsQjdwWTlHMTgwNGpGcEpRNVJURFBTdndrV0xVMFJFaWxaUFpibEIteTlZRkdSN0lBQ1BadXRiSjFxOWxpUlNTUmVZcnZCUUJHYzBySVdSVzJnWVFxZUpfbDNDeDVnTTA4MkktMlJmbFpXS0JwTks0OEJ4MFFQWEl1X3ppbE9FTS1SZDd3RlpYakpESHNpZHdSaDZPbnNkTjdCcElHYUEwc0U5NUpJTjVuUHI1VkN0d05aQXNtUmJ5TWZRSXRERWJJWV9rbHB1WldMd0V4N0t4SVQ0Y1RmYmVNMXpKVi1tTXVoUldLbm8?oc=5",
-      "source": "Forbes",
+      "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children\u2019s Privacy",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX2MyTEdCSFY2SkJOS1pILTBXVDAyNmxEMTV6TGlyMW9tZGFDYnlfNHdjb2EzZDhES2dfdlVqM2wtcTFGazkxZzcyTkk5OU5ybHgzc3JiMlFwRDZ3YndIWWJkVVlWd194dExOOEhUM2hqVkg4OFlHYWNpSDdmakNQQnJXMjZCVG1vek9BZmtiMHNiOXlhZVl2djJsVmVqalM0UnVtNFZUeVVydmJVWVdTeUtRT2JIWkx2ZjdEU3pNbURDOHE3M1llUTh1OFpjY19KVjJFM3kwV2czLW5Ha1F1NnJBZktQMXczV1dmdQ?oc=5",
+      "source": "Federal Trade Commission (.gov)",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1210,9 +1210,9 @@
       "author": ""
     },
     {
-      "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children\u2019s Privacy",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX2MyTEdCSFY2SkJOS1pILTBXVDAyNmxEMTV6TGlyMW9tZGFDYnlfNHdjb2EzZDhES2dfdlVqM2wtcTFGazkxZzcyTkk5OU5ybHgzc3JiMlFwRDZ3YndIWWJkVVlWd194dExOOEhUM2hqVkg4OFlHYWNpSDdmakNQQnJXMjZCVG1vek9BZmtiMHNiOXlhZVl2djJsVmVqalM0UnVtNFZUeVVydmJVWVdTeUtRT2JIWkx2ZjdEU3pNbURDOHE3M1llUTh1OFpjY19KVjJFM3kwV2czLW5Ha1F1NnJBZktQMXczV1dmdQ?oc=5",
-      "source": "Federal Trade Commission (.gov)",
+      "title": "Universal Basic Capital: Billionaires Giving To \u2018Trump Accounts\u2019 Is Part Of Broader AI Plan",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObXVoekhsQjdwWTlHMTgwNGpGcEpRNVJURFBTdndrV0xVMFJFaWxaUFpibEIteTlZRkdSN0lBQ1BadXRiSjFxOWxpUlNTUmVZcnZCUUJHYzBySVdSVzJnWVFxZUpfbDNDeDVnTTA4MkktMlJmbFpXS0JwTks0OEJ4MFFQWEl1X3ppbE9FTS1SZDd3RlpYakpESHNpZHdSaDZPbnNkTjdCcElHYUEwc0U5NUpJTjVuUHI1VkN0d05aQXNtUmJ5TWZRSXRERWJJWV9rbHB1WldMd0V4N0t4SVQ0Y1RmYmVNMXpKVi1tTXVoUldLbm8?oc=5",
+      "source": "Forbes",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1242,16 +1242,6 @@
   ],
   "tech_business": [
     {
-      "title": "Microsoft Resolves Xbox Outage, Citing Server Issue",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnNXRmtKZHZ3Z0t5SGUteFRSRTJfdEVZQXdHQXlNVWxVTk1PYlNpWFE0QW0wWE5oMXU5RXBGeWdLeTRpbXNEYWRYbXY5WWlHUl9tRnlMcHU0eXRKZGNnanl5ZEo1bm90TDJ0c3hjN1RmMTlTRUo4YnVPS3Q5RUphcEtRd3VZaGVtSUMyOEVybWhua0FkcjZvbzZFb29Wbzlm?oc=5",
-      "source": "WSJ",
-      "category": "business",
-      "published": "Tue, 22 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWpqM3RiWmg3d3huZWJUb3Eybk80cVNPWkt3RWdVRzJuZlZMTHY0RkFFNXR4aENMbGdfOGtzNG1aYlU3T1BjZy1tMUh5UjhlOUcxVVpYSmYyaEU1SUlneFFzWmdhMkI1aGQyNG5seVpucmdIUmJwc2pna0NvWkR3bDdidzJ0ckV1RUFHcmJoUjZoWElhaG1kWlVScnFvUQ?oc=5",
       "source": "TechCrunch",
@@ -1265,6 +1255,16 @@
       "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalpyNzhndEZ5T1VrelVISEh4djRyd2twbERKRW43M2U1RFNycmJTeVg0WXVDbFNyeV9CMjhwV0ZsZDVJd2IwTVE0aV92RDZrQ2I1aHpHS0dvUEJiblJtbGViOEUxOTk1NFcyVWhiQS00bldPZnlhVUFZbEY2SVpIWXhkNXpvNktGM0pRZEhVS2VyMkp4dFE?oc=5",
       "source": "9to5Mac",
+      "category": "business",
+      "published": "Tue, 22 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Microsoft Resolves Xbox Outage, Citing Server Issue",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnNXRmtKZHZ3Z0t5SGUteFRSRTJfdEVZQXdHQXlNVWxVTk1PYlNpWFE0QW0wWE5oMXU5RXBGeWdLeTRpbXNEYWRYbXY5WWlHUl9tRnlMcHU0eXRKZGNnanl5ZEo1bm90TDJ0c3hjN1RmMTlTRUo4YnVPS3Q5RUphcEtRd3VZaGVtSUMyOEVybWhua0FkcjZvbzZFb29Wbzlm?oc=5",
+      "source": "WSJ",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1340,6 +1340,14 @@
       "relevance_score": 11
     },
     {
+      "title": "Trump meets Israel\u2019s Eisenkot, says he has \u2018no immediate plan\u2019 on Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "Wed, 23 Dec 2026 ",
+      "description": "US president meets Israel&#039;s Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
+      "relevance_score": 8
+    },
+    {
       "title": "Russia pounds Ukraine\u2019s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
       "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
       "source": "Al Jazeera",
@@ -1396,6 +1404,14 @@
       "relevance_score": 4
     },
     {
+      "title": "Anti-Eisenkot government protests in Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "Wed, 23 Dec 2026 ",
+      "description": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot\u2019s government.",
+      "relevance_score": 4
+    },
+    {
       "title": "Eisenkot thanks \u2018best friend of Israel\u2019 Trump",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
       "source": "Al Jazeera",
@@ -1426,22 +1442,6 @@
       "published": "Mon, 21 Dec 2026 ",
       "description": "If signed into law, the legislation would impose blanket prohibitions on some of the most controversial prediction markets without addressing markets for sports.",
       "relevance_score": 3
-    },
-    {
-      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "Tue, 22 Dec 2026 ",
-      "description": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
-      "relevance_score": 3
-    },
-    {
-      "title": "Analysis: Chinese satellite weapon test marks \u2018Sputnik moment\u2019 in new space race",
-      "url": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
-      "source": "Defense News",
-      "published": "Tue, 22 Dec 2026 ",
-      "description": "When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the U.S. to it.",
-      "relevance_score": 2
     }
   ],
   "github": [
@@ -1548,7 +1548,7 @@
     "changePercent": -1.33,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Tue 22 Dec: 27,528.26, down -1.33% -- BEARISH. strong -1.33% selloff. Counter: price above SMA20, RSI 51.3 building, MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-22T21:09:35.367860"
+    "timestamp": "2026-12-22T21:16:26.512071"
   },
   "sticky": {
     "cnbc": [
@@ -1687,72 +1687,72 @@
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7374.5,
-      "change": -40.25,
-      "change_percent": -0.54,
+      "price": 7369.25,
+      "change": -45.5,
+      "change_percent": -0.61,
       "name": "E-Mini S&P 500 Mar 27"
     },
     {
       "symbol": "NQ=F",
-      "price": 27743.25,
-      "change": -434.25,
-      "change_percent": -1.54,
+      "price": 27704.0,
+      "change": -473.5,
+      "change_percent": -1.68,
       "name": "Nasdaq 100 Mar 27"
     },
     {
       "symbol": "YM=F",
-      "price": 50173.0,
-      "change": -34.0,
-      "change_percent": -0.07,
+      "price": 50167.0,
+      "change": -40.0,
+      "change_percent": -0.08,
       "name": "Mini Dow Jones Indus.-$5 Mar 27"
     },
     {
       "symbol": "RTY=F",
-      "price": 2697.0,
-      "change": -20.1,
-      "change_percent": -0.74,
+      "price": 2696.1,
+      "change": -21.0,
+      "change_percent": -0.77,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 84.13,
-      "change": 2.19,
-      "change_percent": 2.67,
+      "price": 84.15,
+      "change": 2.21,
+      "change_percent": 2.7,
       "name": "Crude Oil Feb 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3613.7,
-      "change": -22.2,
-      "change_percent": -0.61,
+      "price": 3613.0,
+      "change": -22.9,
+      "change_percent": -0.63,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 41.69,
-      "change": -0.23,
-      "change_percent": -0.55,
+      "price": 41.62,
+      "change": -0.31,
+      "change_percent": -0.73,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1312.0,
-      "change": -4.2,
-      "change_percent": -0.32,
+      "price": 1309.8,
+      "change": -6.4,
+      "change_percent": -0.49,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 904.5,
-      "change": 0.6,
-      "change_percent": 0.07,
+      "price": 904.0,
+      "change": 0.1,
+      "change_percent": 0.01,
       "name": "Palladium Mar 27"
     },
     {
       "symbol": "NG=F",
       "price": 3.52,
       "change": 0.02,
-      "change_percent": 0.57,
+      "change_percent": 0.46,
       "name": "Natural Gas Jan 27"
     }
   ],

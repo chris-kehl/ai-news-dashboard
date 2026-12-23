@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-23T02:01:31.200248",
-  "summary": "Key topics today:\n- - Cloudflare's Responsible AI page stops saying they don't train LLMs on your data (r/HackerNews, 201 pts)\n- - METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems (r/HackerNews, 201 pts)\n- - Mistral Discovery: Frontier AI in the hands of scientists (r/HackerNews, 101 pts)\n- - JP Morgan AI Tracker report [pdf] (r/HackerNews, 101 pts)\n- - UTM 5 brings snapshots and disposable VMs to Apple Virtualization (r/HackerNews, 1 pts)",
+  "timestamp": "2026-12-23T02:09:33.857690",
+  "summary": "Key topics today:\n- - METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems (r/HackerNews, 201 pts)\n- - Cloudflare's Responsible AI page stops saying they don't train LLMs on your data (r/HackerNews, 201 pts)\n- - Mistral Discovery: Frontier AI in the hands of scientists (r/HackerNews, 101 pts)\n- - JP Morgan AI Tracker report [pdf] (r/HackerNews, 101 pts)\n- - Update: Google took down the blog post on AI search and traffic declines (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "buy",
@@ -37,10 +37,10 @@
     {
       "type": "sell",
       "asset": "ZEC-USD",
-      "price": 711.12,
-      "change": -9.28,
+      "price": 711.62,
+      "change": -9.22,
       "category": "stock",
-      "text": "ZEC-USD -9.3% drop @ $711.12"
+      "text": "ZEC-USD -9.2% drop @ $711.62"
     },
     {
       "type": "buy",
@@ -61,19 +61,19 @@
   ],
   "reddit": [
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "subreddit": "HackerNews",
-      "score": 201,
-      "comments": 0,
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "created": ""
-    },
-    {
       "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
       "subreddit": "HackerNews",
       "score": 201,
       "comments": 0,
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "created": ""
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "subreddit": "HackerNews",
+      "score": 201,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=51016411",
       "created": ""
     },
     {
@@ -90,6 +90,14 @@
       "score": 101,
       "comments": 0,
       "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+      "created": ""
+    },
+    {
+      "title": "Update: Google took down the blog post on AI search and traffic declines",
+      "subreddit": "HackerNews",
+      "score": 101,
+      "comments": 0,
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "created": ""
     },
     {
@@ -131,20 +139,12 @@
       "comments": 0,
       "url": "https://mistral.ai/pricing/",
       "created": ""
-    },
-    {
-      "title": "New York governor vetoes threat to the open web",
-      "subreddit": "HackerNews",
-      "score": 1,
-      "comments": 0,
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-23T07:01:19.731712",
+    "timestamp": "2026-12-23T07:09:24.938169",
     "prices": [
       {
         "name": "Bittensor",
@@ -446,7 +446,7 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-23T07:00:42.099673",
+    "timestamp": "2026-12-23T07:08:48.656645",
     "trending": [
       {
         "symbol": "XRX",
@@ -457,17 +457,10 @@
       },
       {
         "symbol": "ZEC-USD",
-        "price": 711.12,
-        "change": -72.78,
-        "change_percent": -9.28,
+        "price": 711.62,
+        "change": -72.28,
+        "change_percent": -9.22,
         "name": "Zcash USD"
-      },
-      {
-        "symbol": "DAO",
-        "price": 16.31,
-        "change": -0.74,
-        "change_percent": -4.34,
-        "name": "Youdao, Inc."
       },
       {
         "symbol": "0700.HK",
@@ -484,6 +477,13 @@
         "name": "Coherent Corp."
       },
       {
+        "symbol": "USAR",
+        "price": 5.2,
+        "change": 0.11,
+        "change_percent": 2.16,
+        "name": "USA Rare Earth, Inc."
+      },
+      {
         "symbol": "MP",
         "price": 35.83,
         "change": 0.72,
@@ -498,10 +498,17 @@
         "name": "Strategy Inc"
       },
       {
+        "symbol": "^HSI",
+        "price": 22644.2,
+        "change": 429.4,
+        "change_percent": 1.93,
+        "name": "HANG SENG INDEX"
+      },
+      {
         "symbol": "BTC-USD",
-        "price": 47213.69,
-        "change": -759.82,
-        "change_percent": -1.58,
+        "price": 47281.67,
+        "change": -691.84,
+        "change_percent": -1.44,
         "name": "Bitcoin USD"
       },
       {
@@ -538,13 +545,6 @@
         "change": -31.09,
         "change_percent": -0.42,
         "name": "S&P 500"
-      },
-      {
-        "symbol": "SN",
-        "price": 253.36,
-        "change": 0.34,
-        "change_percent": 0.13,
-        "name": "SharkNinja, Inc."
       },
       {
         "symbol": ".DJI",
@@ -982,7 +982,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-23T07:01:03.453968",
+    "timestamp": "2026-12-23T07:09:08.784453",
     "items": [
       {
         "symbol": "SPX",
@@ -1010,110 +1010,104 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7366.75,
-        "change": -0.23,
+        "price": 7369.5,
+        "change": -0.19,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 27673.0,
-        "change": -0.51,
+        "price": 27692.25,
+        "change": -0.44,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 50180.0,
-        "change": 0.01,
+        "price": 50196.0,
+        "change": 0.04,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2693.3,
-        "change": -0.13,
+        "price": 2694.4,
+        "change": -0.09,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 83.49,
-        "change": -1.01,
+        "price": 83.38,
+        "change": -1.14,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3610.0,
-        "change": 0.07,
+        "price": 3608.9,
+        "change": 0.04,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 41.12,
-        "change": 0.35,
+        "price": 41.15,
+        "change": 0.42,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1299.5,
-        "change": -0.35,
+        "price": 1300.6,
+        "change": -0.26,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 896.5,
-        "change": 1.19,
+        "price": 896.0,
+        "change": 1.13,
         "type": "future"
       },
       {
         "symbol": "NG=F",
-        "price": 3.53,
-        "change": -1.48,
+        "price": 3.54,
+        "change": -1.2,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 161.69,
-        "change": -1.39,
+        "price": 161.21,
+        "change": -1.29,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 47226,
-        "change": 5.42,
+        "price": 47291,
+        "change": 5.66,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1521.5,
-        "change": 4.72,
+        "price": 1524.62,
+        "change": 5.18,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 58.51,
-        "change": 3.26,
+        "price": 58.64,
+        "change": 3.64,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
         "price": 7.66,
-        "change": 2.12,
+        "change": 2.3,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.68,
-        "change": 0.78,
+        "price": 5.69,
+        "change": 1.02,
         "type": "crypto"
       },
       {
         "symbol": "XRX",
         "price": 1.07,
         "change": 42.67,
-        "type": "mover"
-      },
-      {
-        "symbol": "ZEC-USD",
-        "price": 714.54,
-        "change": -8.85,
         "type": "mover"
       },
       {
@@ -1159,9 +1153,15 @@
         "type": "mover"
       },
       {
+        "symbol": "^HSI",
+        "price": 22644.9,
+        "change": 1.94,
+        "type": "mover"
+      },
+      {
         "symbol": "BTC-USD",
-        "price": 47261.51,
-        "change": -1.48,
+        "price": 47277.31,
+        "change": -1.45,
         "type": "mover"
       }
     ]
@@ -1173,16 +1173,6 @@
       "source": "Reuters",
       "category": "business",
       "published": "Wed, 23 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "China\u2019s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
-      "source": "Bloomberg.com",
-      "category": "business",
-      "published": "Tue, 22 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1218,6 +1208,16 @@
       "author": ""
     },
     {
+      "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+      "source": "Bloomberg.com",
+      "category": "business",
+      "published": "Wed, 23 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
       "title": "5 Dividend ETFs That Beat the S&P 500 in 2026",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU3Qxa1VXaHNEOUVnb1NsLTNnWkhsbW1PWlFGOEFsOElkTTNJYTZ3c0dHcU85c2FzUjZ3SFdrTGk2eW5ORDEwQWhWYUtQZkhNeWw2REJHSF9LUDdmOWxZalVzWmI1VUx5UUlZVXZIQWpUcTY4YkFXTHRwb0ZnZEt2QmE0SlNNS0tKZnozYlN0NW81eUNjUy1RRnRUQk5obTYtTmlB?oc=5",
       "source": "TradingView",
@@ -1228,9 +1228,9 @@
       "author": ""
     },
     {
-      "title": "Universal Basic Capital: Billionaires Giving To \u2018Trump Accounts\u2019 Is Part Of Broader AI Plan",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObXVoekhsQjdwWTlHMTgwNGpGcEpRNVJURFBTdndrV0xVMFJFaWxaUFpibEIteTlZRkdSN0lBQ1BadXRiSjFxOWxpUlNTUmVZcnZCUUJHYzBySVdSVzJnWVFxZUpfbDNDeDVnTTA4MkktMlJmbFpXS0JwTks0OEJ4MFFQWEl1X3ppbE9FTS1SZDd3RlpYakpESHNpZHdSaDZPbnNkTjdCcElHYUEwc0U5NUpJTjVuUHI1VkN0d05aQXNtUmJ5TWZRSXRERWJJWV9rbHB1WldMd0V4N0t4SVQ0Y1RmYmVNMXpKVi1tTXVoUldLbm8?oc=5",
-      "source": "Forbes",
+      "title": "WA power outages continue after snow interrupts big travel week",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY0ozRG9WTGFuakJYLVJWWnJsd1h5eGRBNzRWUllVaFI3eGpvTzFmd21zR2ZJS0h2R1RINnp5X2ZmSHk1MUU3SmVjVldiQ0RFZDNKWk1WaFN2V1N2cTlZLVl4NnVLdkFIaXl1alA4SjlZb3F6bnVqWlZWakVHR2FNbWhUVEtWRFNRTFNoRGVZeXZTSjMyZ21Vc1NRMlVMU09McTdjZE5tcWRLRTg?oc=5",
+      "source": "The Seattle Times",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1238,9 +1238,9 @@
       "author": ""
     },
     {
-      "title": "Jensen Huang breaks silence, addresses succession plan",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tT2NhZDNaQmNWRXQ4QUxhREVZM3h3dUNXVnc5RVhXZUxhMmI0ekZZUkk5N1hlcjAtV0x5YUQ5WVNHMTliMXZjZFJjSElmYzktM0hBOXUzWUd2WWh5OURpWXliNzNhV2R4cl9ORElVcFVaM0FKS2RfTTlDM3RkSzA?oc=5",
-      "source": "Semafor",
+      "title": "Universal Basic Capital: Billionaires Giving To \u2018Trump Accounts\u2019 Is Part Of Broader AI Plan",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObXVoekhsQjdwWTlHMTgwNGpGcEpRNVJURFBTdndrV0xVMFJFaWxaUFpibEIteTlZRkdSN0lBQ1BadXRiSjFxOWxpUlNTUmVZcnZCUUJHYzBySVdSVzJnWVFxZUpfbDNDeDVnTTA4MkktMlJmbFpXS0JwTks0OEJ4MFFQWEl1X3ppbE9FTS1SZDd3RlpYakpESHNpZHdSaDZPbnNkTjdCcElHYUEwc0U5NUpJTjVuUHI1VkN0d05aQXNtUmJ5TWZRSXRERWJJWV9rbHB1WldMd0V4N0t4SVQ0Y1RmYmVNMXpKVi1tTXVoUldLbm8?oc=5",
+      "source": "Forbes",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1270,21 +1270,21 @@
       "author": ""
     },
     {
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWRFcFljZW9XR3hHczZzQWR6NlMxWmZWbHZNMTQxSkdXdEZoV0p6Mk52aVc4M3c3SGs0a1g2eVBUb19KNjlLcVpqZXBvTFVJNmFlT0l5cmxLX3VPY0c5ZnFwczBQZldLYWcyMXZZRW1aQjJkcmxWcXF1VFE4eHYzTE9DeFBrWGlHQk05M1FIb00yWUxRekxnLVhLUTJYckNJWFY3Z2xtMHJuQThTTW1tVXZ2VdIBuAFBVV95cUxQZ19UMXU5eEpPY0pXVWZfYkhHblg4XzNNS0NRbzN5QUM3ZFpENEMyejR2YnJMeFlFMThfNnRMWjhLODVKRklJV0JuU1Q3b0E1UjA3TmJwREt2RlVYZjlGdlFUbllfNzI5SkQ0ZFl0d3N0WFBZRm1heWU1eE1TcWVQeUx0bGM3MERrMnRTb1B6MVpKSUFEMWRSVVY4RjFHOWt3bEJia01VbkdNZjQwTUU2bF85dnFaOGZS?oc=5",
-      "source": "BleepingComputer",
-      "category": "business",
-      "published": "Sat, 19 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "Google Home Received An Update In Time For Christmas: Here's What's Different",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDFVZl9BWExmdjVnc1h1NzVHMjg1Um83UG02bGZ3VXpxY3pHWnk5N21KQzRPSXBLWDZqQVNzRTdtdnFCazQyYkk1ZG5leVpnY1llMU9aSW1VZnFXckRsUWdlVFJ0WEk1Q280OXQwcDJGcF9iMWY4TW1mZUw4ZGJOSXlTdVd6cGM?oc=5",
       "source": "Engadget",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWRFcFljZW9XR3hHczZzQWR6NlMxWmZWbHZNMTQxSkdXdEZoV0p6Mk52aVc4M3c3SGs0a1g2eVBUb19KNjlLcVpqZXBvTFVJNmFlT0l5cmxLX3VPY0c5ZnFwczBQZldLYWcyMXZZRW1aQjJkcmxWcXF1VFE4eHYzTE9DeFBrWGlHQk05M1FIb00yWUxRekxnLVhLUTJYckNJWFY3Z2xtMHJuQThTTW1tVXZ2VdIBuAFBVV95cUxQZ19UMXU5eEpPY0pXVWZfYkhHblg4XzNNS0NRbzN5QUM3ZFpENEMyejR2YnJMeFlFMThfNnRMWjhLODVKRklJV0JuU1Q3b0E1UjA3TmJwREt2RlVYZjlGdlFUbllfNzI5SkQ0ZFl0d3N0WFBZRm1heWU1eE1TcWVQeUx0bGM3MERrMnRTb1B6MVpKSUFEMWRSVVY4RjFHOWt3bEJia01VbkdNZjQwTUU2bF85dnFaOGZS?oc=5",
+      "source": "BleepingComputer",
+      "category": "business",
+      "published": "Sat, 19 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1310,9 +1310,9 @@
       "author": ""
     },
     {
-      "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalpyNzhndEZ5T1VrelVISEh4djRyd2twbERKRW43M2U1RFNycmJTeVg0WXVDbFNyeV9CMjhwV0ZsZDVJd2IwTVE0aV92RDZrQ2I1aHpHS0dvUEJiblJtbGViOEUxOTk1NFcyVWhiQS00bldPZnlhVUFZbEY2SVpIWXhkNXpvNktGM0pRZEhVS2VyMkp4dFE?oc=5",
-      "source": "9to5Mac",
+      "title": "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGh1T3JTWnVLQm8zVkdpWUJKQXR1M01LTktXV2RfanI5YkN1RUdWLVBGSWt5SkxRS1dNc0J2OE01eEkyXzgxdVZQU2FHZWk4azdTcEVtcktpQ29nSklzSWhyVm5WQV9BTE9QY0VXbERtWlJnTUVnMGtBZnNEUjVpRGF4eW5zTlRlemJtSA?oc=5",
+      "source": "LinkedIn",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1320,9 +1320,9 @@
       "author": ""
     },
     {
-      "title": "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGh1T3JTWnVLQm8zVkdpWUJKQXR1M01LTktXV2RfanI5YkN1RUdWLVBGSWt5SkxRS1dNc0J2OE01eEkyXzgxdVZQU2FHZWk4azdTcEVtcktpQ29nSklzSWhyVm5WQV9BTE9QY0VXbERtWlJnTUVnMGtBZnNEUjVpRGF4eW5zTlRlemJtSA?oc=5",
-      "source": "LinkedIn",
+      "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalpyNzhndEZ5T1VrelVISEh4djRyd2twbERKRW43M2U1RFNycmJTeVg0WXVDbFNyeV9CMjhwV0ZsZDVJd2IwTVE0aV92RDZrQ2I1aHpHS0dvUEJiblJtbGViOEUxOTk1NFcyVWhiQS00bldPZnlhVUFZbEY2SVpIWXhkNXpvNktGM0pRZEhVS2VyMkp4dFE?oc=5",
+      "source": "9to5Mac",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1540,7 +1540,7 @@
     "changePercent": 0.26,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Wed 23 Dec: 27,528.26, up +0.26% -- BULLISH. price above SMA20, RSI 53.2 building, MACD bullish. Counter: none. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-23T02:01:26.174551"
+    "timestamp": "2026-12-23T02:09:31.570153"
   },
   "sticky": {
     "cnbc": [
@@ -1679,72 +1679,72 @@
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7366.5,
-      "change": -17.0,
-      "change_percent": -0.23,
+      "price": 7370.0,
+      "change": -13.5,
+      "change_percent": -0.18,
       "name": "E-Mini S&P 500 Mar 27"
     },
     {
       "symbol": "NQ=F",
-      "price": 27672.25,
-      "change": -142.25,
-      "change_percent": -0.51,
+      "price": 27693.75,
+      "change": -120.75,
+      "change_percent": -0.43,
       "name": "Nasdaq 100 Mar 27"
     },
     {
       "symbol": "YM=F",
-      "price": 50177.0,
-      "change": 3.0,
-      "change_percent": 0.01,
+      "price": 50198.0,
+      "change": 24.0,
+      "change_percent": 0.05,
       "name": "Mini Dow Jones Indus.-$5 Mar 27"
     },
     {
       "symbol": "RTY=F",
-      "price": 2693.3,
-      "change": -3.5,
-      "change_percent": -0.13,
+      "price": 2694.3,
+      "change": -2.5,
+      "change_percent": -0.09,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 83.49,
-      "change": -0.85,
-      "change_percent": -1.01,
+      "price": 83.44,
+      "change": -0.9,
+      "change_percent": -1.07,
       "name": "Crude Oil Feb 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3609.2,
-      "change": 1.9,
+      "price": 3609.0,
+      "change": 1.7,
       "change_percent": 0.05,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 41.12,
-      "change": 0.14,
-      "change_percent": 0.35,
+      "price": 41.15,
+      "change": 0.17,
+      "change_percent": 0.42,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1299.5,
-      "change": -4.5,
-      "change_percent": -0.35,
+      "price": 1300.6,
+      "change": -3.4,
+      "change_percent": -0.26,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 896.5,
-      "change": 10.5,
-      "change_percent": 1.19,
+      "price": 895.5,
+      "change": 9.5,
+      "change_percent": 1.07,
       "name": "Palladium Mar 27"
     },
     {
       "symbol": "NG=F",
-      "price": 3.53,
-      "change": -0.05,
-      "change_percent": -1.48,
+      "price": 3.54,
+      "change": -0.04,
+      "change_percent": -1.2,
       "name": "Natural Gas Jan 27"
     }
   ],

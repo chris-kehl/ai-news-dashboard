@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-23T04:16:35.356310",
-  "summary": "Key topics today:\n- - Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems (r/HackerNews, 201 pts)\n- - Cloudflare's Responsible AI page stops saying they don't train LLMs on your data (r/HackerNews, 201 pts)\n- - Targeted model compression leads to compute multipliers (r/HackerNews, 101 pts)\n- - Mistral Discovery: Frontier AI in the hands of scientists (r/HackerNews, 101 pts)\n- - Tell HN: Claude Is Stopping My Everything (r/HackerNews, 101 pts)",
+  "timestamp": "2026-12-23T04:21:44.885525",
+  "summary": "Key topics today:\n- - Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems (r/HackerNews, 201 pts)\n- - Cloudflare's Responsible AI page stops saying they don't train LLMs on your data (r/HackerNews, 201 pts)\n- - Targeted model compression leads to compute multipliers (r/HackerNews, 101 pts)\n- - Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia? (r/HackerNews, 101 pts)\n- - Mistral Discovery: Frontier AI in the hands of scientists (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "watch",
@@ -27,20 +27,12 @@
       "text": "XRP +3.1% @ $0.77"
     },
     {
-      "type": "buy",
-      "asset": "XRX",
-      "price": 1.07,
-      "change": 42.67,
-      "category": "stock",
-      "text": "XRX +42.7% momentum @ $1.07"
-    },
-    {
       "type": "sell",
       "asset": "ZEC-USD",
-      "price": 718.47,
-      "change": -8.4,
+      "price": 715.52,
+      "change": -8.77,
       "category": "stock",
-      "text": "ZEC-USD -8.4% drop @ $718.47"
+      "text": "ZEC-USD -8.8% drop @ $715.52"
     },
     {
       "type": "buy",
@@ -49,6 +41,14 @@
       "change": 5.27,
       "category": "stock",
       "text": "BB +5.3% momentum @ $13.39"
+    },
+    {
+      "type": "sell",
+      "asset": "GME",
+      "price": 20.32,
+      "change": -5.18,
+      "category": "stock",
+      "text": "GME -5.2% drop @ $20.32"
     },
     {
       "type": "watch",
@@ -82,6 +82,14 @@
       "score": 101,
       "comments": 0,
       "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "created": ""
+    },
+    {
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "subreddit": "HackerNews",
+      "score": 101,
+      "comments": 0,
+      "url": "https://news.ycombinator.com/item?id=51020354",
       "created": ""
     },
     {
@@ -131,20 +139,12 @@
       "comments": 0,
       "url": "https://news.ycombinator.com/item?id=51008888",
       "created": ""
-    },
-    {
-      "title": "Microsoft's 1.4B Buildings",
-      "subreddit": "HackerNews",
-      "score": 1,
-      "comments": 0,
-      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-23T09:16:24.379165",
+    "timestamp": "2026-12-23T09:21:36.026375",
     "prices": [
       {
         "name": "Bittensor",
@@ -446,20 +446,13 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-23T09:15:42.392941",
+    "timestamp": "2026-12-23T09:20:59.826833",
     "trending": [
       {
-        "symbol": "XRX",
-        "price": 1.07,
-        "change": 0.32,
-        "change_percent": 42.67,
-        "name": "Xerox Holdings Corporation"
-      },
-      {
         "symbol": "ZEC-USD",
-        "price": 718.47,
-        "change": -65.86,
-        "change_percent": -8.4,
+        "price": 715.52,
+        "change": -68.81,
+        "change_percent": -8.77,
         "name": "Zcash USD"
       },
       {
@@ -475,6 +468,13 @@
         "change": -8.8,
         "change_percent": -3.0,
         "name": "Coherent Corp."
+      },
+      {
+        "symbol": "USAR",
+        "price": 5.2,
+        "change": 0.11,
+        "change_percent": 2.16,
+        "name": "USA Rare Earth, Inc."
       },
       {
         "symbol": "MP",
@@ -499,16 +499,23 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47331.21,
-        "change": -652.31,
-        "change_percent": -1.36,
+        "price": 47266.22,
+        "change": -717.3,
+        "change_percent": -1.49,
         "name": "Bitcoin USD"
       },
       {
+        "symbol": "SPCX",
+        "price": 151.77,
+        "change": -2.23,
+        "change_percent": -1.45,
+        "name": "Space Exploration Technologies "
+      },
+      {
         "symbol": "^BSESN",
-        "price": 83060.1,
-        "change": -594.3,
-        "change_percent": -0.71,
+        "price": 82963.38,
+        "change": -691.02,
+        "change_percent": -0.83,
         "name": "S&P BSE SENSEX"
       },
       {
@@ -538,13 +545,6 @@
         "change": -31.09,
         "change_percent": -0.42,
         "name": "S&P 500"
-      },
-      {
-        "symbol": "SN",
-        "price": 253.36,
-        "change": 0.34,
-        "change_percent": 0.13,
-        "name": "SharkNinja, Inc."
       },
       {
         "symbol": ".DJI",
@@ -982,7 +982,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-23T09:16:03.228804",
+    "timestamp": "2026-12-23T09:21:20.169638",
     "items": [
       {
         "symbol": "SPX",
@@ -1004,8 +1004,8 @@
       },
       {
         "symbol": "VIX",
-        "price": 17.19,
-        "change": -0.92,
+        "price": 17.17,
+        "change": -1.04,
         "type": "index"
       },
       {
@@ -1016,98 +1016,98 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7393.75,
-        "change": 0.14,
+        "price": 7391.0,
+        "change": 0.1,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 27823.25,
-        "change": 0.03,
+        "price": 27812.25,
+        "change": -0.01,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 50319.0,
-        "change": 0.29,
+        "price": 50314.0,
+        "change": 0.28,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2701.6,
-        "change": 0.18,
+        "price": 2701.4,
+        "change": 0.17,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 82.3,
-        "change": -2.42,
+        "price": 82.34,
+        "change": -2.37,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3622.2,
-        "change": 0.41,
+        "price": 3622.9,
+        "change": 0.43,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 41.53,
-        "change": 1.34,
+        "price": 41.54,
+        "change": 1.39,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1315.9,
-        "change": 0.91,
+        "price": 1316.1,
+        "change": 0.93,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 907.0,
-        "change": 2.37,
+        "price": 908.0,
+        "change": 2.48,
         "type": "future"
       },
       {
         "symbol": "NG=F",
-        "price": 3.18,
-        "change": -11.18,
+        "price": 3.17,
+        "change": -11.32,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 163.34,
-        "change": -1.31,
+        "price": 163.4,
+        "change": -2.27,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 47342,
-        "change": 3.99,
+        "price": 47280,
+        "change": 3.71,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1522.43,
-        "change": 3.19,
+        "price": 1520.74,
+        "change": 3.05,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 59.09,
-        "change": 2.67,
+        "price": 59.0,
+        "change": 2.41,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
         "price": 7.74,
-        "change": 1.26,
+        "change": 1.11,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
         "price": 5.72,
-        "change": 0.19,
+        "change": 0.07,
         "type": "crypto"
       },
       {
@@ -1165,9 +1165,9 @@
         "type": "mover"
       },
       {
-        "symbol": "SPCX",
-        "price": 151.77,
-        "change": -1.45,
+        "symbol": "BTC-USD",
+        "price": 47280.26,
+        "change": -1.47,
         "type": "mover"
       }
     ]
@@ -1176,7 +1176,7 @@
     {
       "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "category": "business",
       "published": "Wed, 23 Dec 2026 ",
       "description": "",
@@ -1256,19 +1256,9 @@
   ],
   "tech_business": [
     {
-      "title": "Xbox Live Reports \u2018Major Outage\u2019 Preventing Users From Signing In",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kT2FqUmM0RlRFVkFERFJTM0ZlQUR6Ui1ZN19IeEh4dnZFSk9tOUVRVkVGamtGbzh2RUMtNjFLV0EwTk4ybC1HOGF3QzBIS2I3ZHA4YzY5RTFPVXlES2hjRjZiZV9FWDFjUndYeXRNNVF3Z2pfS1N0VXVrdnk?oc=5",
-      "source": "Variety",
-      "category": "business",
-      "published": "Tue, 22 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWpqM3RiWmg3d3huZWJUb3Eybk80cVNPWkt3RWdVRzJuZlZMTHY0RkFFNXR4aENMbGdfOGtzNG1aYlU3T1BjZy1tMUh5UjhlOUcxVVpYSmYyaEU1SUlneFFzWmdhMkI1aGQyNG5seVpucmdIUmJwc2pna0NvWkR3bDdidzJ0ckV1RUFHcmJoUjZoWElhaG1kWlVScnFvUQ?oc=5",
-      "source": "TechCrunch",
+      "title": "Microsoft Resolves Xbox Outage, Citing Server Issue",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnNXRmtKZHZ3Z0t5SGUteFRSRTJfdEVZQXdHQXlNVWxVTk1PYlNpWFE0QW0wWE5oMXU5RXBGeWdLeTRpbXNEYWRYbXY5WWlHUl9tRnlMcHU0eXRKZGNnanl5ZEo1bm90TDJ0c3hjN1RmMTlTRUo4YnVPS3Q5RUphcEtRd3VZaGVtSUMyOEVybWhua0FkcjZvbzZFb29Wbzlm?oc=5",
+      "source": "WSJ",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1289,6 +1279,16 @@
       "title": "Google Home Received An Update In Time For Christmas: Here's What's Different",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDFVZl9BWExmdjVnc1h1NzVHMjg1Um83UG02bGZ3VXpxY3pHWnk5N21KQzRPSXBLWDZqQVNzRTdtdnFCazQyYkk1ZG5leVpnY1llMU9aSW1VZnFXckRsUWdlVFJ0WEk1Q280OXQwcDJGcF9iMWY4TW1mZUw4ZGJOSXlTdVd6cGM?oc=5",
       "source": "Engadget",
+      "category": "business",
+      "published": "Tue, 22 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWpqM3RiWmg3d3huZWJUb3Eybk80cVNPWkt3RWdVRzJuZlZMTHY0RkFFNXR4aENMbGdfOGtzNG1aYlU3T1BjZy1tMUh5UjhlOUcxVVpYSmYyaEU1SUlneFFzWmdhMkI1aGQyNG5seVpucmdIUmJwc2pna0NvWkR3bDdidzJ0ckV1RUFHcmJoUjZoWElhaG1kWlVScnFvUQ?oc=5",
+      "source": "TechCrunch",
       "category": "business",
       "published": "Tue, 22 Dec 2026 ",
       "description": "",
@@ -1554,7 +1554,7 @@
     "changePercent": 0.26,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Wed 23 Dec: 27,528.26, up +0.26% -- BULLISH. price above SMA20, RSI 53.2 building, MACD bullish. Counter: none. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-23T04:16:30.722472"
+    "timestamp": "2026-12-23T04:21:42.934427"
   },
   "sticky": {
     "cnbc": [
@@ -1693,37 +1693,37 @@
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7393.75,
-      "change": 10.25,
-      "change_percent": 0.14,
+      "price": 7390.75,
+      "change": 7.25,
+      "change_percent": 0.1,
       "name": "E-Mini S&P 500 Mar 27"
     },
     {
       "symbol": "NQ=F",
-      "price": 27826.75,
-      "change": 12.25,
-      "change_percent": 0.04,
+      "price": 27808.75,
+      "change": -5.75,
+      "change_percent": -0.02,
       "name": "Nasdaq 100 Mar 27"
     },
     {
       "symbol": "YM=F",
-      "price": 50321.0,
-      "change": 147.0,
-      "change_percent": 0.29,
+      "price": 50314.0,
+      "change": 140.0,
+      "change_percent": 0.28,
       "name": "Mini Dow Jones Indus.-$5 Mar 27"
     },
     {
       "symbol": "RTY=F",
-      "price": 2701.5,
-      "change": 4.7,
+      "price": 2701.4,
+      "change": 4.6,
       "change_percent": 0.17,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 82.3,
-      "change": -2.04,
-      "change_percent": -2.42,
+      "price": 82.35,
+      "change": -1.99,
+      "change_percent": -2.36,
       "name": "Crude Oil Feb 27"
     },
     {
@@ -1735,30 +1735,30 @@
     },
     {
       "symbol": "SI=F",
-      "price": 41.55,
-      "change": 0.57,
-      "change_percent": 1.4,
+      "price": 41.53,
+      "change": 0.55,
+      "change_percent": 1.35,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1315.9,
-      "change": 11.9,
-      "change_percent": 0.91,
+      "price": 1316.2,
+      "change": 12.2,
+      "change_percent": 0.94,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 907.0,
-      "change": 21.0,
-      "change_percent": 2.37,
+      "price": 908.0,
+      "change": 22.0,
+      "change_percent": 2.48,
       "name": "Palladium Mar 27"
     },
     {
       "symbol": "NG=F",
-      "price": 3.18,
+      "price": 3.17,
       "change": -0.4,
-      "change_percent": -11.18,
+      "change_percent": -11.32,
       "name": "Natural Gas Jan 27"
     }
   ],

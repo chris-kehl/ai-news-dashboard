@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T20:16:31.966986",
+  "timestamp": "2026-12-23T20:24:51.897714",
   "summary": "Key topics today:\n- - Tell HN: OpenAI is nerfing their models too, even with Daybreak (r/HackerNews, 301 pts)\n- - Deterministic GPU training and inference with integers instead of floats (r/HackerNews, 301 pts)\n- - Show HN: Tracking HN sentiment on AI labs and their models (r/HackerNews, 201 pts)\n- - Firecracker vs. GVisor for AI Agent Sandboxes (r/HackerNews, 201 pts)\n- - Ono-Sendai Model 7 (r/HackerNews, 201 pts)",
   "signals": [
     {
@@ -9,6 +9,14 @@
       "change": 3.88,
       "category": "crypto",
       "text": "TAO +3.9% @ $169.12"
+    },
+    {
+      "type": "sell",
+      "asset": "DJT",
+      "price": 2.42,
+      "change": -10.37,
+      "category": "stock",
+      "text": "DJT -10.4% drop @ $2.42"
     },
     {
       "type": "buy",
@@ -25,14 +33,6 @@
       "change": -7.17,
       "category": "stock",
       "text": "ANT -7.2% drop @ $137.85"
-    },
-    {
-      "type": "buy",
-      "asset": "CRML",
-      "price": 2.52,
-      "change": 6.78,
-      "category": "stock",
-      "text": "CRML +6.8% momentum @ $2.52"
     },
     {
       "type": "watch",
@@ -101,19 +101,19 @@
       "created": ""
     },
     {
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "subreddit": "HackerNews",
-      "score": 101,
-      "comments": 0,
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "created": ""
-    },
-    {
       "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
       "subreddit": "HackerNews",
       "score": 101,
       "comments": 0,
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "created": ""
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "subreddit": "HackerNews",
+      "score": 101,
+      "comments": 0,
+      "url": "https://devin.ai/blog/neon-vs-opus",
       "created": ""
     },
     {
@@ -128,7 +128,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-24T01:16:22.929177",
+    "timestamp": "2026-12-24T01:24:42.851646",
     "prices": [
       {
         "name": "Bittensor",
@@ -430,8 +430,15 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-24T01:15:42.047878",
+    "timestamp": "2026-12-24T01:24:07.077987",
     "trending": [
+      {
+        "symbol": "DJT",
+        "price": 2.42,
+        "change": -0.28,
+        "change_percent": -10.37,
+        "name": "Trump Media & Technology Group "
+      },
       {
         "symbol": "USAR",
         "price": 5.58,
@@ -461,11 +468,11 @@
         "name": "CoreWeave, Inc."
       },
       {
-        "symbol": "CMRC",
-        "price": 3.43,
-        "change": 0.11,
-        "change_percent": 3.46,
-        "name": "Commerce.com, Inc. - Series 1"
+        "symbol": "UUUU",
+        "price": 6.09,
+        "change": 0.27,
+        "change_percent": 4.64,
+        "name": "Energy Fuels Inc"
       },
       {
         "symbol": "GPRO",
@@ -496,6 +503,13 @@
         "name": "Seabridge Gold, Inc."
       },
       {
+        "symbol": ".SPX",
+        "price": 7378.44,
+        "change": 60.37,
+        "change_percent": 0.82,
+        "name": "S&P 500"
+      },
+      {
         "symbol": ".DJI",
         "price": 50106.46,
         "change": 325.23,
@@ -508,13 +522,6 @@
         "change": 11.91,
         "change_percent": 0.45,
         "name": "RUSS 2K"
-      },
-      {
-        "symbol": ".SPX",
-        "price": 7378.44,
-        "change": 29.28,
-        "change_percent": 0.4,
-        "name": "S&P 500"
       },
       {
         "symbol": "VWENX",
@@ -959,7 +966,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-24T01:16:03.472499",
+    "timestamp": "2026-12-24T01:24:26.747129",
     "items": [
       {
         "symbol": "SPX",
@@ -993,14 +1000,14 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7441.25,
-        "change": 0.78,
+        "price": 7443.75,
+        "change": 0.82,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 28064.5,
-        "change": 0.9,
+        "price": 28080.0,
+        "change": 0.95,
         "type": "future"
       },
       {
@@ -1011,80 +1018,80 @@
       },
       {
         "symbol": "RTY=F",
-        "price": 2712.4,
-        "change": 0.58,
+        "price": 2712.8,
+        "change": 0.59,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 81.14,
-        "change": -3.79,
+        "price": 81.36,
+        "change": -3.53,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3627.9,
-        "change": 0.57,
+        "price": 3628.3,
+        "change": 0.58,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 42.05,
-        "change": 2.62,
+        "price": 42.12,
+        "change": 2.79,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1344.0,
-        "change": 3.07,
+        "price": 1350.0,
+        "change": 3.53,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 917.5,
-        "change": 3.56,
+        "price": 918.5,
+        "change": 3.67,
         "type": "future"
       },
       {
         "symbol": "NG=F",
         "price": 3.18,
-        "change": -11.18,
+        "change": -11.2,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 169.2,
-        "change": 3.85,
+        "price": 169.67,
+        "change": 3.82,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 47142,
-        "change": -0.49,
+        "price": 47140,
+        "change": -0.71,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1529.04,
-        "change": 0.37,
+        "price": 1528.78,
+        "change": 0.19,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 59.06,
-        "change": -0.05,
+        "price": 59.07,
+        "change": -0.34,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.72,
-        "change": -0.07,
+        "price": 7.73,
+        "change": -0.23,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.84,
-        "change": 1.82,
+        "price": 5.83,
+        "change": 1.39,
         "type": "crypto"
       },
       {
@@ -1118,12 +1125,6 @@
         "type": "mover"
       },
       {
-        "symbol": "CMRC",
-        "price": 3.43,
-        "change": 3.46,
-        "type": "mover"
-      },
-      {
         "symbol": "GPRO",
         "price": 0.47,
         "change": -3.11,
@@ -1145,6 +1146,12 @@
         "symbol": "SMCI",
         "price": 25.98,
         "change": -1.78,
+        "type": "mover"
+      },
+      {
+        "symbol": "GME",
+        "price": 20.54,
+        "change": 1.08,
         "type": "mover"
       }
     ]
@@ -1211,9 +1218,9 @@
       "author": ""
     },
     {
-      "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc0lXSVdHbnhGOTBRMURncXdqOFA2M0ZOakF1VDFSdnBLU2djVlZVZlFFbF9qbkUxWkJTRWNSWV9OVUR3TWRSbmV3aGFNSzFHS01hTkxHSlYycDUzSS12Ym50ZXJGX2l4OENiWGxrb3pJa2dIZG50N2FFb3NzaVBJMWh5dVk5b1lVUHdVeDM1MFpqNWM?oc=5",
-      "source": "NPR",
+      "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGdRSVhUWUhyeEN5SEFIbm5YVWVydDlNNkR4b09NWFdvbThVVGRndS12OUVCdnUwTWlubkhYMzNmc0g0NEFlN1Z2TnNDQUtBUjBJMERZMFBWMGEtZGxWLUVNbGZrR0JUdXpSWFJkZ2ZQcDJSWE55Nl9kMU44M3VlVm51NkJxeUZHcE9nXw?oc=5",
+      "source": "The New York Times",
       "category": "business",
       "published": "Wed, 23 Dec 2026 ",
       "description": "",
@@ -1221,9 +1228,9 @@
       "author": ""
     },
     {
-      "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-      "source": "Reuters",
+      "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc0lXSVdHbnhGOTBRMURncXdqOFA2M0ZOakF1VDFSdnBLU2djVlZVZlFFbF9qbkUxWkJTRWNSWV9OVUR3TWRSbmV3aGFNSzFHS01hTkxHSlYycDUzSS12Ym50ZXJGX2l4OENiWGxrb3pJa2dIZG50N2FFb3NzaVBJMWh5dVk5b1lVUHdVeDM1MFpqNWM?oc=5",
+      "source": "NPR",
       "category": "business",
       "published": "Wed, 23 Dec 2026 ",
       "description": "",
@@ -1246,6 +1253,16 @@
       "title": "Dylan Bakalar's Top 10 Games of 2026",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4OVRuN0gyVmFoSVJNN2YxaWtzN2J2aDNXZ1RTTjlzSC1GUTJRa1FIRzIyN29abjR4RjNmeFNsVGJFTl82bUFhSFFRZ3ZzU1ppUlpjT2JYb2MwTVU5WnFxTEhETzAyYU9Vc3RyLWdjSERBZ2NC?oc=5",
       "source": "Giant Bomb",
+      "category": "business",
+      "published": "Wed, 23 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "AirPods 4 Pro Are Likely Coming in 2027. Here Are All the Upgrades I\u2019m Expecting",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41WTlOclpwVi1uUjVoMkhld2lJbHBDN1BxRFlQY05OSW1DYTNvT09uWTNfbUFyX0lWdXVUWVFRd0ZHbmFGeHQ5N2Y0enhvSVJMaE1TYkZJM2xwTnpSVnZCNUxMMEx4WWtvRlloMVpQSndIZEJPUkhF?oc=5",
+      "source": "CNET",
       "category": "business",
       "published": "Wed, 23 Dec 2026 ",
       "description": "",
@@ -1296,16 +1313,6 @@
       "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYzgxeFREZUZBVTlxRnp0d2p4dUJrUUhQVV8wVVNlODdmTlpRVElhWHNONHZwcEFxZkkxX05hYjZNWnNmc3NmU0JxRUVPbkl1TUphRVlFbzQtYmdGUHRSMlVSNjJyVE9sLVNiWEpjV01UMHJLV3F1VTRhTzVoSG5lV3V5S0l5anF0ejFXNWhIaUJOYktZX1QzblVfUjc?oc=5",
       "source": "Eurogamer.net",
-      "category": "business",
-      "published": "Wed, 23 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmRvWlZ2dTZmXzRsdnEzRXl1QXpNdjNRYmthNFRjbjd1RFdmNUlGR1FBRG1HT2w3dGxxVGN4OXBXSHdQaEJHVlR3VDRDNXd6TUNobTNOUFFSWU1kT2xjeHJFQUFZVF84b0laQVBvRGJJaHh1QTdfYkk1bUFEOTdxU1lqdG84R1Y3WTZXeGo0RllBeVllbEs1VGdNMTNfUU90VnlqWXBzWjB2bTJjeXdFQWp1VWV5RzJJX2c?oc=5",
-      "source": "Push Square",
       "category": "business",
       "published": "Wed, 23 Dec 2026 ",
       "description": "",
@@ -1539,7 +1546,7 @@
     "changePercent": 1.22,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Wed 23 Dec: 27,865.04, up +1.22% -- BULLISH. price above SMA20, RSI 52.0 building, MACD bullish, strong +1.22% move. Counter: none. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-23T20:16:29.673322"
+    "timestamp": "2026-12-23T20:24:49.625015"
   },
   "sticky": {
     "cnbc": [
@@ -1678,72 +1685,72 @@
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7441.5,
-      "change": 58.0,
-      "change_percent": 0.79,
+      "price": 7443.75,
+      "change": 60.25,
+      "change_percent": 0.82,
       "name": "E-Mini S&P 500 Mar 27"
     },
     {
       "symbol": "NQ=F",
-      "price": 28067.5,
-      "change": 253.0,
-      "change_percent": 0.91,
+      "price": 28082.25,
+      "change": 267.75,
+      "change_percent": 0.96,
       "name": "Nasdaq 100 Mar 27"
     },
     {
       "symbol": "YM=F",
-      "price": 50567.0,
-      "change": 393.0,
-      "change_percent": 0.78,
+      "price": 50570.0,
+      "change": 396.0,
+      "change_percent": 0.79,
       "name": "Mini Dow Jones Indus.-$5 Mar 27"
     },
     {
       "symbol": "RTY=F",
-      "price": 2712.4,
-      "change": 15.6,
-      "change_percent": 0.58,
+      "price": 2712.8,
+      "change": 16.0,
+      "change_percent": 0.59,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 81.14,
-      "change": -3.2,
-      "change_percent": -3.79,
+      "price": 81.36,
+      "change": -2.98,
+      "change_percent": -3.53,
       "name": "Crude Oil Feb 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3626.8,
-      "change": 19.5,
-      "change_percent": 0.54,
+      "price": 3628.6,
+      "change": 21.3,
+      "change_percent": 0.59,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 42.04,
-      "change": 1.07,
-      "change_percent": 2.61,
+      "price": 42.12,
+      "change": 1.15,
+      "change_percent": 2.8,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1343.4,
-      "change": 39.4,
-      "change_percent": 3.02,
+      "price": 1350.0,
+      "change": 46.0,
+      "change_percent": 3.53,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 917.5,
-      "change": 31.5,
-      "change_percent": 3.56,
+      "price": 918.5,
+      "change": 32.5,
+      "change_percent": 3.67,
       "name": "Palladium Mar 27"
     },
     {
       "symbol": "NG=F",
       "price": 3.18,
       "change": -0.4,
-      "change_percent": -11.18,
+      "change_percent": -11.2,
       "name": "Natural Gas Jan 27"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T01:16:26.513970",
+  "timestamp": "2026-12-25T01:22:34.725067",
   "summary": "Key topics today:\n- - Jensen Huang says Nvidia will now be a frontier AI model company (r/HackerNews, 301 pts)\n- - Open-source AI backers are organizing for a Washington fight (r/HackerNews, 101 pts)\n- - Getting Started with Open Models (r/HackerNews, 101 pts)\n- - An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs (r/HackerNews, 101 pts)\n- - What's New in Ruby 4.1 (r/HackerNews, 1 pts)",
   "signals": [
     {
@@ -36,19 +36,19 @@
     },
     {
       "type": "buy",
-      "asset": "AGLT",
-      "price": 17.86,
-      "change": 12.9,
-      "category": "stock",
-      "text": "AGLT +12.9% momentum @ $17.86"
-    },
-    {
-      "type": "buy",
       "asset": "ONDS",
       "price": 5.17,
       "change": 9.77,
       "category": "stock",
       "text": "ONDS +9.8% momentum @ $5.17"
+    },
+    {
+      "type": "buy",
+      "asset": "GME",
+      "price": 22.22,
+      "change": 8.18,
+      "category": "stock",
+      "text": "GME +8.2% momentum @ $22.22"
     }
   ],
   "reddit": [
@@ -93,19 +93,19 @@
       "created": ""
     },
     {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "subreddit": "HackerNews",
-      "score": 1,
-      "comments": 0,
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "created": ""
-    },
-    {
       "title": "Backdoor in upstream anacron since Dec 2025",
       "subreddit": "HackerNews",
       "score": 1,
       "comments": 0,
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "created": ""
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "subreddit": "HackerNews",
+      "score": 1,
+      "comments": 0,
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
       "created": ""
     },
     {
@@ -136,7 +136,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-25T06:16:18.078361",
+    "timestamp": "2026-12-25T06:22:26.100012",
     "prices": [
       {
         "name": "Bittensor",
@@ -438,7 +438,7 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-25T06:15:41.065985",
+    "timestamp": "2026-12-25T06:21:48.776503",
     "trending": [
       {
         "symbol": "XIFR",
@@ -446,13 +446,6 @@
         "change": 5.28,
         "change_percent": 96.0,
         "name": "XPLR Infrastructure, LP"
-      },
-      {
-        "symbol": "AGLT",
-        "price": 17.86,
-        "change": 2.04,
-        "change_percent": 12.9,
-        "name": "Agility Robotics, Inc."
       },
       {
         "symbol": "ONDS",
@@ -467,6 +460,13 @@
         "change": 0.38,
         "change_percent": 6.82,
         "name": "Uranium Energy Corp."
+      },
+      {
+        "symbol": "^IXIC",
+        "price": 25187.15,
+        "change": 441.17,
+        "change_percent": 1.78,
+        "name": "NASDAQ Composite"
       },
       {
         "symbol": ".SPX",
@@ -484,24 +484,31 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49694.17,
-        "change": 501.36,
-        "change_percent": 1.02,
+        "price": 49666.03,
+        "change": 473.22,
+        "change_percent": 0.96,
         "name": "Bitcoin USD"
       },
       {
-        "symbol": "ZEC-USD",
-        "price": 815.73,
-        "change": 7.33,
-        "change_percent": 0.91,
-        "name": "Zcash USD"
+        "symbol": ".RUT",
+        "price": 2701.4,
+        "change": 24.53,
+        "change_percent": 0.92,
+        "name": "Russell 2000"
       },
       {
         "symbol": "ETH-USD",
-        "price": 1572.03,
-        "change": 11.93,
-        "change_percent": 0.76,
+        "price": 1570.7,
+        "change": 10.6,
+        "change_percent": 0.68,
         "name": "Ethereum USD"
+      },
+      {
+        "symbol": "XRP-USD",
+        "price": 0.82,
+        "change": 0.01,
+        "change_percent": 0.63,
+        "name": "XRP USD"
       },
       {
         "symbol": "MRNA",
@@ -509,20 +516,6 @@
         "change": 1.55,
         "change_percent": 0.62,
         "name": "Moderna, Inc."
-      },
-      {
-        "symbol": "XRP-USD",
-        "price": 0.82,
-        "change": 0.0,
-        "change_percent": 0.61,
-        "name": "XRP USD"
-      },
-      {
-        "symbol": ".RUT",
-        "price": 2701.397,
-        "change": 12.62,
-        "change_percent": 0.47,
-        "name": "RUSS 2K"
       },
       {
         "symbol": "JPY=X",
@@ -960,7 +953,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-25T06:16:01.779999",
+    "timestamp": "2026-12-25T06:22:09.727963",
     "items": [
       {
         "symbol": "SPX",
@@ -1054,50 +1047,44 @@
       },
       {
         "symbol": "TAO",
-        "price": 168.51,
-        "change": -1.61,
+        "price": 168.26,
+        "change": -1.65,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 49720,
-        "change": 4.07,
+        "price": 49736,
+        "change": 3.88,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1573.7,
-        "change": 1.89,
+        "price": 1573.12,
+        "change": 1.65,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 61.71,
-        "change": 3.53,
+        "price": 61.68,
+        "change": 3.4,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
         "price": 7.94,
-        "change": 2.23,
+        "change": 2.17,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.98,
-        "change": 1.7,
+        "price": 5.97,
+        "change": 1.52,
         "type": "crypto"
       },
       {
         "symbol": "XIFR",
         "price": 10.78,
         "change": 96.0,
-        "type": "mover"
-      },
-      {
-        "symbol": "AGLT",
-        "price": 17.86,
-        "change": 12.9,
         "type": "mover"
       },
       {
@@ -1116,6 +1103,18 @@
         "symbol": "AMC",
         "price": 3.91,
         "change": 6.83,
+        "type": "mover"
+      },
+      {
+        "symbol": "UEC",
+        "price": 5.95,
+        "change": 6.82,
+        "type": "mover"
+      },
+      {
+        "symbol": "^IXIC",
+        "price": 25187.15,
+        "change": 1.78,
         "type": "mover"
       },
       {
@@ -1138,14 +1137,8 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49721.2,
-        "change": 1.07,
-        "type": "mover"
-      },
-      {
-        "symbol": "ZEC-USD",
-        "price": 816.85,
-        "change": 1.04,
+        "price": 49666.23,
+        "change": 0.96,
         "type": "mover"
       }
     ]
@@ -1212,21 +1205,21 @@
       "author": ""
     },
     {
-      "title": "Rocket Lab: Bail Out Before Impact (NASDAQ:RKLB)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GcWprM28tUDNLeG41Y0JFV3JlcUk3SzJnUEpqYUhXUmo0TTRDNlREWEktb1YwZnpjaXVIT1p5WnpWaGEwTUNJckdJaWFSOVB6UkJiakFMLXR3WnYwNmdQOWd2TFppMkl2Q0ZUWW16Z0xFWWVoU016alFuOEhnOEE?oc=5",
-      "source": "Seeking Alpha",
-      "category": "business",
-      "published": "Thu, 24 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "PSE warns thousands could still be in the dark through Christmas, as bills mount for customers",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPemxMWXF2OHg0Q1MtSEtKakZsZ0lydEtzR2NFeXRzQmxUVG5IRmdVUWRDaUYzSkVzcXN6SkZZYVlIRlVOQ2V0RjBXcG4zV1cxcjFoVzltWmZMWDdscEtsNHBoX3dQZEF0ZXdTUlg3UTY5ZXBqUGZwYlA1MUNUdktmTG8tQ2tVcGd4U3lFS0lMRUVlT0hEUk1GZ2NsbS1NRW9pd3BHV2pfdXpfUFJvZWtucXM4STJ0U1RZeWpBWU90c0k0VlZyM1FBRmczcmlQdkVqQ0pUVlRsZmhHTWlCRjVsSkdlSTNuVWc5aHhheUdfZEVYbzd2alhHM2U2S1hzU0c1TmFZal9EN1ZGOWlQc0RnZXRwcDdNdw?oc=5",
       "source": "KING5.com",
       "category": "business",
       "published": "Fri, 25 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "A Complete List of Stores Open on Christmas Day 2026",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95VDdpYWxXUl9LYnNkR3dlclFTak5kMWNPRnUzUmhfLVYtc2pRTlFyUmZqYlV4M21iRmdWRUV1ZmpHUTFvOVhHdG5CZWx6OVNvaW1LLW81dDB0Ym95Rl9CTlZ5R0VqeTdEUGkwMThBM0dXQmFhUjd6TDk0eEJyUQ?oc=5",
+      "source": "TODAY.com",
+      "category": "business",
+      "published": "Thu, 24 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1356,14 +1349,6 @@
       "relevance_score": 7
     },
     {
-      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "Fri, 25 Dec 2026 ",
-      "description": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
-      "relevance_score": 7
-    },
-    {
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "source": "Bbc World",
@@ -1434,6 +1419,14 @@
       "published": "Fri, 25 Dec 2026 ",
       "description": "Scattered congregations make it hard for Christians returning to Sudan&#039;s capital to worship together again.",
       "relevance_score": 3
+    },
+    {
+      "title": "A Ukrainian soldier prays for peace on Christmas",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "Fri, 25 Dec 2026 ",
+      "description": "A 37-year-old Ukrainian soldier with the callsign &quot;Loki&quot; says his greatest Christmas wish is for the war to end.",
+      "relevance_score": 1
     }
   ],
   "github": [
@@ -1540,7 +1533,7 @@
     "changePercent": 0.5,
     "signal": "BULLISH",
     "analysis": "NASDAQ-100 (NDX) Fri 25 Dec: 28,003.51, up +0.50% -- BULLISH. price above SMA20, RSI 59.8 building, MACD bullish, modest +0.5% up. Counter: none. Ride momentum with stops below session low.",
-    "timestamp": "2026-12-25T01:16:24.601368"
+    "timestamp": "2026-12-25T01:22:32.791958"
   },
   "sticky": {
     "cnbc": [
@@ -1654,13 +1647,6 @@
         "description": "WallStreetBets Creator Loses Trademark Dispute With Reddit&nbsp;&nbsp;Legal 500"
       },
       {
-        "title": "ES: S&P 500 Futures Steady as Wall Street Bets on Christmas Rally After 6% Three-Day Surge - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPODIxdEFWYnFRRV9LMUR2VTlDOTlXd1Q5Nzk5VzVJRkVFNWYzamJmTS1rd3liNU1JZjN3eWVSQVcySENUa2dhVjMxeUpmRk9scEdkUmtEWk5FeWRBZ3Z6VVgtbnRsVHB0bGNTY3N1NmYxYktHU2NyeXRrcXZ5TlhHLU50cEFYVmJBanNnVlRUbVFVb3RnM0VRMV9teGljQms2OFRCWGFwUWZSWkljbmVuQmdWM1JYM0lCM1F0azdfdENxcFN1ZzhLekY0X1ZZd0g2dElLaU9iWU0zRlNpakJZeTdxeHU?oc=5",
-        "source": "r/wallstreetbets",
-        "published": "2026-12-21T06:46:00",
-        "description": "ES: S&P 500 Futures Steady as Wall Street Bets on Christmas Rally After 6% Three-Day Surge&nbsp;&nbsp;TradingView"
-      },
-      {
         "title": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case - InvestmentNews",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamhjV1dVQVpDeDFDWXpsc3ZuT1ZJcDN3cmxKN0dJaGZrZ2ljcmlLUW1qOGxWMXhhR1pBTzcyV2xVOGgwT0RyVVBHY3JMMkcwVFFHVjQtMkpzUzRkUWRmWlkzUW9lX1B3a0hDckh1NDFLRUM4a2ptVUVXVURQdGlWVE1sMXRjVUdDV0JUZ1B1SV82ek1xSmFkWlJrZUNKTmo5Um5GYTQzLVo1TzdZVGdFU0Q4Y2I?oc=5",
         "source": "r/wallstreetbets",
@@ -1668,11 +1654,18 @@
         "description": "WallStreetBets takes on the SEC \u2014 and makes a surprisingly sharp case&nbsp;&nbsp;InvestmentNews"
       },
       {
-        "title": "Meme-Stock Traders Rally Around Wendy\u2019s - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yRk94SHI1SE9wbU1PbmRja0JWWHE1QjN0YkF0VzAxOUYxOF9aYzR3ZkZ0Z1pDZF81X3NqRzkzbjFmZ0xVR0Z5VjhtM0lxWENianVKZFFkeHdDNHYzZWZhTHhpcmR4dUpqSWthTm05WFFzZkE?oc=5",
+        "title": "ES: S&P 500 Futures Steady as Wall Street Bets on Christmas Rally After 6% Three-Day Surge - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPODIxdEFWYnFRRV9LMUR2VTlDOTlXd1Q5Nzk5VzVJRkVFNWYzamJmTS1rd3liNU1JZjN3eWVSQVcySENUa2dhVjMxeUpmRk9scEdkUmtEWk5FeWRBZ3Z6VVgtbnRsVHB0bGNTY3N1NmYxYktHU2NyeXRrcXZ5TlhHLU50cEFYVmJBanNnVlRUbVFVb3RnM0VRMV9teGljQms2OFRCWGFwUWZSWkljbmVuQmdWM1JYM0lCM1F0azdfdENxcFN1ZzhLekY0X1ZZd0g2dElLaU9iWU0zRlNpakJZeTdxeHU?oc=5",
         "source": "r/wallstreetbets",
-        "published": "2026-06-25T07:00:00",
-        "description": "Meme-Stock Traders Rally Around Wendy\u2019s&nbsp;&nbsp;WSJ"
+        "published": "2026-12-21T06:46:00",
+        "description": "ES: S&P 500 Futures Steady as Wall Street Bets on Christmas Rally After 6% Three-Day Surge&nbsp;&nbsp;TradingView"
+      },
+      {
+        "title": "Social Buzz: Wallstreetbets Stocks Mostly Lower Premarket Tuesday; Nvidia, Sandisk to Decline - marketscreener.com",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQemhzVWRlUE9HeDFRSnJUSzZHWnBYcnc0dkRiMlFzYTNDdDlQNmw3RnZncXRHYllRTkE5ZjkwX1VBSVhQU3dqMkM5N2hudldDbHJOS1gwbEx0OGgxSE9KWnRxVUlmWjU4di1aOHcyUWc2eENxcVZMRHVEWGtLMTVsS09oTU1kaDVRcDFyWm93ZzVIc3huNDhIdnZPZ2NjVU9vWHB5QU5FQWIwTEFNQW9LMVFWZ2N6MWlUanBqSzdlWjNwQWk3aERJanRDbWRHUWN2YUQ2OEFUdDBrTnM?oc=5",
+        "source": "r/wallstreetbets",
+        "published": "2026-12-22T11:33:47",
+        "description": "Social Buzz: Wallstreetbets Stocks Mostly Lower Premarket Tuesday; Nvidia, Sandisk to Decline&nbsp;&nbsp;marketscreener.com"
       }
     ]
   },

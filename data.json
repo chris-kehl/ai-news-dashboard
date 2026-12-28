@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-28T17:16:25.276162",
-  "summary": "Key topics today:\n- - Anthropic engineer confirms putting a trojan in Claude Desktop (r/HackerNews, 201 pts)\n- - OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI (r/HackerNews, 201 pts)\n- - Time to DeClaude (r/HackerNews, 101 pts)\n- - Check if Claude's trojan ran on your device (r/HackerNews, 101 pts)\n- - Anthropic is stealing researchers' work and banning their accounts? (r/HackerNews, 101 pts)",
+  "timestamp": "2026-12-28T17:24:50.940889",
+  "summary": "Key topics today:\n- - Anthropic engineer confirms putting a trojan in Claude Desktop (r/HackerNews, 201 pts)\n- - OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI (r/HackerNews, 201 pts)\n- - Time to DeClaude (r/HackerNews, 101 pts)\n- - Check if Claude's trojan ran on your device (r/HackerNews, 101 pts)\n- - Fraude \u2013 Anthropic Wall of Shame (r/HackerNews, 101 pts)",
   "signals": [
     {
       "type": "watch",
@@ -36,19 +36,19 @@
     },
     {
       "type": "buy",
-      "asset": "NLST",
-      "price": 6.25,
-      "change": 19.73,
-      "category": "stock",
-      "text": "NLST +19.7% momentum @ $6.25"
-    },
-    {
-      "type": "buy",
       "asset": "USAR",
       "price": 6.89,
       "change": 18.47,
       "category": "stock",
       "text": "USAR +18.5% momentum @ $6.89"
+    },
+    {
+      "type": "sell",
+      "asset": "MRNA",
+      "price": 234.82,
+      "change": -6.86,
+      "category": "stock",
+      "text": "MRNA -6.9% drop @ $234.82"
     },
     {
       "type": "watch",
@@ -93,6 +93,14 @@
       "created": ""
     },
     {
+      "title": "Fraude \u2013 Anthropic Wall of Shame",
+      "subreddit": "HackerNews",
+      "score": 101,
+      "comments": 0,
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "created": ""
+    },
+    {
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "subreddit": "HackerNews",
       "score": 101,
@@ -106,14 +114,6 @@
       "score": 101,
       "comments": 0,
       "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "created": ""
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "subreddit": "HackerNews",
-      "score": 101,
-      "comments": 0,
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "created": ""
     },
     {
@@ -144,7 +144,7 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-28T22:16:15.261704",
+    "timestamp": "2026-12-28T22:24:34.507937",
     "prices": [
       {
         "name": "Bittensor",
@@ -446,7 +446,7 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-28T22:15:41.609932",
+    "timestamp": "2026-12-28T22:23:50.697169",
     "trending": [
       {
         "symbol": "GPRO",
@@ -454,13 +454,6 @@
         "change": 0.17,
         "change_percent": 22.79,
         "name": "GoPro, Inc."
-      },
-      {
-        "symbol": "NLST",
-        "price": 6.25,
-        "change": 1.03,
-        "change_percent": 19.73,
-        "name": "Netlist, Inc."
       },
       {
         "symbol": "USAR",
@@ -526,6 +519,13 @@
         "name": "Advanced Micro Devices, Inc."
       },
       {
+        "symbol": ".SPX",
+        "price": 7418.97,
+        "change": 40.53,
+        "change_percent": 0.55,
+        "name": "S&P 500"
+      },
+      {
         "symbol": ".RUT",
         "price": 2692.192,
         "change": -9.2,
@@ -538,13 +538,6 @@
         "change": 61.67,
         "change_percent": 0.25,
         "name": "NASDAQ Composite"
-      },
-      {
-        "symbol": ".SPX",
-        "price": 7418.97,
-        "change": -11.96,
-        "change_percent": -0.16,
-        "name": "S&P 500"
       }
     ],
     "meme_momentum": [
@@ -975,7 +968,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-28T22:16:02.404999",
+    "timestamp": "2026-12-28T22:24:15.292752",
     "items": [
       {
         "symbol": "SPX",
@@ -1069,38 +1062,38 @@
       },
       {
         "symbol": "TAO",
-        "price": 175.93,
-        "change": -4.3,
+        "price": 175.7,
+        "change": -4.65,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 48661,
-        "change": -2.3,
+        "price": 48583,
+        "change": -2.49,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1558.31,
-        "change": -2.06,
+        "price": 1556.21,
+        "change": -2.25,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 59.29,
-        "change": -1.91,
+        "price": 59.26,
+        "change": -1.88,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.45,
-        "change": -4.53,
+        "price": 7.44,
+        "change": -4.58,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.57,
-        "change": -3.49,
+        "price": 5.56,
+        "change": -3.47,
         "type": "crypto"
       },
       {
@@ -1197,9 +1190,9 @@
       "author": ""
     },
     {
-      "title": "Will gas prices rise after US strikes Cuba? What to know",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1MwTWJucEp6cWRyYXR1ekFrcVJOQ1N0V0NXX0EyWXBuNFgwSE9sNFhfbWJHNWw0NDhCVDI1cEswaWlJcGt2N29ROXIwdVNrYndsVmRSRFIwaUw0Z2NSUDBJX3BadF9KT3JwLU5RVlBwU00ycFBjaHo5SjdmeFBoQWpyeGprNmdodWRKMmVDM3lZQQ?oc=5",
-      "source": "USA Today",
+      "title": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzNFRDMyLTdiT3Q0bHI2Nm5sZWZUTGhhNjhlRzRkeXRqVUdOb3lqODJGRmxhTVdwSTNEU3VuVkk4QTdxS21weUF3Z29hOUxNaDNjTGF6WWtuVlNabFNvUFA1M0JQdGxIWTY0NVZpY1lxSGxQdll1SHJRWFo1OUMtLTI3S0pQNFBfbUV0Sm40bG02cWNPU2hZ0gGcAUFVX3lxTE0zRDVaQnF1ZTVCc0t4Q0hSUkZFTVhBOUxsUEpWeVk2ZVRTWDZWRlBWZjJhMnJralVPUWlud3lGa1RUaGcxN0FaQW1JcTU2eXN3YjlIVGdzbnpPNmxROS1JZWpkNEoyRThETGFieTJmbVhHVDF0d2FlUTQwUjJVTTUxUUVQMXYzV3Q5RUd0N1Z4ekFXZ3daUmpSc0ZSVQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
       "category": "business",
       "published": "Mon, 28 Dec 2026 ",
       "description": "",
@@ -1289,16 +1282,6 @@
       "author": ""
     },
     {
-      "title": "Exclusive: Here's your first look at Samsung's upcoming Galaxy Studio headphones",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZC1zS29lX3BVVkhHMHd2Wmdjc3RCM3N5ZEtRdjRkeWVmSzBBMmNmc0EzODRkVmNxZGhQU2pMVGZubktiZVd3U29PcU93cW5TdUhLS2lheV83UUFWVzFQU1B0WW4xMmZrN1FzZ1V5VHBXMHRTR3FVWkRZblZoYjBCU05MaVhWQ1I1Rnc?oc=5",
-      "source": "SamMobile",
-      "category": "business",
-      "published": "Mon, 28 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
       "title": "Google is about to make it more difficult to sideload apps",
       "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNcVBVaUhTZkRRVHJrTHZuSUpIWUZqUjRnY2RaZndEdmh6czRSaXRqcHJXNXFSYUpyZnJEQzcxYktCOVZQQVNMRDRWbkUwYktuYlU1U05QZm0wZGtTeEItS1RvWTZYa3lMS1g4c0kyVmEtNk1BS0hZelJtY1h5RXFTdU5xNDByeGU5VTBfaEZrU25iMDI2VXRMSFBUeVFjb2VNaDhRdG5CSjBZOTF3SVpWRTJKTVR6YXlIbS03VVNyenJBdmdQQzdKODFZODc4d3M1X1VSSDI3aVZRVUtDTFlQVGVKNzMyQVRmdjZMM3I3UUhQVWFpMnlOYzNsRGlOMEVTZEdfeC04ZnJjajRYZkd1YWNETTR1ZWVycjBMSnZuamJFOVBhMTRkdDFDc2pycFRrMkxwVHJhNU5tdWlzcnJiSnNMNVc3WlVoalpCdFZKS1luTGZqdGRTMFhlV2VfUlZPeFhBdmpRQVNGaGNYamc?oc=5",
       "source": "Android Central",
@@ -1309,11 +1292,11 @@
       "author": ""
     },
     {
-      "title": "iPhone 20 Pro rumor: Bigger batteries, wider design",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KR2ZZYm16WEt4V0tQSUxIaDVTWk9tNk5hR0RhNVpjMHZIUkgzNFVCdmJXampJV29YNFJSRVRZOENaTU9kUFhFRThZdTZMWEJGTTZFRlZkaDJxVlQ0NU1rYV85ekJ4U1VybXJ0eDBuektxa1J1?oc=5",
-      "source": "9to5Mac",
+      "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3R5ZDJwNE1mSnNfZG1rMkFPNHhkUTVmUWZXdzJBMC1oT1R2T3YwLUhXU05sbUwyc3FJa3dqVXN2UXpQLXphSzRTSENra1JidHBRTmZweTBLS1hqdm9iVjlwV0hFamdGTUJiYjRiQmNOOUJvUVZ1ZGRjREpkNTRVY2l5NkNEM0lWZEhn?oc=5",
+      "source": "MacRumors",
       "category": "business",
-      "published": "Mon, 28 Dec 2026 ",
+      "published": "Sun, 27 Dec 2026 ",
       "description": "",
       "score": 0,
       "author": ""
@@ -1327,9 +1310,27 @@
       "description": "",
       "score": 0,
       "author": ""
+    },
+    {
+      "title": "Celebrate store anniversaries in 2027 with incredible new miniatures",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNE1yVjJ3TUdPeVUteTZpcjlsV01EMmJTcERoTWJQLTJoYkxHSkUwUkE4MUJ6U0xwTndCbjYtOEhMNGhILWVpSnBKRVBCRHZXbDRCNmdtYkNQY2lpRHUxYkItZXpuWjNGelhrb3Q5R2U0TXhFSEtKQjlZSmdOZ1pkTV95VXdHQkJTRUVESFMxLXE0YUhsTWM2UHpiMVU2U1Y4Mm9yRmdHbVBmaTg5Mm0wX3dCMHlucjRDbmFWU0tBaWNrQ1kydFJDQg?oc=5",
+      "source": "Warhammer Community",
+      "category": "business",
+      "published": "Mon, 28 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
     }
   ],
   "defense": [
+    {
+      "title": "75,000 Palestinians killed in Israel\u2019s genocidal war on Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "Mon, 28 Dec 2026 ",
+      "description": "The killing of Anwar Abu Rayala brings the death toll in Israel\u2019s war on Gaza to 75,000 Palestinians since October 2023.",
+      "relevance_score": 16
+    },
     {
       "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
       "url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
@@ -1379,22 +1380,6 @@
       "relevance_score": 3
     },
     {
-      "title": "Thailand\u2019s Supreme Court suspends 25 senators in alleged vote-rigging case",
-      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "Mon, 28 Dec 2026 ",
-      "description": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
-      "relevance_score": 3
-    },
-    {
-      "title": "\u2018Treacherous attack\u2019: Cuba severs diplomatic ties with US",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "Mon, 28 Dec 2026 ",
-      "description": "Cuba\u2019s foreign minister Bruno Rodriguez says the country\u2019s leaders will not leave the island after a US air strike.",
-      "relevance_score": 3
-    },
-    {
       "title": "Trump, Hegseth post about Cuba strikes",
       "url": "https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/",
       "source": "Defense News",
@@ -1424,14 +1409,6 @@
       "source": "Defense News",
       "published": "Mon, 28 Dec 2026 ",
       "description": "Scores of newly created accounts on Polymarket's offshore prediction market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on Cuba.",
-      "relevance_score": 1
-    },
-    {
-      "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "Mon, 28 Dec 2026 ",
-      "description": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
       "relevance_score": 1
     },
     {
@@ -1547,7 +1524,7 @@
     "changePercent": -0.28,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Mon 28 Dec: 27,924.63, down -0.28% -- BEARISH. none. Counter: price above SMA20, RSI 63.9 strong, MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-28T17:16:22.825763"
+    "timestamp": "2026-12-28T17:24:46.200652"
   },
   "sticky": {
     "cnbc": [

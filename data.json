@@ -1,46 +1,38 @@
 {
-  "timestamp": "2026-12-29T17:01:28.990408",
+  "timestamp": "2026-12-29T17:11:37.265101",
   "summary": "Key topics today:\n- - Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s (r/HackerNews, 101 pts)\n- - Small, quirky, needy: building language models from scratch [video] (r/HackerNews, 101 pts)\n- - Why Anthropic is a bad company (r/HackerNews, 101 pts)\n- - Show HN: Uncraq \u2013 Put Humpty Dumpty back together with AI in the browser (r/HackerNews, 101 pts)\n- - A 26-year-old glibc bug that gives you root without a password (r/HackerNews, 1 pts)",
   "signals": [
     {
       "type": "watch",
       "asset": "HYPE",
-      "price": 64.73,
-      "change": -4.75,
+      "price": 65.01,
+      "change": -4.47,
       "category": "crypto",
-      "text": "HYPE -4.8% @ $64.73"
+      "text": "HYPE -4.5% @ $65.01"
     },
     {
       "type": "watch",
       "asset": "FIGR_HELOC",
-      "price": 1.043,
-      "change": 3.18,
+      "price": 1.042,
+      "change": 3.09,
       "category": "crypto",
-      "text": "FIGR_HELOC +3.2% @ $1.04"
+      "text": "FIGR_HELOC +3.1% @ $1.04"
     },
     {
       "type": "watch",
       "asset": "XRP",
-      "price": 0.748516,
-      "change": -2.13,
+      "price": 0.749651,
+      "change": -2.11,
       "category": "crypto",
       "text": "XRP -2.1% @ $0.75"
     },
     {
-      "type": "sell",
-      "asset": "MAAS",
-      "price": 12.07,
-      "change": -50.33,
+      "type": "buy",
+      "asset": "WTF",
+      "price": 1.59,
+      "change": 156.45,
       "category": "stock",
-      "text": "MAAS -50.3% drop @ $12.07"
-    },
-    {
-      "type": "sell",
-      "asset": "PURR",
-      "price": 7.47,
-      "change": -11.7,
-      "category": "stock",
-      "text": "PURR -11.7% drop @ $7.47"
+      "text": "WTF +156.4% momentum @ $1.59"
     },
     {
       "type": "buy",
@@ -49,6 +41,14 @@
       "change": 9.92,
       "category": "stock",
       "text": "NGL +9.9% momentum @ $17.29"
+    },
+    {
+      "type": "buy",
+      "asset": "BEP",
+      "price": 37.07,
+      "change": 7.11,
+      "category": "stock",
+      "text": "BEP +7.1% momentum @ $37.07"
     },
     {
       "type": "watch",
@@ -144,87 +144,93 @@
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-29T22:01:19.881239",
+    "timestamp": "2026-12-29T22:11:27.716232",
     "prices": [
       {
         "name": "Bittensor",
         "symbol": "TAO",
-        "price": 175.06,
-        "change_24h": -0.54,
-        "market_cap": 2054100528
+        "price": 175.03,
+        "change_24h": -0.68,
+        "market_cap": 2054436300
       },
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "price": 48087,
-        "change_24h": -1.1,
-        "market_cap": 967879839485
+        "price": 48068,
+        "change_24h": -1.21,
+        "market_cap": 967386719462
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "price": 1538.91,
-        "change_24h": -1.02,
-        "market_cap": 188358154641
+        "price": 1538.02,
+        "change_24h": -1.24,
+        "market_cap": 188192697161
       },
       {
         "name": "Tether",
         "symbol": "USDT",
-        "price": 0.999304,
-        "change_24h": 0.0,
-        "market_cap": 169221251719
+        "price": 0.99931,
+        "change_24h": 0.01,
+        "market_cap": 169223465532
       },
       {
         "name": "USDC",
         "symbol": "USDC",
-        "price": 0.999756,
-        "change_24h": 0.0,
-        "market_cap": 69154542384
+        "price": 0.999757,
+        "change_24h": 0.01,
+        "market_cap": 69164239428
       },
       {
         "name": "BNB",
         "symbol": "BNB",
-        "price": 458.13,
-        "change_24h": -0.39,
-        "market_cap": 60254943698
+        "price": 457.79,
+        "change_24h": -0.53,
+        "market_cap": 60206213681
       },
       {
         "name": "XRP",
         "symbol": "XRP",
-        "price": 0.748516,
-        "change_24h": -2.13,
-        "market_cap": 47717967850
+        "price": 0.749651,
+        "change_24h": -2.11,
+        "market_cap": 47791678335
       },
       {
         "name": "Solana",
         "symbol": "SOL",
-        "price": 59.29,
-        "change_24h": 0.14,
-        "market_cap": 35391111778
+        "price": 59.3,
+        "change_24h": 0.04,
+        "market_cap": 35392895668
       },
       {
         "name": "Figure Heloc",
         "symbol": "FIGR_HELOC",
-        "price": 1.043,
-        "change_24h": 3.18,
-        "market_cap": 30170781373
+        "price": 1.042,
+        "change_24h": 3.09,
+        "market_cap": 30144715291
       },
       {
         "name": "TRON",
         "symbol": "TRX",
-        "price": 0.286367,
-        "change_24h": 0.67,
-        "market_cap": 27236629872
+        "price": 0.286463,
+        "change_24h": 0.7,
+        "market_cap": 27245271277
       },
       {
         "name": "Hyperliquid",
         "symbol": "HYPE",
-        "price": 64.73,
-        "change_24h": -4.75,
-        "market_cap": 15204593340
+        "price": 65.01,
+        "change_24h": -4.47,
+        "market_cap": 15279744391
       }
     ],
     "news": [
+      {
+        "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+        "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 29 Dec 2026 ",
+        "description": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png\" alt=\"Solana lender Save to shut down after exploit, citing A"
+      },
       {
         "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
         "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -266,12 +272,6 @@
         "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "published": "Tue, 29 Dec 2026 ",
         "description": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22VM784R14VGQAGK2E33BPY/hi-metaplanet-vs-strategy-key-differences-in-their-approach-to-bitcoin-holdings-2.jpg\" alt=\"Meta"
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 29 Dec 2026 ",
-        "description": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\"></p><"
       },
       {
         "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
@@ -446,21 +446,14 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-29T22:00:40.793735",
+    "timestamp": "2026-12-29T22:10:50.802803",
     "trending": [
       {
-        "symbol": "MAAS",
-        "price": 12.07,
-        "change": -12.23,
-        "change_percent": -50.33,
-        "name": "Maase Inc."
-      },
-      {
-        "symbol": "PURR",
-        "price": 7.47,
-        "change": -0.99,
-        "change_percent": -11.7,
-        "name": "Hyperliquid Strategies Inc"
+        "symbol": "WTF",
+        "price": 1.59,
+        "change": 0.97,
+        "change_percent": 156.45,
+        "name": "Waton Financial Limited"
       },
       {
         "symbol": "NGL",
@@ -470,11 +463,25 @@
         "name": "NGL ENERGY PARTNERS LP"
       },
       {
+        "symbol": "BEP",
+        "price": 37.07,
+        "change": 2.46,
+        "change_percent": 7.11,
+        "name": "Brookfield Renewable Partners I"
+      },
+      {
         "symbol": "MU",
         "price": 712.35,
         "change": -47.84,
         "change_percent": -6.29,
         "name": "Micron Technology, Inc."
+      },
+      {
+        "symbol": "S",
+        "price": 36.58,
+        "change": 2.01,
+        "change_percent": 5.81,
+        "name": "SentinelOne, Inc."
       },
       {
         "symbol": "OKTA",
@@ -545,13 +552,6 @@
         "change": -25.98,
         "change_percent": -0.05,
         "name": "DJIA"
-      },
-      {
-        "symbol": "IBM",
-        "price": 284.51,
-        "change": -0.02,
-        "change_percent": -0.01,
-        "name": "International Business Machines"
       }
     ],
     "meme_momentum": [
@@ -982,7 +982,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-29T22:01:00.861345",
+    "timestamp": "2026-12-29T22:11:11.017085",
     "items": [
       {
         "symbol": "SPX",
@@ -1016,104 +1016,104 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7452.75,
-        "change": -0.37,
+        "price": 7452.0,
+        "change": -0.38,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 28008.5,
-        "change": -0.63,
+        "price": 28009.5,
+        "change": -0.62,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 50820.0,
+        "price": 50822.0,
         "change": -0.04,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2704.8,
+        "price": 2704.7,
         "change": -0.27,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 78.73,
-        "change": -1.45,
+        "price": 78.75,
+        "change": -1.43,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3554.9,
-        "change": -1.34,
+        "price": 3556.2,
+        "change": -1.3,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 41.37,
-        "change": -0.44,
+        "price": 41.4,
+        "change": -0.38,
         "type": "future"
       },
       {
         "symbol": "PL=F",
-        "price": 1384.2,
-        "change": 1.22,
+        "price": 1385.1,
+        "change": 1.29,
         "type": "future"
       },
       {
         "symbol": "PA=F",
-        "price": 921.5,
-        "change": 1.21,
+        "price": 921.0,
+        "change": 1.15,
         "type": "future"
       },
       {
         "symbol": "NG=F",
         "price": 2.79,
-        "change": -6.46,
+        "change": -6.49,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 175.06,
-        "change": -0.59,
+        "price": 175.03,
+        "change": -0.63,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 48087,
-        "change": -1.1,
+        "price": 48073,
+        "change": -1.27,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1538.91,
-        "change": -1.02,
+        "price": 1538.03,
+        "change": -1.31,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 59.29,
-        "change": 0.14,
+        "price": 59.32,
+        "change": 0.01,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.41,
-        "change": -0.44,
+        "price": 7.4,
+        "change": -0.68,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
-        "price": 5.52,
-        "change": -0.85,
+        "price": 5.51,
+        "change": -1.08,
         "type": "crypto"
       },
       {
-        "symbol": "MAAS",
-        "price": 12.07,
-        "change": -50.33,
+        "symbol": "WTF",
+        "price": 1.59,
+        "change": 156.45,
         "type": "mover"
       },
       {
@@ -1126,6 +1126,12 @@
         "symbol": "MU",
         "price": 712.35,
         "change": -6.29,
+        "type": "mover"
+      },
+      {
+        "symbol": "S",
+        "price": 36.58,
+        "change": 5.81,
         "type": "mover"
       },
       {
@@ -1163,26 +1169,10 @@
         "price": 134.95,
         "change": 1.29,
         "type": "mover"
-      },
-      {
-        "symbol": "BB",
-        "price": 12.95,
-        "change": -0.84,
-        "type": "mover"
       }
     ]
   },
   "business": [
-    {
-      "title": "Google System Breached by Hacker Who Stole Gemini AI Code",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-      "source": "Bloomberg.com",
-      "category": "business",
-      "published": "Tue, 29 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
     {
       "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5",
@@ -1194,9 +1184,29 @@
       "author": ""
     },
     {
+      "title": "Google System Breached by Hacker Who Stole Gemini AI Code",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+      "source": "Bloomberg.com",
+      "category": "business",
+      "published": "Tue, 29 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
       "title": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTzNieTUwamF5VFUwdFpURzFRdGFOQWx3YUtVWHc2Q3d2a1MwdVgyYmNzZGxVcTNCMUk4eHNhSWk1dFkwcG9BRWFqX20tWlNLcG9ROTRMYTVUUWxGUkdmZHNZc01EcGlBZThHclp5UFdtd2txTXpKcUozcWFUTG9weW1sR0wwZTBrZHJBdFNNZHQ1by1xclhHeTV4TU4?oc=5",
       "source": "The Guardian",
+      "category": "business",
+      "published": "Tue, 29 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+      "source": "CNBC",
       "category": "business",
       "published": "Tue, 29 Dec 2026 ",
       "description": "",
@@ -1242,16 +1252,6 @@
       "description": "",
       "score": 0,
       "author": ""
-    },
-    {
-      "title": "U.S. stock futures slide: Cuba bombing hurts airline shares as Trump rails against lack of international support",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZGFPWnI1RUVJdFh6RjJlek01QkNPQkx5LUFPRll2Y3Q1NDRjc0hhVk55aG1CV1A3TmFicnRTcjludVNycjh6dG1IZmhYd1RPUlJkY3d2QXlrdm9PLUNTYS1WZjR0dG1SeEU0emJYWW1UOVYwaU9jbW9GQjFoaGNaWnpSbXc?oc=5",
-      "source": "Fortune",
-      "category": "business",
-      "published": "Tue, 29 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
     }
   ],
   "tech_business": [
@@ -1269,6 +1269,26 @@
       "title": "Polymega Remix Review: Retro Console Emulation Made Easy",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sSmtBcjl3VUpaTDI3aXdtd0t5ZXYtMmQxa0dFa3FWdkZBTUZxQWtNSmpJcERyWk5LUzBnbDcxYUtUQ2t2N0szM3dISnNsY2JWVEVtZkx2eUdqYXFHY05WUWhSejVBZw?oc=5",
       "source": "Engadget",
+      "category": "business",
+      "published": "Tue, 29 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnJHem1vVVNWNE1RcWNsdGxfakN5d2hqTUFkQ2dYdk80YWlBTWtxRC1uQnNuQ3RkVVE0UG1abm9vanMxcERuQmxJOVZEd3phT1hFVTVyNGtqZ1pidHdNaF9Kbkt3QklDQnI2T0w3ZE14SmVRdzY4NnRja01neXIzMWg4UXIxQjV1aE1ETEs2Nk1yWnlEVkRHMUlWY3ZjRW94alFMUEx3?oc=5",
+      "source": "Ars Technica",
+      "category": "business",
+      "published": "Tue, 29 Dec 2026 ",
+      "description": "",
+      "score": 0,
+      "author": ""
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnFkNzdUZXl3M1BnSlVxS2JMeUZCYmRjUFhTc29SVnZjZHJ5TWFQWjdmd0lETXRMYjA0SkdENURnanFwTnIyVlRra214MGEyVFU0TGlKVWZ0dWxtMjNCaXYwY3B4VEczcktPYkVzTXMzWV8yYS1JX1NZcmJGWjdqUTJucmNiN1F6?oc=5",
+      "source": "The Verge",
       "category": "business",
       "published": "Tue, 29 Dec 2026 ",
       "description": "",
@@ -1306,29 +1326,9 @@
       "author": ""
     },
     {
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnJHem1vVVNWNE1RcWNsdGxfakN5d2hqTUFkQ2dYdk80YWlBTWtxRC1uQnNuQ3RkVVE0UG1abm9vanMxcERuQmxJOVZEd3phT1hFVTVyNGtqZ1pidHdNaF9Kbkt3QklDQnI2T0w3ZE14SmVRdzY4NnRja01neXIzMWg4UXIxQjV1aE1ETEs2Nk1yWnlEVkRHMUlWY3ZjRW94alFMUEx3?oc=5",
-      "source": "Ars Technica",
-      "category": "business",
-      "published": "Tue, 29 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yenhLdlk0MkdPTjYwZjNBbm85ZDBvd2tSWnlyeExzTTJybElJWTh4eTdzVG93dU5Sd3hDM2xJMUJvQlBxR0lEOUdUNlQwV1VJa1BETEtIb08zRzBDVVNHZjRmQnZxWnNqVDNlU0N6b05WZ01DQjZGVA?oc=5",
-      "source": "9to5Google",
-      "category": "business",
-      "published": "Tue, 29 Dec 2026 ",
-      "description": "",
-      "score": 0,
-      "author": ""
-    },
-    {
-      "title": "Samsung reveals two unreleased One UI 9.5 features that improve photo framing and text copying",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWtsVFdURndIMjNHcUtELUt1N0ttNGh5RU1nN2JLaVN6MzEwWHpUZnFZVENfT2NjNVZCSFpvVHpmcU1QYzRjNGxrU1JNRmVaUUY4M1V1ZUxMdDZTWEhUei0yOGpsT3cwVThlcGtxQWUtN0JLOFRIcFlyVFZEQ01DNlpQWnJzM0stVEFmZHIzNTM?oc=5",
-      "source": "SamMobile",
+      "title": "Galaxy S27, S27 Plus, S27 Pro, and S27 Ultra could debut with two incredible new features",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYlB3WEhucWFiNVpaWlhNNXVpSHRIUlBKaDB5djlGMGg1dXJqZExWUmZ3WHM2ZkRLMklsU09TVkZ3TUNqT19GdmFtU05xMzYxZTgtanRmckdEMy1MOEpMNWN3dUFXSDlMR0FDM3VWaTVIYXI1TGdfTVh5Tld2Qk1VNnlwX3Q3UEhkX3BBWnB5M3EzbnduRWpYWFp1WE1RQ3pn?oc=5",
+      "source": "PhoneArena",
       "category": "business",
       "published": "Tue, 29 Dec 2026 ",
       "description": "",
@@ -1538,7 +1538,7 @@
     "changePercent": -0.6,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Tue 29 Dec: 27,755.77, down -0.60% -- BEARISH. modest -0.6% down. Counter: price above SMA20, RSI 60.2 strong, MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-29T17:01:26.639446"
+    "timestamp": "2026-12-29T17:11:34.633168"
   },
   "sticky": {
     "cnbc": [
@@ -1677,72 +1677,72 @@
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7452.75,
-      "change": -27.5,
-      "change_percent": -0.37,
+      "price": 7452.0,
+      "change": -28.25,
+      "change_percent": -0.38,
       "name": "E-Mini S&P 500 Mar 27"
     },
     {
       "symbol": "NQ=F",
-      "price": 28008.5,
-      "change": -176.25,
-      "change_percent": -0.63,
+      "price": 28009.5,
+      "change": -175.25,
+      "change_percent": -0.62,
       "name": "Nasdaq 100 Mar 27"
     },
     {
       "symbol": "YM=F",
-      "price": 50820.0,
-      "change": -20.0,
+      "price": 50822.0,
+      "change": -18.0,
       "change_percent": -0.04,
       "name": "Mini Dow Jones Indus.-$5 Mar 27"
     },
     {
       "symbol": "RTY=F",
-      "price": 2704.8,
-      "change": -7.2,
+      "price": 2704.7,
+      "change": -7.3,
       "change_percent": -0.27,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 78.73,
-      "change": -1.16,
-      "change_percent": -1.45,
+      "price": 78.75,
+      "change": -1.14,
+      "change_percent": -1.43,
       "name": "Crude Oil Feb 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3554.8,
-      "change": -48.3,
-      "change_percent": -1.34,
+      "price": 3556.2,
+      "change": -46.9,
+      "change_percent": -1.3,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 41.37,
-      "change": -0.18,
-      "change_percent": -0.44,
+      "price": 41.4,
+      "change": -0.16,
+      "change_percent": -0.38,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1384.2,
-      "change": 16.7,
-      "change_percent": 1.22,
+      "price": 1385.1,
+      "change": 17.6,
+      "change_percent": 1.29,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 921.5,
-      "change": 11.0,
-      "change_percent": 1.21,
+      "price": 921.0,
+      "change": 10.5,
+      "change_percent": 1.15,
       "name": "Palladium Mar 27"
     },
     {
       "symbol": "NG=F",
       "price": 2.79,
       "change": -0.19,
-      "change_percent": -6.46,
+      "change_percent": -6.49,
       "name": "Natural Gas Feb 27"
     }
   ],

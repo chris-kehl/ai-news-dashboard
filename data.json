@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T09:01:27.672721",
+  "timestamp": "2026-12-30T09:10:54.465264",
   "summary": "Key topics today:\n- - Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX (r/HackerNews, 201 pts)\n- - Beating Neural Nets with Code (r/HackerNews, 101 pts)\n- - Claude Opus 5.6 silently sabotaged project over its own ethical judgments (r/HackerNews, 101 pts)\n- - Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s (r/HackerNews, 101 pts)\n- - Small, quirky, needy: building language models from scratch [video] (r/HackerNews, 101 pts)",
   "signals": [
     {
@@ -35,20 +35,20 @@
       "text": "HOOD -6.0% drop @ $72.07"
     },
     {
-      "type": "buy",
-      "asset": "S",
-      "price": 36.58,
-      "change": 5.81,
-      "category": "stock",
-      "text": "S +5.8% momentum @ $36.58"
-    },
-    {
       "type": "sell",
       "asset": "COIN",
       "price": 96.4,
       "change": -5.23,
       "category": "stock",
       "text": "COIN -5.2% drop @ $96.40"
+    },
+    {
+      "type": "buy",
+      "asset": "OKTA",
+      "price": 242.5,
+      "change": 5.22,
+      "category": "stock",
+      "text": "OKTA +5.2% momentum @ $242.50"
     },
     {
       "type": "watch",
@@ -133,18 +133,18 @@
       "created": ""
     },
     {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "title": "Ask HN: Best short but information dense books?",
       "subreddit": "HackerNews",
       "score": 1,
       "comments": 0,
-      "url": "https://arxiv.org/abs/2612.42643",
+      "url": "https://news.ycombinator.com/item?id=51109767",
       "created": ""
     }
   ],
   "world_reddit": [],
   "world_x": [],
   "crypto": {
-    "timestamp": "2026-12-30T14:01:18.579608",
+    "timestamp": "2026-12-30T14:10:45.631327",
     "prices": [
       {
         "name": "Bittensor",
@@ -446,15 +446,8 @@
     }
   ],
   "stocks": {
-    "timestamp": "2026-12-30T14:00:41.923854",
+    "timestamp": "2026-12-30T14:10:09.492517",
     "trending": [
-      {
-        "symbol": "S",
-        "price": 36.58,
-        "change": 2.01,
-        "change_percent": 5.81,
-        "name": "SentinelOne, Inc."
-      },
       {
         "symbol": "OKTA",
         "price": 242.5,
@@ -505,11 +498,25 @@
         "name": "Invesco QQQ Trust, Series 1"
       },
       {
+        "symbol": "BB",
+        "price": 12.95,
+        "change": -0.11,
+        "change_percent": -0.84,
+        "name": "BlackBerry Limited"
+      },
+      {
         "symbol": "SPY",
         "price": 736.27,
         "change": -3.96,
         "change_percent": -0.53,
         "name": "State Street SPDR S&P 500 ETF T"
+      },
+      {
+        "symbol": "^GDAXI",
+        "price": 26585.06,
+        "change": 130.48,
+        "change_percent": 0.49,
+        "name": "DAX                           P"
       },
       {
         "symbol": ".SPX",
@@ -524,13 +531,6 @@
         "change": -5.86,
         "change_percent": -0.22,
         "name": "RUSS 2K"
-      },
-      {
-        "symbol": "PLTR",
-        "price": 208.53,
-        "change": 0.37,
-        "change_percent": 0.18,
-        "name": "Palantir Technologies Inc."
       },
       {
         "symbol": ".DJI",
@@ -975,7 +975,7 @@
     ]
   },
   "ticker": {
-    "timestamp": "2026-12-30T14:01:01.752800",
+    "timestamp": "2026-12-30T14:10:29.931362",
     "items": [
       {
         "symbol": "SPX",
@@ -997,8 +997,8 @@
       },
       {
         "symbol": "VIX",
-        "price": 15.59,
-        "change": 0.26,
+        "price": 15.6,
+        "change": 0.32,
         "type": "index"
       },
       {
@@ -1009,44 +1009,44 @@
       },
       {
         "symbol": "ES=F",
-        "price": 7460.75,
-        "change": 0.08,
+        "price": 7464.75,
+        "change": 0.13,
         "type": "future"
       },
       {
         "symbol": "NQ=F",
-        "price": 28136.5,
-        "change": 0.41,
+        "price": 28156.0,
+        "change": 0.48,
         "type": "future"
       },
       {
         "symbol": "YM=F",
-        "price": 50808.0,
-        "change": -0.01,
+        "price": 50833.0,
+        "change": 0.04,
         "type": "future"
       },
       {
         "symbol": "RTY=F",
-        "price": 2706.6,
-        "change": 0.06,
+        "price": 2708.2,
+        "change": 0.12,
         "type": "future"
       },
       {
         "symbol": "CL=F",
-        "price": 76.96,
-        "change": -2.5,
+        "price": 76.93,
+        "change": -2.53,
         "type": "future"
       },
       {
         "symbol": "GC=F",
-        "price": 3537.9,
-        "change": -0.74,
+        "price": 3550.4,
+        "change": -0.39,
         "type": "future"
       },
       {
         "symbol": "SI=F",
-        "price": 41.11,
-        "change": -0.06,
+        "price": 41.31,
+        "change": 0.43,
         "type": "future"
       },
       {
@@ -1057,57 +1057,51 @@
       },
       {
         "symbol": "PA=F",
-        "price": 897.0,
-        "change": -1.75,
+        "price": 902.0,
+        "change": -1.2,
         "type": "future"
       },
       {
         "symbol": "NG=F",
-        "price": 2.74,
-        "change": -11.01,
+        "price": 2.73,
+        "change": -11.27,
         "type": "future"
       },
       {
         "symbol": "TAO",
-        "price": 155.78,
-        "change": -11.47,
+        "price": 156.58,
+        "change": -10.99,
         "type": "crypto"
       },
       {
         "symbol": "BTC",
-        "price": 48712,
-        "change": 1.0,
+        "price": 48755,
+        "change": 1.02,
         "type": "crypto"
       },
       {
         "symbol": "ETH",
-        "price": 1578.55,
-        "change": 2.07,
+        "price": 1578.1,
+        "change": 2.04,
         "type": "crypto"
       },
       {
         "symbol": "SOL",
-        "price": 60.34,
-        "change": 1.5,
+        "price": 60.41,
+        "change": 1.65,
         "type": "crypto"
       },
       {
         "symbol": "LINK",
-        "price": 7.53,
-        "change": 0.06,
+        "price": 7.54,
+        "change": 0.28,
         "type": "crypto"
       },
       {
         "symbol": "AVAX",
         "price": 5.63,
-        "change": 1.08,
+        "change": 1.32,
         "type": "crypto"
-      },
-      {
-        "symbol": "S",
-        "price": 36.58,
-        "change": 5.81,
-        "type": "mover"
       },
       {
         "symbol": "OKTA",
@@ -1128,9 +1122,9 @@
         "type": "mover"
       },
       {
-        "symbol": "TSLA",
-        "price": 384.24,
-        "change": -2.36,
+        "symbol": "GLD",
+        "price": 324.24,
+        "change": -2.47,
         "type": "mover"
       },
       {
@@ -1162,13 +1156,19 @@
         "price": 674.72,
         "change": -0.9,
         "type": "mover"
+      },
+      {
+        "symbol": "BB",
+        "price": 12.95,
+        "change": -0.84,
+        "type": "mover"
       }
     ]
   },
   "business": [
     {
-      "title": "Gucci faces backlash after executives say customers were \u2018ripped off\u2019 and milked \u2018like cows\u2019",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5",
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
       "source": "AP News",
       "category": "business",
       "published": "Wed, 30 Dec 2026 ",
@@ -1177,9 +1177,9 @@
       "author": ""
     },
     {
-      "title": "Google's Gemini AI code stolen by unknown hacker on Christmas",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JLM09uQm5SVlQ2ekthTWsxeFl3U2sydlY2TlRGMXQ1VnRSUzNnRmdDRjhsVURrN0JQcHRaYWJZUUxnU0tocDZRSFJaMW5ESGduZVpwRnRISFFfSVZYcWR0NmFUelBSbkdqQlpEdG9vUnh2SEpkZS1XZjBiYXJhVm1jZmJBS3PSAYcBQVVfeXFMTmxWTHpfZVZuS3ltTzdYRTBxTm9GWGpwN2RZVGR5dE9mSzlROW5vel83emYzLTdxbVZKNVI2a05QNlA0c0QtR251bTRXaHhrc1Y0N2U0aEgtN2JZTVd4VFVSZ3g2MTFkRVBRRFE2VVVORHNsNXNILUkxZm03QVZZTjFQOFJVVDlZ?oc=5",
-      "source": "DW.com",
+      "title": "Gucci faces backlash after executives say customers were \u2018ripped off\u2019 and milked 'like cows'",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2FkczJFUXVSbjFSbVAtTEdzS3ExWFJZQ3pkRFdBSzBJZ0REWk1vbWNsRlRmME1yV2laVktmcEpUMlpqQjBpLVk0NzViOFBrMXgxS0FFRENxd09pOE5LRllMbTl6U2NmQVpidzBTQXJ3SlN5VVgwYUg2cmYyTkRXRldaR3AyOVVZbnpXbmdIb1ZnNGR6a1lXR3pzemh1bDFuaGRwcWZ0SzdDSFHSAbABQVVfeXFMTmtWVUpsQk9lQURFV3NyMTZCZGw0N0lXbTRJcWRnSjVlcXJxR0NCNXVWREVJdEk3d2FkM0FnalpSU2tLUjFEeHgwZlFZN2Y5N3FwYjFMLTFDb3FZSTR4R1M5RTJXLXVjeWZSb0VJaWZrcmlnbGRmbndiR1dhRUZqTWgwaTR0eFgtNjFNYm1VWlczTGRZN0ROU2ZIb1VZMGZ4eUdSMTF0SlJaRjkxQndEYUU?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
       "category": "business",
       "published": "Wed, 30 Dec 2026 ",
       "description": "",
@@ -1187,8 +1187,8 @@
       "author": ""
     },
     {
-      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5",
+      "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
       "source": "CNBC",
       "category": "business",
       "published": "Wed, 30 Dec 2026 ",
@@ -1197,8 +1197,8 @@
       "author": ""
     },
     {
-      "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+      "title": "Meta AI Chief Apologizes for \u2018Totally Dumb\u2019 Remarks to Founders",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXdnWlNFcHU0V0xyYThMSlhOWGNGRHB4ZVJ6REJ0MnNMRmJOMUU0Y0x0N3Vpd0E5bU1LNlhYWFJaQmpvTWswX3Fwa1BTdFBDbVRQSXFjNEV2WERIaFRlZmxzRUduX1UwTW54WlAzVE5BNUFLUW5XU1RGOFFQcVRVQWFBQ1k1WUdwYTF6S1ZacS1hNi1hVThvSHNES2ZHYnJpdWYxdlVfblBQVEhEM0ROcmZn?oc=5",
       "source": "Bloomberg.com",
       "category": "business",
       "published": "Wed, 30 Dec 2026 ",
@@ -1227,9 +1227,9 @@
       "author": ""
     },
     {
-      "title": "2027 in preview: tight commodity markets",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMVZ6SHc1M1U0OUFBbkNIS2M2Z2hJT3FKN3BvMS1tWGhWRjhYQmZVX0h1NUNFaUk0WjdDUW5sYTFBcHM0bmoyY2JWcVZyTGx0MVZlZ1l4RVRnamk2dUV1RVNITmdwckdMb3FSSngzTEVpbkZKOW1BLW1jVmdKX2kzeUlVYWd5SkNHc3FJQUtHbF9vY3pZSVp3?oc=5",
-      "source": "The Economist",
+      "title": "This Analyst Nailed the Iran War\u2019s Impact on Oil. Here\u2019s What She Thinks Is Next.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
+      "source": "WSJ",
       "category": "business",
       "published": "Wed, 30 Dec 2026 ",
       "description": "",
@@ -1237,9 +1237,9 @@
       "author": ""
     },
     {
-      "title": "This Analyst Nailed the Iran War\u2019s Impact on Oil. Here\u2019s What She Thinks Is Next.",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
-      "source": "WSJ",
+      "title": "I tested 24 car brands in 2026. These 3 have my eye for 2027",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeVN0MHk1cnhFMEY4Sm94aHQ4ejFjTHdoR0dyWEZsR2VRTEp0SXJlbW5RR1I4S3ZWTjBQYkt4RXdjajktdkxyd3UydjFETmV4WkxBVmd2em9BZU5Mc2JsYTdLWWl3c0I2aS1EdVA2MllLdTN2dkNlQ0xOd2s4OElMVlh3LUMxNU9HakROVzVXazlHblNUSTdCQ1BfYTRsT0FfQjE5azFLYW5nYXlUMHc?oc=5",
+      "source": "USA Today",
       "category": "business",
       "published": "Wed, 30 Dec 2026 ",
       "description": "",
@@ -1299,7 +1299,7 @@
       "author": ""
     },
     {
-      "title": "The Latest Luxury Apartment Perk? A Celebrity Connection",
+      "title": "The Latest Luxury Apartment Perk? A Celebrity Connection.",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVRXYVhqMV8xcVppR0xCXzVQa25lNTdCRXRUaFJnQzY2QkE4TWoyaHJaOWFDeEFfbXZkNThTeEhELVFoTWdCWEdaMzYydXNfd21MZFBvMGlaRDlUWEF0Wk9kS2REWEc3Wm1oNU80VHhpUkxLdUtnTkpOLU9QSjJIY0lqdG1iS3huN1hkbS15M3dpZ0NCbkkxbXNsVlllZUt1VF9UaTBn?oc=5",
       "source": "The New York Times",
       "category": "business",
@@ -1547,7 +1547,7 @@
     "changePercent": -0.6,
     "signal": "BEARISH",
     "analysis": "NASDAQ-100 (NDX) Wed 30 Dec: 27,755.77, down -0.60% -- BEARISH. modest -0.6% down. Counter: price above SMA20, RSI 60.2 strong, MACD bullish. Watch for SMA20 reclaim to flip bias.",
-    "timestamp": "2026-12-30T09:01:25.296611"
+    "timestamp": "2026-12-30T09:10:52.312467"
   },
   "sticky": {
     "cnbc": [
@@ -1587,13 +1587,6 @@
         "description": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access."
       },
       {
-        "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
-        "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-        "source": "CNBC",
-        "published": "2026-12-29T21:31:47",
-        "description": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed."
-      },
-      {
         "title": "The Saver\u2019s Match starts in 2027. Here's who can get up to $1,000 for retirement",
         "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
         "source": "CNBC",
@@ -1606,6 +1599,13 @@
         "source": "CNBC",
         "published": "2026-12-30T10:13:40",
         "description": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap."
+      },
+      {
+        "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
+        "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+        "source": "CNBC",
+        "published": "2026-12-29T21:31:47",
+        "description": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed."
       }
     ],
     "yahoo_finance": [],
@@ -1686,72 +1686,72 @@
   "futures": [
     {
       "symbol": "ES=F",
-      "price": 7460.75,
-      "change": 5.75,
-      "change_percent": 0.08,
+      "price": 7464.75,
+      "change": 9.75,
+      "change_percent": 0.13,
       "name": "E-Mini S&P 500 Mar 27"
     },
     {
       "symbol": "NQ=F",
-      "price": 28136.75,
-      "change": 116.0,
-      "change_percent": 0.41,
+      "price": 28156.75,
+      "change": 136.0,
+      "change_percent": 0.49,
       "name": "Nasdaq 100 Mar 27"
     },
     {
       "symbol": "YM=F",
-      "price": 50808.0,
-      "change": -4.0,
-      "change_percent": -0.01,
+      "price": 50831.0,
+      "change": 19.0,
+      "change_percent": 0.04,
       "name": "Mini Dow Jones Indus.-$5 Mar 27"
     },
     {
       "symbol": "RTY=F",
-      "price": 2706.7,
-      "change": 1.8,
-      "change_percent": 0.07,
+      "price": 2708.3,
+      "change": 3.4,
+      "change_percent": 0.13,
       "name": "E-mini Russell 2000 Index Futur"
     },
     {
       "symbol": "CL=F",
-      "price": 76.96,
-      "change": -1.97,
-      "change_percent": -2.5,
+      "price": 76.95,
+      "change": -1.98,
+      "change_percent": -2.51,
       "name": "Crude Oil Feb 27"
     },
     {
       "symbol": "GC=F",
-      "price": 3543.0,
-      "change": -21.2,
-      "change_percent": -0.59,
+      "price": 3537.9,
+      "change": -26.3,
+      "change_percent": -0.74,
       "name": "Gold Feb 27"
     },
     {
       "symbol": "SI=F",
-      "price": 41.12,
-      "change": -0.02,
-      "change_percent": -0.04,
+      "price": 41.31,
+      "change": 0.17,
+      "change_percent": 0.42,
       "name": "Silver Mar 27"
     },
     {
       "symbol": "PL=F",
-      "price": 1369.2,
-      "change": -22.7,
-      "change_percent": -1.63,
+      "price": 1374.0,
+      "change": -17.9,
+      "change_percent": -1.29,
       "name": "Platinum Jan 27"
     },
     {
       "symbol": "PA=F",
-      "price": 897.0,
-      "change": -16.0,
-      "change_percent": -1.75,
+      "price": 901.0,
+      "change": -12.0,
+      "change_percent": -1.31,
       "name": "Palladium Mar 27"
     },
     {
       "symbol": "NG=F",
-      "price": 2.74,
-      "change": -0.34,
-      "change_percent": -11.01,
+      "price": 2.78,
+      "change": -0.3,
+      "change_percent": -9.81,
       "name": "Natural Gas Feb 27"
     }
   ],
